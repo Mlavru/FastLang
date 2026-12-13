@@ -1,0 +1,5609 @@
+[
+  {
+    "participants": [
+      {
+        "id": "565114df-c743-4d5f-b0f0-759424f9a785",
+        "name": "Chloe Adams",
+        "native": "English",
+        "learning": "Italian"
+      },
+      {
+        "id": "77d8668a-374b-4ae9-9736-28ce3231c9b1",
+        "name": "Chiara Ferrari",
+        "native": "Italian",
+        "learning": "English"
+      }
+    ],
+    "languages": [
+      "English",
+      "Italian"
+    ],
+    "messages": [
+      {
+        "from": "Chiara Ferrari",
+        "to": "Chloe Adams",
+        "text": "Chloe, can you recommend me a film in English for practice?",
+        "time": "2026-11-29T02:50:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Chiara Ferrari",
+        "text": "Sure! Try watching something with English subtitles first. Do you like comedies or thrillers?",
+        "time": "2026-11-29T02:52:16.991Z",
+        "read": true
+      },
+      {
+        "from": "Chiara Ferrari",
+        "to": "Chloe Adams",
+        "text": "I like comedy. But I don't understand when they speak fast.",
+        "time": "2026-11-29T02:56:27.386Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Chiara Ferrari",
+        "text": "That's normal! Pause and repeat lines out loud — it's called shadowing, and it really helps.",
+        "time": "2026-11-29T02:57:21.527Z",
+        "read": true
+      },
+      {
+        "from": "Chiara Ferrari",
+        "to": "Chloe Adams",
+        "text": "Shadowing, I will try. Which series is good?",
+        "time": "2026-11-29T03:01:36.347Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Chiara Ferrari",
+        "text": "\"Friends\" is a classic for learners, the language is everyday and clear.",
+        "time": "2026-11-29T03:06:33.522Z",
+        "read": true
+      },
+      {
+        "from": "Chiara Ferrari",
+        "to": "Chloe Adams",
+        "text": "Thanks! Tonight I watch first episode.",
+        "time": "2026-11-29T03:09:07.253Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Chiara Ferrari",
+        "text": "\"I'll watch the first episode tonight.\" Let me know how it goes!",
+        "time": "2026-11-29T03:13:29.559Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Chiara Ferrari",
+        "text": "Shall we switch to Italian now? Now it's my turn to practise 😄",
+        "time": "2026-11-29T03:17:29.559Z",
+        "read": true
+      },
+      {
+        "from": "Chiara Ferrari",
+        "to": "Chloe Adams",
+        "text": "Of course, let's do it!",
+        "time": "2026-11-29T03:20:29.559Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Chiara Ferrari",
+        "text": "Ciao Chiara! Mi chiamo Chloe. Studio italiano da sei mesi.",
+        "time": "2026-11-29T03:22:41.784Z",
+        "read": true
+      },
+      {
+        "from": "Chiara Ferrari",
+        "to": "Chloe Adams",
+        "text": "Ciao Chloe! Piacere di conoscerti 😊 Il tuo italiano è già molto buono!",
+        "time": "2026-11-29T03:26:36.808Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Chiara Ferrari",
+        "text": "Grazie! Ma faccio ancora tanti errori.",
+        "time": "2026-11-29T03:28:57.941Z",
+        "read": true
+      },
+      {
+        "from": "Chiara Ferrari",
+        "to": "Chloe Adams",
+        "text": "Sbagliando si impara! Perché hai deciso di studiare l'italiano?",
+        "time": "2026-11-29T03:33:41.586Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Chiara Ferrari",
+        "text": "Perché amo l'Italia e vorrei visitare Roma.",
+        "time": "2026-11-29T03:37:22.378Z",
+        "read": true
+      },
+      {
+        "from": "Chiara Ferrari",
+        "to": "Chloe Adams",
+        "text": "Bellissima idea! Ti consiglio anche Firenze e Bologna.",
+        "time": "2026-11-29T03:39:52.067Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Chiara Ferrari",
+        "text": "Grazie per il consiglio. Tu sei di Roma?",
+        "time": "2026-11-29T03:41:07.478Z",
+        "read": true
+      },
+      {
+        "from": "Chiara Ferrari",
+        "to": "Chloe Adams",
+        "text": "No, io sono di Milano, ma Roma è una città magnifica.",
+        "time": "2026-11-29T03:42:39.575Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Chiara Ferrari",
+        "text": "Allora un giorno vengo a trovarti!",
+        "time": "2026-11-29T03:43:50.271Z",
+        "read": true
+      },
+      {
+        "from": "Chiara Ferrari",
+        "to": "Chloe Adams",
+        "text": "Volentieri! Ti faccio assaggiare il risotto 🍚",
+        "time": "2026-11-29T03:46:07.284Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "700fb0a6-e1b6-475a-8fea-1529ff6b0ce0",
+        "name": "Daniel Reed",
+        "native": "English",
+        "learning": "Japanese"
+      },
+      {
+        "id": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+        "name": "Aoi Nakamura",
+        "native": "Japanese",
+        "learning": "English"
+      }
+    ],
+    "languages": [
+      "English",
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Aoi Nakamura",
+        "to": "Daniel Reed",
+        "text": "Yesterday I tried to cook pasta, but it was too salty 😅",
+        "time": "2026-11-27T10:13:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Aoi Nakamura",
+        "text": "Haha, it happens to everyone! Did you taste it while cooking?",
+        "time": "2026-11-27T10:13:38.742Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Daniel Reed",
+        "text": "No, I forgot. Next time I will taste before.",
+        "time": "2026-11-27T10:15:33.268Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Aoi Nakamura",
+        "text": "\"I'll taste it first\" or \"before serving\". Good plan!",
+        "time": "2026-11-27T10:20:42.263Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Daniel Reed",
+        "text": "What is your favourite food?",
+        "time": "2026-11-27T10:22:24.734Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Aoi Nakamura",
+        "text": "Probably homemade pizza. And you?",
+        "time": "2026-11-27T10:24:32.441Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Daniel Reed",
+        "text": "I love plov. It's traditional dish from my country.",
+        "time": "2026-11-27T10:29:09.489Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Aoi Nakamura",
+        "text": "Oh nice, I'd love to try it. \"A traditional dish\" — don't forget the little \"a\" 😉",
+        "time": "2026-11-27T10:31:14.367Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Daniel Reed",
+        "text": "Maybe I teach you to cook it one day!",
+        "time": "2026-11-27T10:32:34.925Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Aoi Nakamura",
+        "text": "Deal! \"Maybe I'll teach you\" — it would be great.",
+        "time": "2026-11-27T10:33:59.379Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Aoi Nakamura",
+        "text": "Shall we switch to Japanese now? Now it's my turn to practise 😄",
+        "time": "2026-11-27T10:37:59.379Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Daniel Reed",
+        "text": "Of course, let's do it!",
+        "time": "2026-11-27T10:40:59.379Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Aoi Nakamura",
+        "text": "Aoiさんの趣味は何ですか？",
+        "time": "2026-11-27T10:43:55.849Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Daniel Reed",
+        "text": "私の趣味は写真と散歩です。Danielさんは？",
+        "time": "2026-11-27T10:46:01.924Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Aoi Nakamura",
+        "text": "わたしのしゅみは音楽をききます。",
+        "time": "2026-11-27T10:50:24.492Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Daniel Reed",
+        "text": "「音楽を聞くことです」と言うと、もっと自然ですよ。",
+        "time": "2026-11-27T10:53:14.788Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Aoi Nakamura",
+        "text": "音楽を聞くことです。ありがとうございます！",
+        "time": "2026-11-27T10:56:43.000Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Daniel Reed",
+        "text": "どんな音楽が好きですか？",
+        "time": "2026-11-27T10:58:55.642Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Aoi Nakamura",
+        "text": "ロックとジャズが好きです。",
+        "time": "2026-11-27T11:02:01.586Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Daniel Reed",
+        "text": "いいですね！私もジャズが好きです。",
+        "time": "2026-11-27T11:05:40.762Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Aoi Nakamura",
+        "text": "こんど、おすすめのバンドをおしえてください。",
+        "time": "2026-11-27T11:09:33.436Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Daniel Reed",
+        "text": "もちろん！",
+        "time": "2026-11-27T11:12:52.314Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "edae2da5-7995-4a2c-9a9d-b8dbb0194b9f",
+        "name": "Nanami Kimura",
+        "native": "Japanese",
+        "learning": "Italian"
+      },
+      {
+        "id": "c69876ac-c6da-487c-b4ec-130c46c0327d",
+        "name": "Elena Marino",
+        "native": "Italian",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "Italian",
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Nanami Kimura",
+        "to": "Elena Marino",
+        "text": "Ieri ho andato al cinema con un amico.",
+        "time": "2026-12-06T10:08:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Elena Marino",
+        "to": "Nanami Kimura",
+        "text": "Che bello! Piccola correzione: \"Ieri sono andato al cinema\". Con \"andare\" si usa \"essere\", non \"avere\".",
+        "time": "2026-12-06T10:11:07.828Z",
+        "read": true
+      },
+      {
+        "from": "Nanami Kimura",
+        "to": "Elena Marino",
+        "text": "Ah, capito! Ieri sono andato al cinema.",
+        "time": "2026-12-06T10:11:34.863Z",
+        "read": true
+      },
+      {
+        "from": "Elena Marino",
+        "to": "Nanami Kimura",
+        "text": "Perfetto! Che film avete visto?",
+        "time": "2026-12-06T10:11:55.239Z",
+        "read": true
+      },
+      {
+        "from": "Nanami Kimura",
+        "to": "Elena Marino",
+        "text": "Un film italiano, ma non ho capito tutto.",
+        "time": "2026-12-06T10:15:31.192Z",
+        "read": true
+      },
+      {
+        "from": "Elena Marino",
+        "to": "Nanami Kimura",
+        "text": "Succede, non preoccuparti. Con i sottotitoli aiuta molto!",
+        "time": "2026-12-06T10:17:43.885Z",
+        "read": true
+      },
+      {
+        "from": "Nanami Kimura",
+        "to": "Elena Marino",
+        "text": "Sì, la prossima volta uso i sottotitoli.",
+        "time": "2026-12-06T10:19:05.512Z",
+        "read": true
+      },
+      {
+        "from": "Elena Marino",
+        "to": "Nanami Kimura",
+        "text": "Ottima idea 👍",
+        "time": "2026-12-06T10:22:09.782Z",
+        "read": true
+      },
+      {
+        "from": "Elena Marino",
+        "to": "Nanami Kimura",
+        "text": "Shall we switch to Japanese now? Now it's my turn to practise 😄",
+        "time": "2026-12-06T10:27:09.782Z",
+        "read": true
+      },
+      {
+        "from": "Nanami Kimura",
+        "to": "Elena Marino",
+        "text": "Of course, let's do it!",
+        "time": "2026-12-06T10:29:09.782Z",
+        "read": true
+      },
+      {
+        "from": "Elena Marino",
+        "to": "Nanami Kimura",
+        "text": "こんにちは！今日は日本語のテストがありました。",
+        "time": "2026-12-06T10:32:13.066Z",
+        "read": true
+      },
+      {
+        "from": "Nanami Kimura",
+        "to": "Elena Marino",
+        "text": "お疲れさまでした！どうでしたか？",
+        "time": "2026-12-06T10:32:34.419Z",
+        "read": true
+      },
+      {
+        "from": "Elena Marino",
+        "to": "Nanami Kimura",
+        "text": "ちょっとむずかしかったです。でも、たのしかったです。",
+        "time": "2026-12-06T10:33:52.459Z",
+        "read": true
+      },
+      {
+        "from": "Nanami Kimura",
+        "to": "Elena Marino",
+        "text": "結果が出たら教えてくださいね。",
+        "time": "2026-12-06T10:35:53.860Z",
+        "read": true
+      },
+      {
+        "from": "Elena Marino",
+        "to": "Nanami Kimura",
+        "text": "はい、そうします。ありがとうございます、Nanamiさん。",
+        "time": "2026-12-06T10:38:59.023Z",
+        "read": true
+      },
+      {
+        "from": "Nanami Kimura",
+        "to": "Elena Marino",
+        "text": "どういたしまして！またいつでも話しましょう。",
+        "time": "2026-12-06T10:41:34.314Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "6037c9c4-5f7f-4c45-9240-00f7e8b11601",
+        "name": "Daiki Hayashi",
+        "native": "Japanese",
+        "learning": "Italian"
+      },
+      {
+        "id": "1458988e-2928-4e75-aba2-5e617ea67571",
+        "name": "Martina Costa",
+        "native": "Italian",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "Italian",
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Daiki Hayashi",
+        "to": "Martina Costa",
+        "text": "Qual è il tuo piatto preferito, Martina?",
+        "time": "2026-12-02T15:53:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Martina Costa",
+        "to": "Daiki Hayashi",
+        "text": "Sicuramente la lasagna della nonna! E il tuo?",
+        "time": "2026-12-02T15:56:14.118Z",
+        "read": true
+      },
+      {
+        "from": "Daiki Hayashi",
+        "to": "Martina Costa",
+        "text": "Mi piace molto la pizza margherita.",
+        "time": "2026-12-02T16:01:00.108Z",
+        "read": true
+      },
+      {
+        "from": "Martina Costa",
+        "to": "Daiki Hayashi",
+        "text": "Classica e sempre buona! Sai che in Italia non si mette l'ananas? 😂",
+        "time": "2026-12-02T16:04:29.501Z",
+        "read": true
+      },
+      {
+        "from": "Daiki Hayashi",
+        "to": "Martina Costa",
+        "text": "Lo so, lo so! Non lo faccio mai.",
+        "time": "2026-12-02T16:06:53.039Z",
+        "read": true
+      },
+      {
+        "from": "Martina Costa",
+        "to": "Daiki Hayashi",
+        "text": "Bravo! Un'altra regola: il cappuccino si beve solo la mattina.",
+        "time": "2026-12-02T16:08:28.334Z",
+        "read": true
+      },
+      {
+        "from": "Daiki Hayashi",
+        "to": "Martina Costa",
+        "text": "Davvero? Io lo bevo anche dopo cena!",
+        "time": "2026-12-02T16:13:19.958Z",
+        "read": true
+      },
+      {
+        "from": "Martina Costa",
+        "to": "Daiki Hayashi",
+        "text": "Allora al bar ti guarderebbero male 😄",
+        "time": "2026-12-02T16:18:20.803Z",
+        "read": true
+      },
+      {
+        "from": "Daiki Hayashi",
+        "to": "Martina Costa",
+        "text": "Ahah, imparo qualcosa di nuovo ogni giorno!",
+        "time": "2026-12-02T16:20:41.325Z",
+        "read": true
+      },
+      {
+        "from": "Martina Costa",
+        "to": "Daiki Hayashi",
+        "text": "Shall we switch to Japanese now? Now it's my turn to practise 😄",
+        "time": "2026-12-02T16:24:41.325Z",
+        "read": true
+      },
+      {
+        "from": "Daiki Hayashi",
+        "to": "Martina Costa",
+        "text": "Of course, let's do it!",
+        "time": "2026-12-02T16:27:41.325Z",
+        "read": true
+      },
+      {
+        "from": "Martina Costa",
+        "to": "Daiki Hayashi",
+        "text": "はじめまして、Martinaです。日本語を勉強しています。",
+        "time": "2026-12-02T16:28:26.096Z",
+        "read": true
+      },
+      {
+        "from": "Daiki Hayashi",
+        "to": "Martina Costa",
+        "text": "はじめまして！Daikiです。よろしくお願いします😊",
+        "time": "2026-12-02T16:30:04.449Z",
+        "read": true
+      },
+      {
+        "from": "Martina Costa",
+        "to": "Daiki Hayashi",
+        "text": "よろしくお願いします。わたしは大学生です。",
+        "time": "2026-12-02T16:32:30.274Z",
+        "read": true
+      },
+      {
+        "from": "Daiki Hayashi",
+        "to": "Martina Costa",
+        "text": "そうなんですね！何を勉強していますか？",
+        "time": "2026-12-02T16:34:20.453Z",
+        "read": true
+      },
+      {
+        "from": "Martina Costa",
+        "to": "Daiki Hayashi",
+        "text": "コンピューターを勉強しています。Daikiさんは？",
+        "time": "2026-12-02T16:37:42.554Z",
+        "read": true
+      },
+      {
+        "from": "Daiki Hayashi",
+        "to": "Martina Costa",
+        "text": "私は会社員です。IT関係の仕事をしています。",
+        "time": "2026-12-02T16:42:05.810Z",
+        "read": true
+      },
+      {
+        "from": "Martina Costa",
+        "to": "Daiki Hayashi",
+        "text": "すごいですね！日本語はむずかしいですが、おもしろいです。",
+        "time": "2026-12-02T16:45:31.359Z",
+        "read": true
+      },
+      {
+        "from": "Daiki Hayashi",
+        "to": "Martina Costa",
+        "text": "とても上手ですよ！「難しいですが、面白いです」と漢字で書くこともできます。",
+        "time": "2026-12-02T16:46:40.866Z",
+        "read": true
+      },
+      {
+        "from": "Martina Costa",
+        "to": "Daiki Hayashi",
+        "text": "ありがとうございます。漢字をもっと勉強します。",
+        "time": "2026-12-02T16:51:29.046Z",
+        "read": true
+      },
+      {
+        "from": "Daiki Hayashi",
+        "to": "Martina Costa",
+        "text": "頑張ってください！応援しています。",
+        "time": "2026-12-02T16:52:34.243Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "09314997-fd80-49f7-b4ce-0e0295e08a5f",
+        "name": "Jack Thompson",
+        "native": "English",
+        "learning": "Japanese"
+      },
+      {
+        "id": "45c995a9-f80b-4112-b6fc-e2d8c28e7759",
+        "name": "Haruka Tanaka",
+        "native": "Japanese",
+        "learning": "English"
+      }
+    ],
+    "languages": [
+      "English",
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Haruka Tanaka",
+        "to": "Jack Thompson",
+        "text": "Jack, I have an English exam next week and I am nervous.",
+        "time": "2026-12-03T03:25:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Haruka Tanaka",
+        "text": "Don't worry, you'll do fine! What part worries you most?",
+        "time": "2026-12-03T03:28:22.060Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Jack Thompson",
+        "text": "Speaking. I forget words when I speak.",
+        "time": "2026-12-03T03:30:11.868Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Haruka Tanaka",
+        "text": "Totally normal. When that happens, explain it another way: \"the thing you use to…\" People do it all the time.",
+        "time": "2026-12-03T03:32:38.039Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Jack Thompson",
+        "text": "This is good trick! Can we practice speaking now?",
+        "time": "2026-12-03T03:33:00.641Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Haruka Tanaka",
+        "text": "Of course. Describe your morning routine in 3-4 sentences.",
+        "time": "2026-12-03T03:37:25.998Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Jack Thompson",
+        "text": "I wake up at seven. I drink coffee and I read news. Then I go to university by bus. I am arrive at nine.",
+        "time": "2026-12-03T03:40:08.908Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Haruka Tanaka",
+        "text": "Very clear! Only one fix: \"I arrive at nine\" — no \"am\". Great job!",
+        "time": "2026-12-03T03:43:29.022Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Jack Thompson",
+        "text": "Thank you so much, Jack! 🙏",
+        "time": "2026-12-03T03:46:35.040Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Haruka Tanaka",
+        "text": "Anytime. Good luck next week!",
+        "time": "2026-12-03T03:48:04.898Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Haruka Tanaka",
+        "text": "Shall we switch to Japanese now? Now it's my turn to practise 😄",
+        "time": "2026-12-03T03:50:04.898Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Jack Thompson",
+        "text": "Of course, let's do it!",
+        "time": "2026-12-03T03:52:04.898Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Jack Thompson",
+        "text": "週末は何をしましたか？",
+        "time": "2026-12-03T03:55:20.355Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Haruka Tanaka",
+        "text": "土曜日に友だちと映画を見ます。",
+        "time": "2026-12-03T03:57:28.828Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Jack Thompson",
+        "text": "いいですね！ちょっとだけ直しますね。過去のことは「見ました」と言います。",
+        "time": "2026-12-03T04:01:07.947Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Haruka Tanaka",
+        "text": "あ、見ました！映画はおもしろかったです。",
+        "time": "2026-12-03T04:05:42.786Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Jack Thompson",
+        "text": "完璧です！どんな映画でしたか？",
+        "time": "2026-12-03T04:08:50.983Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Haruka Tanaka",
+        "text": "アニメの映画です。とてもきれいでした。",
+        "time": "2026-12-03T04:14:08.741Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Jack Thompson",
+        "text": "日本のアニメですか？",
+        "time": "2026-12-03T04:15:41.193Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Haruka Tanaka",
+        "text": "はい、そうです。日本のアニメがだいすきです。",
+        "time": "2026-12-03T04:19:25.346Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Jack Thompson",
+        "text": "うれしいです😊 おすすめを教えましょうか？",
+        "time": "2026-12-03T04:24:09.938Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Haruka Tanaka",
+        "text": "はい、おねがいします！",
+        "time": "2026-12-03T04:28:38.291Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "c361e610-8ba9-45f7-aec5-369266763eb1",
+        "name": "Liam O'Connor",
+        "native": "English",
+        "learning": "Japanese"
+      },
+      {
+        "id": "07ff3cf7-f058-4f61-9133-fda79d08d65d",
+        "name": "Kenji Yamamoto",
+        "native": "Japanese",
+        "learning": "English"
+      }
+    ],
+    "languages": [
+      "English",
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Kenji Yamamoto",
+        "to": "Liam O'Connor",
+        "text": "Do you play any instrument, Liam?",
+        "time": "2026-11-25T00:34:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Kenji Yamamoto",
+        "text": "I play guitar, badly 😄 Do you?",
+        "time": "2026-11-25T00:38:22.037Z",
+        "read": true
+      },
+      {
+        "from": "Kenji Yamamoto",
+        "to": "Liam O'Connor",
+        "text": "I play piano from childhood.",
+        "time": "2026-11-25T00:42:07.036Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Kenji Yamamoto",
+        "text": "\"Since childhood\" — nice! Do you have a favourite composer?",
+        "time": "2026-11-25T00:43:48.240Z",
+        "read": true
+      },
+      {
+        "from": "Kenji Yamamoto",
+        "to": "Liam O'Connor",
+        "text": "Chopin, I think. His music is very calm.",
+        "time": "2026-11-25T00:47:43.305Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Kenji Yamamoto",
+        "text": "Beautiful choice. Could you recommend a piece for me to listen to?",
+        "time": "2026-11-25T00:49:11.066Z",
+        "read": true
+      },
+      {
+        "from": "Kenji Yamamoto",
+        "to": "Liam O'Connor",
+        "text": "Try Nocturne in E flat, it is my favourite.",
+        "time": "2026-11-25T00:50:17.294Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Kenji Yamamoto",
+        "text": "Adding it to my playlist right now 🎶",
+        "time": "2026-11-25T00:52:38.225Z",
+        "read": true
+      },
+      {
+        "from": "Kenji Yamamoto",
+        "to": "Liam O'Connor",
+        "text": "I hope you like it!",
+        "time": "2026-11-25T00:55:20.684Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Kenji Yamamoto",
+        "text": "I'm sure I will.",
+        "time": "2026-11-25T00:59:29.689Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Kenji Yamamoto",
+        "text": "Shall we switch to Japanese now? Now it's my turn to practise 😄",
+        "time": "2026-11-25T01:01:29.689Z",
+        "read": true
+      },
+      {
+        "from": "Kenji Yamamoto",
+        "to": "Liam O'Connor",
+        "text": "Of course, let's do it!",
+        "time": "2026-11-25T01:05:29.689Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Kenji Yamamoto",
+        "text": "Kenjiさん、日本の食べ物で何がいちばん有名ですか？",
+        "time": "2026-11-25T01:07:32.813Z",
+        "read": true
+      },
+      {
+        "from": "Kenji Yamamoto",
+        "to": "Liam O'Connor",
+        "text": "やっぱり寿司とラーメンだと思います。Liamさんは食べたことがありますか？",
+        "time": "2026-11-25T01:12:25.876Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Kenji Yamamoto",
+        "text": "すしはあります。ラーメンはまだです。",
+        "time": "2026-11-25T01:15:45.672Z",
+        "read": true
+      },
+      {
+        "from": "Kenji Yamamoto",
+        "to": "Liam O'Connor",
+        "text": "ぜひ食べてみてください。味噌ラーメンがおすすめですよ。",
+        "time": "2026-11-25T01:16:21.864Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Kenji Yamamoto",
+        "text": "みそラーメン、メモします！",
+        "time": "2026-11-25T01:21:33.604Z",
+        "read": true
+      },
+      {
+        "from": "Kenji Yamamoto",
+        "to": "Liam O'Connor",
+        "text": "「味噌」の漢字、覚えていますか？",
+        "time": "2026-11-25T01:24:59.084Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Kenji Yamamoto",
+        "text": "いいえ、まだです。むずかしいですか？",
+        "time": "2026-11-25T01:27:00.186Z",
+        "read": true
+      },
+      {
+        "from": "Kenji Yamamoto",
+        "to": "Liam O'Connor",
+        "text": "少し難しいですが、毎日書けば大丈夫です。",
+        "time": "2026-11-25T01:31:21.497Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Kenji Yamamoto",
+        "text": "がんばります！",
+        "time": "2026-11-25T01:33:30.003Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "a2012552-d0df-4094-87ff-59030a2661c9",
+        "name": "Olivia Bennett",
+        "native": "English",
+        "learning": "Japanese"
+      },
+      {
+        "id": "22a4ca62-190e-47e6-b8a8-2084ef6c0b77",
+        "name": "Yuki Sato",
+        "native": "Japanese",
+        "learning": "English"
+      }
+    ],
+    "languages": [
+      "English",
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Yuki Sato",
+        "to": "Olivia Bennett",
+        "text": "Hello Olivia! Nice to meet you. My name is Yuki. I am learning English since one year.",
+        "time": "2026-12-12T12:34:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Yuki Sato",
+        "text": "Hi Yuki! Great to meet you 😊 Small tip: we say \"I've been learning English for a year.\" Your English is already really good!",
+        "time": "2026-12-12T12:35:47.106Z",
+        "read": true
+      },
+      {
+        "from": "Yuki Sato",
+        "to": "Olivia Bennett",
+        "text": "Thank you! \"I have been learning English for one year.\" Right?",
+        "time": "2026-12-12T12:36:18.860Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Yuki Sato",
+        "text": "Perfect! What made you start learning?",
+        "time": "2026-12-12T12:37:34.300Z",
+        "read": true
+      },
+      {
+        "from": "Yuki Sato",
+        "to": "Olivia Bennett",
+        "text": "I want to travel and I want a job in international company.",
+        "time": "2026-12-12T12:39:42.250Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Yuki Sato",
+        "text": "Nice goals! Just a tiny fix: \"an international company\". Where would you like to travel first?",
+        "time": "2026-12-12T12:44:58.920Z",
+        "read": true
+      },
+      {
+        "from": "Yuki Sato",
+        "to": "Olivia Bennett",
+        "text": "Maybe London. And you, what do you do?",
+        "time": "2026-12-12T12:48:29.477Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Yuki Sato",
+        "text": "I work in a bookshop and I'm studying in my free time too. We can help each other 😄",
+        "time": "2026-12-12T12:48:59.176Z",
+        "read": true
+      },
+      {
+        "from": "Yuki Sato",
+        "to": "Olivia Bennett",
+        "text": "Yes, that is great idea!",
+        "time": "2026-12-12T12:53:39.068Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Yuki Sato",
+        "text": "\"That's a great idea!\" — you're nearly there. Talk tomorrow?",
+        "time": "2026-12-12T12:54:20.241Z",
+        "read": true
+      },
+      {
+        "from": "Yuki Sato",
+        "to": "Olivia Bennett",
+        "text": "Yes, see you tomorrow!",
+        "time": "2026-12-12T12:55:40.121Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Yuki Sato",
+        "text": "Shall we switch to Japanese now? Now it's my turn to practise 😄",
+        "time": "2026-12-12T12:59:40.121Z",
+        "read": true
+      },
+      {
+        "from": "Yuki Sato",
+        "to": "Olivia Bennett",
+        "text": "Of course, let's do it!",
+        "time": "2026-12-12T13:01:40.121Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Yuki Sato",
+        "text": "おはようございます！",
+        "time": "2026-12-12T13:05:02.627Z",
+        "read": true
+      },
+      {
+        "from": "Yuki Sato",
+        "to": "Olivia Bennett",
+        "text": "おはようございます！今日は早いですね。",
+        "time": "2026-12-12T13:08:33.479Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Yuki Sato",
+        "text": "はい、毎朝六時に起きます。そして、コーヒーを飲みます。",
+        "time": "2026-12-12T13:11:30.159Z",
+        "read": true
+      },
+      {
+        "from": "Yuki Sato",
+        "to": "Olivia Bennett",
+        "text": "素晴らしいです！「六時に起きます」はとても自然ですよ。",
+        "time": "2026-12-12T13:15:55.395Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Yuki Sato",
+        "text": "仕事の前に、30分日本語を勉強します。",
+        "time": "2026-12-12T13:18:03.182Z",
+        "read": true
+      },
+      {
+        "from": "Yuki Sato",
+        "to": "Olivia Bennett",
+        "text": "すごい！毎日続けるのが大事ですよ。",
+        "time": "2026-12-12T13:22:21.369Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Yuki Sato",
+        "text": "ありがとうございます。きょうもがんばります。",
+        "time": "2026-12-12T13:24:20.440Z",
+        "read": true
+      },
+      {
+        "from": "Yuki Sato",
+        "to": "Olivia Bennett",
+        "text": "私もがんばります！",
+        "time": "2026-12-12T13:29:09.270Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "cd026216-dcbb-4057-9c8a-6920d8ac3fc6",
+        "name": "Isla Cooper",
+        "native": "English",
+        "learning": "Italian"
+      },
+      {
+        "id": "22a06bc4-faff-4b30-a61a-32b3cbc8497a",
+        "name": "Giulia Rossi",
+        "native": "Italian",
+        "learning": "English"
+      }
+    ],
+    "languages": [
+      "Italian",
+      "English"
+    ],
+    "messages": [
+      {
+        "from": "Giulia Rossi",
+        "to": "Isla Cooper",
+        "text": "Che programmi hai per il weekend, Isla?",
+        "time": "2026-12-13T10:10:53.770Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Giulia Rossi",
+        "text": "Sabato vado al mercato e domenica studio italiano.",
+        "time": "2026-12-13T10:13:58.203Z",
+        "read": true
+      },
+      {
+        "from": "Giulia Rossi",
+        "to": "Isla Cooper",
+        "text": "Molto bene! Al mercato puoi anche parlare con i venditori, è un ottimo esercizio.",
+        "time": "2026-12-13T10:18:43.135Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Giulia Rossi",
+        "text": "Hai ragione! Ma ho un po' di paura di sbagliare.",
+        "time": "2026-12-13T10:21:13.909Z",
+        "read": true
+      },
+      {
+        "from": "Giulia Rossi",
+        "to": "Isla Cooper",
+        "text": "Nessun problema, gli italiani apprezzano chi prova a parlare la loro lingua.",
+        "time": "2026-12-13T10:25:17.359Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Giulia Rossi",
+        "text": "Grazie, mi dai coraggio!",
+        "time": "2026-12-13T10:26:27.846Z",
+        "read": true
+      },
+      {
+        "from": "Giulia Rossi",
+        "to": "Isla Cooper",
+        "text": "Poi raccontami com'è andata!",
+        "time": "2026-12-13T10:28:45.895Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Giulia Rossi",
+        "text": "Certo, ti scrivo domenica sera.",
+        "time": "2026-12-13T10:32:05.711Z",
+        "read": true
+      },
+      {
+        "from": "Giulia Rossi",
+        "to": "Isla Cooper",
+        "text": "Shall we switch to English now? Now it's my turn to practise 😄",
+        "time": "2026-12-13T10:37:05.711Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Giulia Rossi",
+        "text": "Of course, let's do it!",
+        "time": "2026-12-13T10:41:05.711Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Giulia Rossi",
+        "text": "Hey Giulia, how was your weekend?",
+        "time": "2026-12-13T10:45:31.377Z",
+        "read": true
+      },
+      {
+        "from": "Giulia Rossi",
+        "to": "Isla Cooper",
+        "text": "Hi Isla! It was good. On Saturday I go to the mountains with my friends.",
+        "time": "2026-12-13T10:49:52.462Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Giulia Rossi",
+        "text": "Sounds amazing! Quick note: \"I went to the mountains\" — \"go\" is irregular: go, went, gone.",
+        "time": "2026-12-13T10:52:01.262Z",
+        "read": true
+      },
+      {
+        "from": "Giulia Rossi",
+        "to": "Isla Cooper",
+        "text": "Ah, I went to the mountains. We were walking five hours!",
+        "time": "2026-12-13T10:54:05.879Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Giulia Rossi",
+        "text": "Five hours, wow! You could also say \"we walked for five hours\". Was the weather nice?",
+        "time": "2026-12-13T10:59:06.386Z",
+        "read": true
+      },
+      {
+        "from": "Giulia Rossi",
+        "to": "Isla Cooper",
+        "text": "Yes, sunny but very cold in the top.",
+        "time": "2026-12-13T10:59:35.860Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Giulia Rossi",
+        "text": "\"At the top\" 🙂 Did you take photos?",
+        "time": "2026-12-13T11:02:40.836Z",
+        "read": true
+      },
+      {
+        "from": "Giulia Rossi",
+        "to": "Isla Cooper",
+        "text": "Of course! I will send you one later.",
+        "time": "2026-12-13T11:04:43.879Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Giulia Rossi",
+        "text": "Please do! I'd love to see it.",
+        "time": "2026-12-13T11:09:17.252Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "0db76e9e-193b-4c6d-b7a1-d1c53f3f800d",
+        "name": "Takumi Watanabe",
+        "native": "Japanese",
+        "learning": "Italian"
+      },
+      {
+        "id": "e95caa52-4fec-4c55-9fc1-0179f57f44da",
+        "name": "Davide Ricci",
+        "native": "Italian",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "Italian",
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Takumi Watanabe",
+        "to": "Davide Ricci",
+        "text": "Che musica ti piace, Davide?",
+        "time": "2026-12-10T10:24:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Davide Ricci",
+        "to": "Takumi Watanabe",
+        "text": "Mi piace il pop italiano, ma anche un po' di rock. E a te?",
+        "time": "2026-12-10T10:28:57.050Z",
+        "read": true
+      },
+      {
+        "from": "Takumi Watanabe",
+        "to": "Davide Ricci",
+        "text": "A me piace la musica classica. Suono il pianoforte.",
+        "time": "2026-12-10T10:30:06.197Z",
+        "read": true
+      },
+      {
+        "from": "Davide Ricci",
+        "to": "Takumi Watanabe",
+        "text": "Che bello! Da quanto tempo suoni?",
+        "time": "2026-12-10T10:32:24.960Z",
+        "read": true
+      },
+      {
+        "from": "Takumi Watanabe",
+        "to": "Davide Ricci",
+        "text": "Suono da dieci anni.",
+        "time": "2026-12-10T10:35:53.728Z",
+        "read": true
+      },
+      {
+        "from": "Davide Ricci",
+        "to": "Takumi Watanabe",
+        "text": "Complimenti! \"Suono il pianoforte da dieci anni\": usi già benissimo il presente con \"da\".",
+        "time": "2026-12-10T10:40:57.852Z",
+        "read": true
+      },
+      {
+        "from": "Takumi Watanabe",
+        "to": "Davide Ricci",
+        "text": "Grazie mille, sei gentile!",
+        "time": "2026-12-10T10:45:22.276Z",
+        "read": true
+      },
+      {
+        "from": "Davide Ricci",
+        "to": "Takumi Watanabe",
+        "text": "Figurati, è la verità 😊",
+        "time": "2026-12-10T10:48:45.582Z",
+        "read": true
+      },
+      {
+        "from": "Davide Ricci",
+        "to": "Takumi Watanabe",
+        "text": "Shall we switch to Japanese now? Now it's my turn to practise 😄",
+        "time": "2026-12-10T10:51:45.582Z",
+        "read": true
+      },
+      {
+        "from": "Takumi Watanabe",
+        "to": "Davide Ricci",
+        "text": "Of course, let's do it!",
+        "time": "2026-12-10T10:52:45.582Z",
+        "read": true
+      },
+      {
+        "from": "Davide Ricci",
+        "to": "Takumi Watanabe",
+        "text": "Takumiさんの趣味は何ですか？",
+        "time": "2026-12-10T10:54:16.024Z",
+        "read": true
+      },
+      {
+        "from": "Takumi Watanabe",
+        "to": "Davide Ricci",
+        "text": "私の趣味は写真と散歩です。Davideさんは？",
+        "time": "2026-12-10T10:54:48.175Z",
+        "read": true
+      },
+      {
+        "from": "Davide Ricci",
+        "to": "Takumi Watanabe",
+        "text": "わたしのしゅみは音楽をききます。",
+        "time": "2026-12-10T10:57:15.685Z",
+        "read": true
+      },
+      {
+        "from": "Takumi Watanabe",
+        "to": "Davide Ricci",
+        "text": "「音楽を聞くことです」と言うと、もっと自然ですよ。",
+        "time": "2026-12-10T10:59:08.808Z",
+        "read": true
+      },
+      {
+        "from": "Davide Ricci",
+        "to": "Takumi Watanabe",
+        "text": "音楽を聞くことです。ありがとうございます！",
+        "time": "2026-12-10T11:03:16.686Z",
+        "read": true
+      },
+      {
+        "from": "Takumi Watanabe",
+        "to": "Davide Ricci",
+        "text": "どんな音楽が好きですか？",
+        "time": "2026-12-10T11:06:21.700Z",
+        "read": true
+      },
+      {
+        "from": "Davide Ricci",
+        "to": "Takumi Watanabe",
+        "text": "ロックとジャズが好きです。",
+        "time": "2026-12-10T11:07:20.340Z",
+        "read": true
+      },
+      {
+        "from": "Takumi Watanabe",
+        "to": "Davide Ricci",
+        "text": "いいですね！私もジャズが好きです。",
+        "time": "2026-12-10T11:11:17.566Z",
+        "read": true
+      },
+      {
+        "from": "Davide Ricci",
+        "to": "Takumi Watanabe",
+        "text": "こんど、おすすめのバンドをおしえてください。",
+        "time": "2026-12-10T11:15:35.773Z",
+        "read": true
+      },
+      {
+        "from": "Takumi Watanabe",
+        "to": "Davide Ricci",
+        "text": "もちろん！",
+        "time": "2026-12-10T11:16:18.249Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "7e48b0e4-ef86-4847-9845-c5b836391d03",
+        "name": "Grace Hall",
+        "native": "English",
+        "learning": "Italian"
+      },
+      {
+        "id": "988f0ebf-b1e6-48eb-bdb5-d0b8810b9df1",
+        "name": "Luca Romano",
+        "native": "Italian",
+        "learning": "English"
+      }
+    ],
+    "languages": [
+      "Italian",
+      "English"
+    ],
+    "messages": [
+      {
+        "from": "Grace Hall",
+        "to": "Luca Romano",
+        "text": "Buongiorno Luca! Oggi ho un esame di italiano.",
+        "time": "2026-12-13T10:30:41.185Z",
+        "read": true
+      },
+      {
+        "from": "Luca Romano",
+        "to": "Grace Hall",
+        "text": "In bocca al lupo!",
+        "time": "2026-12-13T10:33:48.303Z",
+        "read": true
+      },
+      {
+        "from": "Grace Hall",
+        "to": "Luca Romano",
+        "text": "Crepi! Ho letto che si risponde così.",
+        "time": "2026-12-13T10:36:28.491Z",
+        "read": true
+      },
+      {
+        "from": "Luca Romano",
+        "to": "Grace Hall",
+        "text": "Esatto, bravissimo! Vedrai che andrà benissimo.",
+        "time": "2026-12-13T10:38:19.258Z",
+        "read": true
+      },
+      {
+        "from": "Grace Hall",
+        "to": "Luca Romano",
+        "text": "Ti racconto tutto stasera.",
+        "time": "2026-12-13T10:42:22.014Z",
+        "read": true
+      },
+      {
+        "from": "Luca Romano",
+        "to": "Grace Hall",
+        "text": "Aspetto notizie! Ciao ciao 👋",
+        "time": "2026-12-13T10:46:29.566Z",
+        "read": true
+      },
+      {
+        "from": "Luca Romano",
+        "to": "Grace Hall",
+        "text": "Shall we switch to English now? Now it's my turn to practise 😄",
+        "time": "2026-12-13T10:48:29.566Z",
+        "read": true
+      },
+      {
+        "from": "Grace Hall",
+        "to": "Luca Romano",
+        "text": "Of course, let's do it!",
+        "time": "2026-12-13T10:49:29.566Z",
+        "read": true
+      },
+      {
+        "from": "Luca Romano",
+        "to": "Grace Hall",
+        "text": "Grace, can you recommend me a film in English for practice?",
+        "time": "2026-12-13T10:50:06.717Z",
+        "read": true
+      },
+      {
+        "from": "Grace Hall",
+        "to": "Luca Romano",
+        "text": "Sure! Try watching something with English subtitles first. Do you like comedies or thrillers?",
+        "time": "2026-12-13T10:50:30.261Z",
+        "read": true
+      },
+      {
+        "from": "Luca Romano",
+        "to": "Grace Hall",
+        "text": "I like comedy. But I don't understand when they speak fast.",
+        "time": "2026-12-13T10:51:57.285Z",
+        "read": true
+      },
+      {
+        "from": "Grace Hall",
+        "to": "Luca Romano",
+        "text": "That's normal! Pause and repeat lines out loud — it's called shadowing, and it really helps.",
+        "time": "2026-12-13T10:56:27.276Z",
+        "read": true
+      },
+      {
+        "from": "Luca Romano",
+        "to": "Grace Hall",
+        "text": "Shadowing, I will try. Which series is good?",
+        "time": "2026-12-13T10:58:08.165Z",
+        "read": true
+      },
+      {
+        "from": "Grace Hall",
+        "to": "Luca Romano",
+        "text": "\"Friends\" is a classic for learners, the language is everyday and clear.",
+        "time": "2026-12-13T10:59:39.147Z",
+        "read": true
+      },
+      {
+        "from": "Luca Romano",
+        "to": "Grace Hall",
+        "text": "Thanks! Tonight I watch first episode.",
+        "time": "2026-12-13T11:04:13.076Z",
+        "read": true
+      },
+      {
+        "from": "Grace Hall",
+        "to": "Luca Romano",
+        "text": "\"I'll watch the first episode tonight.\" Let me know how it goes!",
+        "time": "2026-12-13T11:09:17.252Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "6e278e7e-b3b6-46ba-9bb0-a1025575ccc9",
+        "name": "Harry Mitchell",
+        "native": "English",
+        "learning": "Italian"
+      },
+      {
+        "id": "94b2ff9c-7d9a-495a-80bd-bb415400a4f8",
+        "name": "Marco Bianchi",
+        "native": "Italian",
+        "learning": "English"
+      }
+    ],
+    "languages": [
+      "Italian",
+      "English"
+    ],
+    "messages": [
+      {
+        "from": "Harry Mitchell",
+        "to": "Marco Bianchi",
+        "text": "Ciao Marco! Mi chiamo Harry. Studio italiano da sei mesi.",
+        "time": "2026-12-10T01:27:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Marco Bianchi",
+        "to": "Harry Mitchell",
+        "text": "Ciao Harry! Piacere di conoscerti 😊 Il tuo italiano è già molto buono!",
+        "time": "2026-12-10T01:30:04.180Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Marco Bianchi",
+        "text": "Grazie! Ma faccio ancora tanti errori.",
+        "time": "2026-12-10T01:32:25.621Z",
+        "read": true
+      },
+      {
+        "from": "Marco Bianchi",
+        "to": "Harry Mitchell",
+        "text": "Sbagliando si impara! Perché hai deciso di studiare l'italiano?",
+        "time": "2026-12-10T01:34:34.030Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Marco Bianchi",
+        "text": "Perché amo l'Italia e vorrei visitare Roma.",
+        "time": "2026-12-10T01:38:36.262Z",
+        "read": true
+      },
+      {
+        "from": "Marco Bianchi",
+        "to": "Harry Mitchell",
+        "text": "Bellissima idea! Ti consiglio anche Firenze e Bologna.",
+        "time": "2026-12-10T01:39:50.657Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Marco Bianchi",
+        "text": "Grazie per il consiglio. Tu sei di Roma?",
+        "time": "2026-12-10T01:42:39.474Z",
+        "read": true
+      },
+      {
+        "from": "Marco Bianchi",
+        "to": "Harry Mitchell",
+        "text": "No, io sono di Milano, ma Roma è una città magnifica.",
+        "time": "2026-12-10T01:45:24.967Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Marco Bianchi",
+        "text": "Allora un giorno vengo a trovarti!",
+        "time": "2026-12-10T01:49:07.517Z",
+        "read": true
+      },
+      {
+        "from": "Marco Bianchi",
+        "to": "Harry Mitchell",
+        "text": "Volentieri! Ti faccio assaggiare il risotto 🍚",
+        "time": "2026-12-10T01:50:18.328Z",
+        "read": true
+      },
+      {
+        "from": "Marco Bianchi",
+        "to": "Harry Mitchell",
+        "text": "Shall we switch to English now? Now it's my turn to practise 😄",
+        "time": "2026-12-10T01:53:18.328Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Marco Bianchi",
+        "text": "Of course, let's do it!",
+        "time": "2026-12-10T01:55:18.328Z",
+        "read": true
+      },
+      {
+        "from": "Marco Bianchi",
+        "to": "Harry Mitchell",
+        "text": "Yesterday I tried to cook pasta, but it was too salty 😅",
+        "time": "2026-12-10T01:58:04.375Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Marco Bianchi",
+        "text": "Haha, it happens to everyone! Did you taste it while cooking?",
+        "time": "2026-12-10T02:02:47.807Z",
+        "read": true
+      },
+      {
+        "from": "Marco Bianchi",
+        "to": "Harry Mitchell",
+        "text": "No, I forgot. Next time I will taste before.",
+        "time": "2026-12-10T02:07:15.393Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Marco Bianchi",
+        "text": "\"I'll taste it first\" or \"before serving\". Good plan!",
+        "time": "2026-12-10T02:09:48.654Z",
+        "read": true
+      },
+      {
+        "from": "Marco Bianchi",
+        "to": "Harry Mitchell",
+        "text": "What is your favourite food?",
+        "time": "2026-12-10T02:14:54.949Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Marco Bianchi",
+        "text": "Probably homemade pizza. And you?",
+        "time": "2026-12-10T02:15:44.676Z",
+        "read": true
+      },
+      {
+        "from": "Marco Bianchi",
+        "to": "Harry Mitchell",
+        "text": "I love plov. It's traditional dish from my country.",
+        "time": "2026-12-10T02:18:13.541Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Marco Bianchi",
+        "text": "Oh nice, I'd love to try it. \"A traditional dish\" — don't forget the little \"a\" 😉",
+        "time": "2026-12-10T02:20:48.600Z",
+        "read": true
+      },
+      {
+        "from": "Marco Bianchi",
+        "to": "Harry Mitchell",
+        "text": "Maybe I teach you to cook it one day!",
+        "time": "2026-12-10T02:21:18.706Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Marco Bianchi",
+        "text": "Deal! \"Maybe I'll teach you\" — it would be great.",
+        "time": "2026-12-10T02:24:10.361Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "65a57e00-ca3b-424c-aee7-f876ee1ecf1f",
+        "name": "Mio Suzuki",
+        "native": "Japanese",
+        "learning": "Italian"
+      },
+      {
+        "id": "227c289b-7220-4849-8936-7dd7151bc800",
+        "name": "Federico Gallo",
+        "native": "Italian",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "Italian",
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Mio Suzuki",
+        "to": "Federico Gallo",
+        "text": "Ieri ho andato al cinema con un amico.",
+        "time": "2026-11-29T10:20:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Federico Gallo",
+        "to": "Mio Suzuki",
+        "text": "Che bello! Piccola correzione: \"Ieri sono andato al cinema\". Con \"andare\" si usa \"essere\", non \"avere\".",
+        "time": "2026-11-29T10:21:59.749Z",
+        "read": true
+      },
+      {
+        "from": "Mio Suzuki",
+        "to": "Federico Gallo",
+        "text": "Ah, capito! Ieri sono andato al cinema.",
+        "time": "2026-11-29T10:26:06.473Z",
+        "read": true
+      },
+      {
+        "from": "Federico Gallo",
+        "to": "Mio Suzuki",
+        "text": "Perfetto! Che film avete visto?",
+        "time": "2026-11-29T10:27:43.855Z",
+        "read": true
+      },
+      {
+        "from": "Mio Suzuki",
+        "to": "Federico Gallo",
+        "text": "Un film italiano, ma non ho capito tutto.",
+        "time": "2026-11-29T10:29:52.028Z",
+        "read": true
+      },
+      {
+        "from": "Federico Gallo",
+        "to": "Mio Suzuki",
+        "text": "Succede, non preoccuparti. Con i sottotitoli aiuta molto!",
+        "time": "2026-11-29T10:32:29.592Z",
+        "read": true
+      },
+      {
+        "from": "Mio Suzuki",
+        "to": "Federico Gallo",
+        "text": "Sì, la prossima volta uso i sottotitoli.",
+        "time": "2026-11-29T10:33:11.971Z",
+        "read": true
+      },
+      {
+        "from": "Federico Gallo",
+        "to": "Mio Suzuki",
+        "text": "Ottima idea 👍",
+        "time": "2026-11-29T10:34:42.273Z",
+        "read": true
+      },
+      {
+        "from": "Federico Gallo",
+        "to": "Mio Suzuki",
+        "text": "Shall we switch to Japanese now? Now it's my turn to practise 😄",
+        "time": "2026-11-29T10:35:42.273Z",
+        "read": true
+      },
+      {
+        "from": "Mio Suzuki",
+        "to": "Federico Gallo",
+        "text": "Of course, let's do it!",
+        "time": "2026-11-29T10:38:42.273Z",
+        "read": true
+      },
+      {
+        "from": "Federico Gallo",
+        "to": "Mio Suzuki",
+        "text": "こんにちは！今日は日本語のテストがありました。",
+        "time": "2026-11-29T10:41:57.657Z",
+        "read": true
+      },
+      {
+        "from": "Mio Suzuki",
+        "to": "Federico Gallo",
+        "text": "お疲れさまでした！どうでしたか？",
+        "time": "2026-11-29T10:46:39.617Z",
+        "read": true
+      },
+      {
+        "from": "Federico Gallo",
+        "to": "Mio Suzuki",
+        "text": "ちょっとむずかしかったです。でも、たのしかったです。",
+        "time": "2026-11-29T10:47:53.030Z",
+        "read": true
+      },
+      {
+        "from": "Mio Suzuki",
+        "to": "Federico Gallo",
+        "text": "結果が出たら教えてくださいね。",
+        "time": "2026-11-29T10:51:12.024Z",
+        "read": true
+      },
+      {
+        "from": "Federico Gallo",
+        "to": "Mio Suzuki",
+        "text": "はい、そうします。ありがとうございます、Mioさん。",
+        "time": "2026-11-29T10:52:28.287Z",
+        "read": true
+      },
+      {
+        "from": "Mio Suzuki",
+        "to": "Federico Gallo",
+        "text": "どういたしまして！またいつでも話しましょう。",
+        "time": "2026-11-29T10:54:12.113Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "deebdb48-47d5-4411-966a-4553a2d9623e",
+        "name": "Sophie Turner",
+        "native": "English",
+        "learning": "Japanese"
+      },
+      {
+        "id": "51f27e30-7dcb-412c-a6ff-66a648d55be8",
+        "name": "Ren Kobayashi",
+        "native": "Japanese",
+        "learning": "English"
+      }
+    ],
+    "languages": [
+      "Japanese",
+      "English"
+    ],
+    "messages": [
+      {
+        "from": "Sophie Turner",
+        "to": "Ren Kobayashi",
+        "text": "はじめまして、Sophieです。日本語を勉強しています。",
+        "time": "2026-12-04T03:48:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Sophie Turner",
+        "text": "はじめまして！Renです。よろしくお願いします😊",
+        "time": "2026-12-04T03:48:35.818Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Ren Kobayashi",
+        "text": "よろしくお願いします。わたしは大学生です。",
+        "time": "2026-12-04T03:48:53.845Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Sophie Turner",
+        "text": "そうなんですね！何を勉強していますか？",
+        "time": "2026-12-04T03:53:36.558Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Ren Kobayashi",
+        "text": "コンピューターを勉強しています。Renさんは？",
+        "time": "2026-12-04T03:58:12.514Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Sophie Turner",
+        "text": "私は会社員です。IT関係の仕事をしています。",
+        "time": "2026-12-04T03:59:35.156Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Ren Kobayashi",
+        "text": "すごいですね！日本語はむずかしいですが、おもしろいです。",
+        "time": "2026-12-04T04:03:06.599Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Sophie Turner",
+        "text": "とても上手ですよ！「難しいですが、面白いです」と漢字で書くこともできます。",
+        "time": "2026-12-04T04:06:13.985Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Ren Kobayashi",
+        "text": "ありがとうございます。漢字をもっと勉強します。",
+        "time": "2026-12-04T04:07:09.971Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Sophie Turner",
+        "text": "頑張ってください！応援しています。",
+        "time": "2026-12-04T04:10:19.645Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Sophie Turner",
+        "text": "Shall we switch to English now? Now it's my turn to practise 😄",
+        "time": "2026-12-04T04:14:19.645Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Ren Kobayashi",
+        "text": "Of course, let's do it!",
+        "time": "2026-12-04T04:17:19.645Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Sophie Turner",
+        "text": "Sophie, I have an English exam next week and I am nervous.",
+        "time": "2026-12-04T04:19:05.124Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Ren Kobayashi",
+        "text": "Don't worry, you'll do fine! What part worries you most?",
+        "time": "2026-12-04T04:23:36.207Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Sophie Turner",
+        "text": "Speaking. I forget words when I speak.",
+        "time": "2026-12-04T04:25:35.598Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Ren Kobayashi",
+        "text": "Totally normal. When that happens, explain it another way: \"the thing you use to…\" People do it all the time.",
+        "time": "2026-12-04T04:29:16.266Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Sophie Turner",
+        "text": "This is good trick! Can we practice speaking now?",
+        "time": "2026-12-04T04:34:31.507Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Ren Kobayashi",
+        "text": "Of course. Describe your morning routine in 3-4 sentences.",
+        "time": "2026-12-04T04:37:45.176Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Sophie Turner",
+        "text": "I wake up at seven. I drink coffee and I read news. Then I go to university by bus. I am arrive at nine.",
+        "time": "2026-12-04T04:41:10.723Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Ren Kobayashi",
+        "text": "Very clear! Only one fix: \"I arrive at nine\" — no \"am\". Great job!",
+        "time": "2026-12-04T04:44:47.999Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Sophie Turner",
+        "text": "Thank you so much, Sophie! 🙏",
+        "time": "2026-12-04T04:45:55.309Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Ren Kobayashi",
+        "text": "Anytime. Good luck next week!",
+        "time": "2026-12-04T04:51:04.433Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "6e31b5f2-9aef-40f6-90c5-118094ec447d",
+        "name": "Sakura Ito",
+        "native": "Japanese",
+        "learning": "English"
+      },
+      {
+        "id": "eb3f29b0-61b6-49e9-8bd4-cf2297bd19b9",
+        "name": "Artem Kuznetsov",
+        "native": "Russian",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Sakura Ito",
+        "to": "Artem Kuznetsov",
+        "text": "週末は何をしましたか？",
+        "time": "2026-11-27T06:39:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Artem Kuznetsov",
+        "to": "Sakura Ito",
+        "text": "土曜日に友だちと映画を見ます。",
+        "time": "2026-11-27T06:40:43.044Z",
+        "read": true
+      },
+      {
+        "from": "Sakura Ito",
+        "to": "Artem Kuznetsov",
+        "text": "いいですね！ちょっとだけ直しますね。過去のことは「見ました」と言います。",
+        "time": "2026-11-27T06:45:40.131Z",
+        "read": true
+      },
+      {
+        "from": "Artem Kuznetsov",
+        "to": "Sakura Ito",
+        "text": "あ、見ました！映画はおもしろかったです。",
+        "time": "2026-11-27T06:48:29.716Z",
+        "read": true
+      },
+      {
+        "from": "Sakura Ito",
+        "to": "Artem Kuznetsov",
+        "text": "完璧です！どんな映画でしたか？",
+        "time": "2026-11-27T06:49:37.257Z",
+        "read": true
+      },
+      {
+        "from": "Artem Kuznetsov",
+        "to": "Sakura Ito",
+        "text": "アニメの映画です。とてもきれいでした。",
+        "time": "2026-11-27T06:53:07.067Z",
+        "read": true
+      },
+      {
+        "from": "Sakura Ito",
+        "to": "Artem Kuznetsov",
+        "text": "日本のアニメですか？",
+        "time": "2026-11-27T06:56:56.541Z",
+        "read": true
+      },
+      {
+        "from": "Artem Kuznetsov",
+        "to": "Sakura Ito",
+        "text": "はい、そうです。日本のアニメがだいすきです。",
+        "time": "2026-11-27T06:59:52.705Z",
+        "read": true
+      },
+      {
+        "from": "Sakura Ito",
+        "to": "Artem Kuznetsov",
+        "text": "うれしいです😊 おすすめを教えましょうか？",
+        "time": "2026-11-27T07:03:36.615Z",
+        "read": true
+      },
+      {
+        "from": "Artem Kuznetsov",
+        "to": "Sakura Ito",
+        "text": "はい、おねがいします！",
+        "time": "2026-11-27T07:03:59.450Z",
+        "read": true
+      },
+      {
+        "from": "Artem Kuznetsov",
+        "to": "Sakura Ito",
+        "text": "Thanks for the practice, Sakura! In my language we say \"Спасибо\" 😊",
+        "time": "2026-11-27T07:08:59.450Z",
+        "read": true
+      },
+      {
+        "from": "Sakura Ito",
+        "to": "Artem Kuznetsov",
+        "text": "Anytime, Artem! Talk soon 👋",
+        "time": "2026-11-27T07:15:59.450Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "c74040f5-0cb1-472f-86f1-3b6b735a3eb2",
+        "name": "Matteo Greco",
+        "native": "Italian",
+        "learning": "English"
+      },
+      {
+        "id": "b9777120-7290-47d5-96a8-ff22c23a87b2",
+        "name": "Sergey Popov",
+        "native": "Russian",
+        "learning": "Italian"
+      }
+    ],
+    "languages": [
+      "Italian"
+    ],
+    "messages": [
+      {
+        "from": "Sergey Popov",
+        "to": "Matteo Greco",
+        "text": "Qual è il tuo piatto preferito, Matteo?",
+        "time": "2026-12-04T15:46:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Matteo Greco",
+        "to": "Sergey Popov",
+        "text": "Sicuramente la lasagna della nonna! E il tuo?",
+        "time": "2026-12-04T15:49:40.765Z",
+        "read": true
+      },
+      {
+        "from": "Sergey Popov",
+        "to": "Matteo Greco",
+        "text": "Mi piace molto la pizza margherita.",
+        "time": "2026-12-04T15:52:44.384Z",
+        "read": true
+      },
+      {
+        "from": "Matteo Greco",
+        "to": "Sergey Popov",
+        "text": "Classica e sempre buona! Sai che in Italia non si mette l'ananas? 😂",
+        "time": "2026-12-04T15:56:49.751Z",
+        "read": true
+      },
+      {
+        "from": "Sergey Popov",
+        "to": "Matteo Greco",
+        "text": "Lo so, lo so! Non lo faccio mai.",
+        "time": "2026-12-04T15:57:54.088Z",
+        "read": true
+      },
+      {
+        "from": "Matteo Greco",
+        "to": "Sergey Popov",
+        "text": "Bravo! Un'altra regola: il cappuccino si beve solo la mattina.",
+        "time": "2026-12-04T15:58:53.295Z",
+        "read": true
+      },
+      {
+        "from": "Sergey Popov",
+        "to": "Matteo Greco",
+        "text": "Davvero? Io lo bevo anche dopo cena!",
+        "time": "2026-12-04T15:59:16.804Z",
+        "read": true
+      },
+      {
+        "from": "Matteo Greco",
+        "to": "Sergey Popov",
+        "text": "Allora al bar ti guarderebbero male 😄",
+        "time": "2026-12-04T16:02:10.724Z",
+        "read": true
+      },
+      {
+        "from": "Sergey Popov",
+        "to": "Matteo Greco",
+        "text": "Ahah, imparo qualcosa di nuovo ogni giorno!",
+        "time": "2026-12-04T16:04:36.315Z",
+        "read": true
+      },
+      {
+        "from": "Sergey Popov",
+        "to": "Matteo Greco",
+        "text": "Thanks for the practice, Matteo! In my language we say \"Спасибо\" 😊",
+        "time": "2026-12-04T16:11:36.315Z",
+        "read": true
+      },
+      {
+        "from": "Matteo Greco",
+        "to": "Sergey Popov",
+        "text": "Anytime, Sergey! Talk soon 👋",
+        "time": "2026-12-04T16:19:36.315Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "d4dc2155-437d-46d6-8216-6637ce8d44c9",
+        "name": "Anna Volkova",
+        "native": "Russian",
+        "learning": "English"
+      },
+      {
+        "id": "cd026216-dcbb-4057-9c8a-6920d8ac3fc6",
+        "name": "Isla Cooper",
+        "native": "English",
+        "learning": "Italian"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "messages": [
+      {
+        "from": "Anna Volkova",
+        "to": "Isla Cooper",
+        "text": "Do you play any instrument, Isla?",
+        "time": "2026-12-03T12:32:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Anna Volkova",
+        "text": "I play guitar, badly 😄 Do you?",
+        "time": "2026-12-03T12:35:55.083Z",
+        "read": true
+      },
+      {
+        "from": "Anna Volkova",
+        "to": "Isla Cooper",
+        "text": "I play piano from childhood.",
+        "time": "2026-12-03T12:37:06.237Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Anna Volkova",
+        "text": "\"Since childhood\" — nice! Do you have a favourite composer?",
+        "time": "2026-12-03T12:39:11.672Z",
+        "read": true
+      },
+      {
+        "from": "Anna Volkova",
+        "to": "Isla Cooper",
+        "text": "Chopin, I think. His music is very calm.",
+        "time": "2026-12-03T12:39:53.567Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Anna Volkova",
+        "text": "Beautiful choice. Could you recommend a piece for me to listen to?",
+        "time": "2026-12-03T12:43:49.246Z",
+        "read": true
+      },
+      {
+        "from": "Anna Volkova",
+        "to": "Isla Cooper",
+        "text": "Try Nocturne in E flat, it is my favourite.",
+        "time": "2026-12-03T12:45:00.715Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Anna Volkova",
+        "text": "Adding it to my playlist right now 🎶",
+        "time": "2026-12-03T12:48:40.791Z",
+        "read": true
+      },
+      {
+        "from": "Anna Volkova",
+        "to": "Isla Cooper",
+        "text": "I hope you like it!",
+        "time": "2026-12-03T12:51:15.106Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Anna Volkova",
+        "text": "I'm sure I will.",
+        "time": "2026-12-03T12:53:41.188Z",
+        "read": true
+      },
+      {
+        "from": "Anna Volkova",
+        "to": "Isla Cooper",
+        "text": "Thanks for the practice, Isla! In my language we say \"Спасибо\" 😊",
+        "time": "2026-12-03T12:55:41.188Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Anna Volkova",
+        "text": "Anytime, Anna! Talk soon 👋",
+        "time": "2026-12-03T12:58:41.188Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "7c883442-0308-4243-a533-f8838449b887",
+        "name": "Maria Petrova",
+        "native": "Russian",
+        "learning": "English"
+      },
+      {
+        "id": "c361e610-8ba9-45f7-aec5-369266763eb1",
+        "name": "Liam O'Connor",
+        "native": "English",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "messages": [
+      {
+        "from": "Maria Petrova",
+        "to": "Liam O'Connor",
+        "text": "Hello Liam! Nice to meet you. My name is Maria. I am learning English since one year.",
+        "time": "2026-12-08T10:32:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Maria Petrova",
+        "text": "Hi Maria! Great to meet you 😊 Small tip: we say \"I've been learning English for a year.\" Your English is already really good!",
+        "time": "2026-12-08T10:36:47.620Z",
+        "read": true
+      },
+      {
+        "from": "Maria Petrova",
+        "to": "Liam O'Connor",
+        "text": "Thank you! \"I have been learning English for one year.\" Right?",
+        "time": "2026-12-08T10:38:48.766Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Maria Petrova",
+        "text": "Perfect! What made you start learning?",
+        "time": "2026-12-08T10:43:26.639Z",
+        "read": true
+      },
+      {
+        "from": "Maria Petrova",
+        "to": "Liam O'Connor",
+        "text": "I want to travel and I want a job in international company.",
+        "time": "2026-12-08T10:48:06.496Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Maria Petrova",
+        "text": "Nice goals! Just a tiny fix: \"an international company\". Where would you like to travel first?",
+        "time": "2026-12-08T10:49:40.038Z",
+        "read": true
+      },
+      {
+        "from": "Maria Petrova",
+        "to": "Liam O'Connor",
+        "text": "Maybe London. And you, what do you do?",
+        "time": "2026-12-08T10:50:06.119Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Maria Petrova",
+        "text": "I work in a bookshop and I'm studying in my free time too. We can help each other 😄",
+        "time": "2026-12-08T10:53:42.938Z",
+        "read": true
+      },
+      {
+        "from": "Maria Petrova",
+        "to": "Liam O'Connor",
+        "text": "Yes, that is great idea!",
+        "time": "2026-12-08T10:56:20.749Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Maria Petrova",
+        "text": "\"That's a great idea!\" — you're nearly there. Talk tomorrow?",
+        "time": "2026-12-08T10:59:03.579Z",
+        "read": true
+      },
+      {
+        "from": "Maria Petrova",
+        "to": "Liam O'Connor",
+        "text": "Yes, see you tomorrow!",
+        "time": "2026-12-08T11:02:05.803Z",
+        "read": true
+      },
+      {
+        "from": "Maria Petrova",
+        "to": "Liam O'Connor",
+        "text": "Thanks for the practice, Liam! In my language we say \"Спасибо\" 😊",
+        "time": "2026-12-08T11:08:05.803Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Maria Petrova",
+        "text": "Anytime, Maria! Talk soon 👋",
+        "time": "2026-12-08T11:16:05.803Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "0705fd11-0a34-4d03-a758-dff99ee60508",
+        "name": "Ivan Morozov",
+        "native": "Russian",
+        "learning": "English"
+      },
+      {
+        "id": "700fb0a6-e1b6-475a-8fea-1529ff6b0ce0",
+        "name": "Daniel Reed",
+        "native": "English",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "messages": [
+      {
+        "from": "Daniel Reed",
+        "to": "Ivan Morozov",
+        "text": "Hey Ivan, how was your weekend?",
+        "time": "2026-11-25T23:27:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Ivan Morozov",
+        "to": "Daniel Reed",
+        "text": "Hi Daniel! It was good. On Saturday I go to the mountains with my friends.",
+        "time": "2026-11-25T23:32:13.736Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Ivan Morozov",
+        "text": "Sounds amazing! Quick note: \"I went to the mountains\" — \"go\" is irregular: go, went, gone.",
+        "time": "2026-11-25T23:32:47.258Z",
+        "read": true
+      },
+      {
+        "from": "Ivan Morozov",
+        "to": "Daniel Reed",
+        "text": "Ah, I went to the mountains. We were walking five hours!",
+        "time": "2026-11-25T23:37:18.913Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Ivan Morozov",
+        "text": "Five hours, wow! You could also say \"we walked for five hours\". Was the weather nice?",
+        "time": "2026-11-25T23:40:56.463Z",
+        "read": true
+      },
+      {
+        "from": "Ivan Morozov",
+        "to": "Daniel Reed",
+        "text": "Yes, sunny but very cold in the top.",
+        "time": "2026-11-25T23:43:10.581Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Ivan Morozov",
+        "text": "\"At the top\" 🙂 Did you take photos?",
+        "time": "2026-11-25T23:46:43.212Z",
+        "read": true
+      },
+      {
+        "from": "Ivan Morozov",
+        "to": "Daniel Reed",
+        "text": "Of course! I will send you one later.",
+        "time": "2026-11-25T23:48:20.531Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Ivan Morozov",
+        "text": "Please do! I'd love to see it.",
+        "time": "2026-11-25T23:52:44.542Z",
+        "read": true
+      },
+      {
+        "from": "Ivan Morozov",
+        "to": "Daniel Reed",
+        "text": "Thanks for the practice, Daniel! In my language we say \"Спасибо\" 😊",
+        "time": "2026-11-25T23:57:44.542Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Ivan Morozov",
+        "text": "Anytime, Ivan! Talk soon 👋",
+        "time": "2026-11-26T00:02:44.542Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "bc367898-18d1-46fb-b952-9e3c4a1e9e32",
+        "name": "Olga Smirnova",
+        "native": "Russian",
+        "learning": "English"
+      },
+      {
+        "id": "deebdb48-47d5-4411-966a-4553a2d9623e",
+        "name": "Sophie Turner",
+        "native": "English",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "messages": [
+      {
+        "from": "Olga Smirnova",
+        "to": "Sophie Turner",
+        "text": "Sophie, can you recommend me a film in English for practice?",
+        "time": "2026-12-04T03:48:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Olga Smirnova",
+        "text": "Sure! Try watching something with English subtitles first. Do you like comedies or thrillers?",
+        "time": "2026-12-04T03:52:39.778Z",
+        "read": true
+      },
+      {
+        "from": "Olga Smirnova",
+        "to": "Sophie Turner",
+        "text": "I like comedy. But I don't understand when they speak fast.",
+        "time": "2026-12-04T03:56:06.406Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Olga Smirnova",
+        "text": "That's normal! Pause and repeat lines out loud — it's called shadowing, and it really helps.",
+        "time": "2026-12-04T03:56:31.719Z",
+        "read": true
+      },
+      {
+        "from": "Olga Smirnova",
+        "to": "Sophie Turner",
+        "text": "Shadowing, I will try. Which series is good?",
+        "time": "2026-12-04T04:00:42.413Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Olga Smirnova",
+        "text": "\"Friends\" is a classic for learners, the language is everyday and clear.",
+        "time": "2026-12-04T04:05:54.985Z",
+        "read": true
+      },
+      {
+        "from": "Olga Smirnova",
+        "to": "Sophie Turner",
+        "text": "Thanks! Tonight I watch first episode.",
+        "time": "2026-12-04T04:10:39.295Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Olga Smirnova",
+        "text": "\"I'll watch the first episode tonight.\" Let me know how it goes!",
+        "time": "2026-12-04T04:12:32.906Z",
+        "read": true
+      },
+      {
+        "from": "Olga Smirnova",
+        "to": "Sophie Turner",
+        "text": "Thanks for the practice, Sophie! In my language we say \"Спасибо\" 😊",
+        "time": "2026-12-04T04:15:32.906Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Olga Smirnova",
+        "text": "Anytime, Olga! Talk soon 👋",
+        "time": "2026-12-04T04:20:32.906Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "eb3f29b0-61b6-49e9-8bd4-cf2297bd19b9",
+        "name": "Artem Kuznetsov",
+        "native": "Russian",
+        "learning": "Japanese"
+      },
+      {
+        "id": "65a57e00-ca3b-424c-aee7-f876ee1ecf1f",
+        "name": "Mio Suzuki",
+        "native": "Japanese",
+        "learning": "Italian"
+      }
+    ],
+    "languages": [
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Artem Kuznetsov",
+        "to": "Mio Suzuki",
+        "text": "Mioさん、日本の食べ物で何がいちばん有名ですか？",
+        "time": "2026-11-29T10:20:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Mio Suzuki",
+        "to": "Artem Kuznetsov",
+        "text": "やっぱり寿司とラーメンだと思います。Artemさんは食べたことがありますか？",
+        "time": "2026-11-29T10:24:50.394Z",
+        "read": true
+      },
+      {
+        "from": "Artem Kuznetsov",
+        "to": "Mio Suzuki",
+        "text": "すしはあります。ラーメンはまだです。",
+        "time": "2026-11-29T10:29:34.186Z",
+        "read": true
+      },
+      {
+        "from": "Mio Suzuki",
+        "to": "Artem Kuznetsov",
+        "text": "ぜひ食べてみてください。味噌ラーメンがおすすめですよ。",
+        "time": "2026-11-29T10:31:54.031Z",
+        "read": true
+      },
+      {
+        "from": "Artem Kuznetsov",
+        "to": "Mio Suzuki",
+        "text": "みそラーメン、メモします！",
+        "time": "2026-11-29T10:33:16.883Z",
+        "read": true
+      },
+      {
+        "from": "Mio Suzuki",
+        "to": "Artem Kuznetsov",
+        "text": "「味噌」の漢字、覚えていますか？",
+        "time": "2026-11-29T10:35:27.826Z",
+        "read": true
+      },
+      {
+        "from": "Artem Kuznetsov",
+        "to": "Mio Suzuki",
+        "text": "いいえ、まだです。むずかしいですか？",
+        "time": "2026-11-29T10:39:47.772Z",
+        "read": true
+      },
+      {
+        "from": "Mio Suzuki",
+        "to": "Artem Kuznetsov",
+        "text": "少し難しいですが、毎日書けば大丈夫です。",
+        "time": "2026-11-29T10:42:46.736Z",
+        "read": true
+      },
+      {
+        "from": "Artem Kuznetsov",
+        "to": "Mio Suzuki",
+        "text": "がんばります！",
+        "time": "2026-11-29T10:45:11.271Z",
+        "read": true
+      },
+      {
+        "from": "Artem Kuznetsov",
+        "to": "Mio Suzuki",
+        "text": "Thanks for the practice, Mio! In my language we say \"Спасибо\" 😊",
+        "time": "2026-11-29T10:48:11.271Z",
+        "read": true
+      },
+      {
+        "from": "Mio Suzuki",
+        "to": "Artem Kuznetsov",
+        "text": "Anytime, Artem! Talk soon 👋",
+        "time": "2026-11-29T10:56:11.271Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "7ad21380-c904-4cf6-82d3-ffea39e6efcb",
+        "name": "Polina Lebedeva",
+        "native": "Russian",
+        "learning": "Japanese"
+      },
+      {
+        "id": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+        "name": "Aoi Nakamura",
+        "native": "Japanese",
+        "learning": "English"
+      }
+    ],
+    "languages": [
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Polina Lebedeva",
+        "to": "Aoi Nakamura",
+        "text": "おはようございます！",
+        "time": "2026-12-09T17:25:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Polina Lebedeva",
+        "text": "おはようございます！今日は早いですね。",
+        "time": "2026-12-09T17:27:01.840Z",
+        "read": true
+      },
+      {
+        "from": "Polina Lebedeva",
+        "to": "Aoi Nakamura",
+        "text": "はい、毎朝六時に起きます。そして、コーヒーを飲みます。",
+        "time": "2026-12-09T17:28:27.073Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Polina Lebedeva",
+        "text": "素晴らしいです！「六時に起きます」はとても自然ですよ。",
+        "time": "2026-12-09T17:32:20.147Z",
+        "read": true
+      },
+      {
+        "from": "Polina Lebedeva",
+        "to": "Aoi Nakamura",
+        "text": "仕事の前に、30分日本語を勉強します。",
+        "time": "2026-12-09T17:32:50.577Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Polina Lebedeva",
+        "text": "すごい！毎日続けるのが大事ですよ。",
+        "time": "2026-12-09T17:37:07.552Z",
+        "read": true
+      },
+      {
+        "from": "Polina Lebedeva",
+        "to": "Aoi Nakamura",
+        "text": "ありがとうございます。きょうもがんばります。",
+        "time": "2026-12-09T17:40:46.900Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Polina Lebedeva",
+        "text": "私もがんばります！",
+        "time": "2026-12-09T17:45:03.884Z",
+        "read": true
+      },
+      {
+        "from": "Polina Lebedeva",
+        "to": "Aoi Nakamura",
+        "text": "Thanks for the practice, Aoi! In my language we say \"Спасибо\" 😊",
+        "time": "2026-12-09T17:49:03.884Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Polina Lebedeva",
+        "text": "Anytime, Polina! Talk soon 👋",
+        "time": "2026-12-09T17:52:03.884Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "2e05ce35-6f83-400b-91fc-56ff440bb6b0",
+        "name": "Nikita Orlov",
+        "native": "Russian",
+        "learning": "Japanese"
+      },
+      {
+        "id": "22a4ca62-190e-47e6-b8a8-2084ef6c0b77",
+        "name": "Yuki Sato",
+        "native": "Japanese",
+        "learning": "English"
+      }
+    ],
+    "languages": [
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Nikita Orlov",
+        "to": "Yuki Sato",
+        "text": "Yukiさんの趣味は何ですか？",
+        "time": "2026-11-24T21:13:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Yuki Sato",
+        "to": "Nikita Orlov",
+        "text": "私の趣味は写真と散歩です。Nikitaさんは？",
+        "time": "2026-11-24T21:17:48.606Z",
+        "read": true
+      },
+      {
+        "from": "Nikita Orlov",
+        "to": "Yuki Sato",
+        "text": "わたしのしゅみは音楽をききます。",
+        "time": "2026-11-24T21:22:19.915Z",
+        "read": true
+      },
+      {
+        "from": "Yuki Sato",
+        "to": "Nikita Orlov",
+        "text": "「音楽を聞くことです」と言うと、もっと自然ですよ。",
+        "time": "2026-11-24T21:27:34.054Z",
+        "read": true
+      },
+      {
+        "from": "Nikita Orlov",
+        "to": "Yuki Sato",
+        "text": "音楽を聞くことです。ありがとうございます！",
+        "time": "2026-11-24T21:30:34.710Z",
+        "read": true
+      },
+      {
+        "from": "Yuki Sato",
+        "to": "Nikita Orlov",
+        "text": "どんな音楽が好きですか？",
+        "time": "2026-11-24T21:30:55.772Z",
+        "read": true
+      },
+      {
+        "from": "Nikita Orlov",
+        "to": "Yuki Sato",
+        "text": "ロックとジャズが好きです。",
+        "time": "2026-11-24T21:32:46.691Z",
+        "read": true
+      },
+      {
+        "from": "Yuki Sato",
+        "to": "Nikita Orlov",
+        "text": "いいですね！私もジャズが好きです。",
+        "time": "2026-11-24T21:33:24.077Z",
+        "read": true
+      },
+      {
+        "from": "Nikita Orlov",
+        "to": "Yuki Sato",
+        "text": "こんど、おすすめのバンドをおしえてください。",
+        "time": "2026-11-24T21:34:57.458Z",
+        "read": true
+      },
+      {
+        "from": "Yuki Sato",
+        "to": "Nikita Orlov",
+        "text": "もちろん！",
+        "time": "2026-11-24T21:37:06.578Z",
+        "read": true
+      },
+      {
+        "from": "Nikita Orlov",
+        "to": "Yuki Sato",
+        "text": "Thanks for the practice, Yuki! In my language we say \"Спасибо\" 😊",
+        "time": "2026-11-24T21:38:06.578Z",
+        "read": true
+      },
+      {
+        "from": "Yuki Sato",
+        "to": "Nikita Orlov",
+        "text": "Anytime, Nikita! Talk soon 👋",
+        "time": "2026-11-24T21:44:06.578Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "b9777120-7290-47d5-96a8-ff22c23a87b2",
+        "name": "Sergey Popov",
+        "native": "Russian",
+        "learning": "Italian"
+      },
+      {
+        "id": "1458988e-2928-4e75-aba2-5e617ea67571",
+        "name": "Martina Costa",
+        "native": "Italian",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "Italian"
+    ],
+    "messages": [
+      {
+        "from": "Martina Costa",
+        "to": "Sergey Popov",
+        "text": "Che programmi hai per il weekend, Sergey?",
+        "time": "2026-12-13T10:40:32.424Z",
+        "read": true
+      },
+      {
+        "from": "Sergey Popov",
+        "to": "Martina Costa",
+        "text": "Sabato vado al mercato e domenica studio italiano.",
+        "time": "2026-12-13T10:41:14.373Z",
+        "read": true
+      },
+      {
+        "from": "Martina Costa",
+        "to": "Sergey Popov",
+        "text": "Molto bene! Al mercato puoi anche parlare con i venditori, è un ottimo esercizio.",
+        "time": "2026-12-13T10:44:17.287Z",
+        "read": true
+      },
+      {
+        "from": "Sergey Popov",
+        "to": "Martina Costa",
+        "text": "Hai ragione! Ma ho un po' di paura di sbagliare.",
+        "time": "2026-12-13T10:48:00.135Z",
+        "read": true
+      },
+      {
+        "from": "Martina Costa",
+        "to": "Sergey Popov",
+        "text": "Nessun problema, gli italiani apprezzano chi prova a parlare la loro lingua.",
+        "time": "2026-12-13T10:52:05.501Z",
+        "read": true
+      },
+      {
+        "from": "Sergey Popov",
+        "to": "Martina Costa",
+        "text": "Grazie, mi dai coraggio!",
+        "time": "2026-12-13T10:56:50.960Z",
+        "read": true
+      },
+      {
+        "from": "Martina Costa",
+        "to": "Sergey Popov",
+        "text": "Poi raccontami com'è andata!",
+        "time": "2026-12-13T10:58:04.153Z",
+        "read": true
+      },
+      {
+        "from": "Sergey Popov",
+        "to": "Martina Costa",
+        "text": "Certo, ti scrivo domenica sera.",
+        "time": "2026-12-13T11:00:17.252Z",
+        "read": true
+      },
+      {
+        "from": "Sergey Popov",
+        "to": "Martina Costa",
+        "text": "Thanks for the practice, Martina! In my language we say \"Спасибо\" 😊",
+        "time": "2026-12-13T11:08:17.252Z",
+        "read": true
+      },
+      {
+        "from": "Martina Costa",
+        "to": "Sergey Popov",
+        "text": "Anytime, Sergey! Talk soon 👋",
+        "time": "2026-12-13T11:09:17.252Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "eefe85f9-0bc1-4e72-9b2d-320176ee43ac",
+        "name": "Андрей Олегович",
+        "native": "Russian",
+        "learning": "English"
+      },
+      {
+        "id": "6e278e7e-b3b6-46ba-9bb0-a1025575ccc9",
+        "name": "Harry Mitchell",
+        "native": "English",
+        "learning": "Italian"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "messages": [
+      {
+        "from": "Андрей Олегович",
+        "to": "Harry Mitchell",
+        "text": "Yesterday I tried to cook pasta, but it was too salty 😅",
+        "time": "2026-12-04T21:03:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Андрей Олегович",
+        "text": "Haha, it happens to everyone! Did you taste it while cooking?",
+        "time": "2026-12-04T21:07:39.717Z",
+        "read": true
+      },
+      {
+        "from": "Андрей Олегович",
+        "to": "Harry Mitchell",
+        "text": "No, I forgot. Next time I will taste before.",
+        "time": "2026-12-04T21:11:57.900Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Андрей Олегович",
+        "text": "\"I'll taste it first\" or \"before serving\". Good plan!",
+        "time": "2026-12-04T21:17:04.413Z",
+        "read": true
+      },
+      {
+        "from": "Андрей Олегович",
+        "to": "Harry Mitchell",
+        "text": "What is your favourite food?",
+        "time": "2026-12-04T21:22:11.794Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Андрей Олегович",
+        "text": "Probably homemade pizza. And you?",
+        "time": "2026-12-04T21:25:16.479Z",
+        "read": true
+      },
+      {
+        "from": "Андрей Олегович",
+        "to": "Harry Mitchell",
+        "text": "I love plov. It's traditional dish from my country.",
+        "time": "2026-12-04T21:25:40.091Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Андрей Олегович",
+        "text": "Oh nice, I'd love to try it. \"A traditional dish\" — don't forget the little \"a\" 😉",
+        "time": "2026-12-04T21:26:52.154Z",
+        "read": true
+      },
+      {
+        "from": "Андрей Олегович",
+        "to": "Harry Mitchell",
+        "text": "Maybe I teach you to cook it one day!",
+        "time": "2026-12-04T21:30:35.640Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Андрей Олегович",
+        "text": "Deal! \"Maybe I'll teach you\" — it would be great.",
+        "time": "2026-12-04T21:32:20.426Z",
+        "read": true
+      },
+      {
+        "from": "Андрей Олегович",
+        "to": "Harry Mitchell",
+        "text": "Thanks for the practice, Harry! In my language we say \"Спасибо\" 😊",
+        "time": "2026-12-04T21:38:20.426Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Андрей Олегович",
+        "text": "Anytime, Андрей! Talk soon 👋",
+        "time": "2026-12-04T21:41:20.426Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "04850d6c-d37c-49e7-ac25-6a2c351eda37",
+        "name": "Ksenia Zaitseva",
+        "native": "Russian",
+        "learning": "Italian"
+      },
+      {
+        "id": "227c289b-7220-4849-8936-7dd7151bc800",
+        "name": "Federico Gallo",
+        "native": "Italian",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "Italian"
+    ],
+    "messages": [
+      {
+        "from": "Ksenia Zaitseva",
+        "to": "Federico Gallo",
+        "text": "Che musica ti piace, Federico?",
+        "time": "2026-12-12T12:53:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Federico Gallo",
+        "to": "Ksenia Zaitseva",
+        "text": "Mi piace il pop italiano, ma anche un po' di rock. E a te?",
+        "time": "2026-12-12T12:55:20.282Z",
+        "read": true
+      },
+      {
+        "from": "Ksenia Zaitseva",
+        "to": "Federico Gallo",
+        "text": "A me piace la musica classica. Suono il pianoforte.",
+        "time": "2026-12-12T12:59:44.408Z",
+        "read": true
+      },
+      {
+        "from": "Federico Gallo",
+        "to": "Ksenia Zaitseva",
+        "text": "Che bello! Da quanto tempo suoni?",
+        "time": "2026-12-12T13:03:35.722Z",
+        "read": true
+      },
+      {
+        "from": "Ksenia Zaitseva",
+        "to": "Federico Gallo",
+        "text": "Suono da dieci anni.",
+        "time": "2026-12-12T13:04:45.818Z",
+        "read": true
+      },
+      {
+        "from": "Federico Gallo",
+        "to": "Ksenia Zaitseva",
+        "text": "Complimenti! \"Suono il pianoforte da dieci anni\": usi già benissimo il presente con \"da\".",
+        "time": "2026-12-12T13:05:08.113Z",
+        "read": true
+      },
+      {
+        "from": "Ksenia Zaitseva",
+        "to": "Federico Gallo",
+        "text": "Grazie mille, sei gentile!",
+        "time": "2026-12-12T13:08:09.636Z",
+        "read": true
+      },
+      {
+        "from": "Federico Gallo",
+        "to": "Ksenia Zaitseva",
+        "text": "Figurati, è la verità 😊",
+        "time": "2026-12-12T13:10:30.137Z",
+        "read": true
+      },
+      {
+        "from": "Ksenia Zaitseva",
+        "to": "Federico Gallo",
+        "text": "Thanks for the practice, Federico! In my language we say \"Спасибо\" 😊",
+        "time": "2026-12-12T13:15:30.137Z",
+        "read": true
+      },
+      {
+        "from": "Federico Gallo",
+        "to": "Ksenia Zaitseva",
+        "text": "Anytime, Ksenia! Talk soon 👋",
+        "time": "2026-12-12T13:20:30.137Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "8c2c3571-985e-42e7-9f51-596d0ef841ad",
+        "name": "Dana Nurlanova",
+        "native": "Kazakh",
+        "learning": "English"
+      },
+      {
+        "id": "a2012552-d0df-4094-87ff-59030a2661c9",
+        "name": "Olivia Bennett",
+        "native": "English",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "messages": [
+      {
+        "from": "Dana Nurlanova",
+        "to": "Olivia Bennett",
+        "text": "Olivia, I have an English exam next week and I am nervous.",
+        "time": "2026-12-06T17:41:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Dana Nurlanova",
+        "text": "Don't worry, you'll do fine! What part worries you most?",
+        "time": "2026-12-06T17:42:05.062Z",
+        "read": true
+      },
+      {
+        "from": "Dana Nurlanova",
+        "to": "Olivia Bennett",
+        "text": "Speaking. I forget words when I speak.",
+        "time": "2026-12-06T17:46:10.822Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Dana Nurlanova",
+        "text": "Totally normal. When that happens, explain it another way: \"the thing you use to…\" People do it all the time.",
+        "time": "2026-12-06T17:48:50.411Z",
+        "read": true
+      },
+      {
+        "from": "Dana Nurlanova",
+        "to": "Olivia Bennett",
+        "text": "This is good trick! Can we practice speaking now?",
+        "time": "2026-12-06T17:49:28.542Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Dana Nurlanova",
+        "text": "Of course. Describe your morning routine in 3-4 sentences.",
+        "time": "2026-12-06T17:49:51.945Z",
+        "read": true
+      },
+      {
+        "from": "Dana Nurlanova",
+        "to": "Olivia Bennett",
+        "text": "I wake up at seven. I drink coffee and I read news. Then I go to university by bus. I am arrive at nine.",
+        "time": "2026-12-06T17:54:57.207Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Dana Nurlanova",
+        "text": "Very clear! Only one fix: \"I arrive at nine\" — no \"am\". Great job!",
+        "time": "2026-12-06T17:57:37.187Z",
+        "read": true
+      },
+      {
+        "from": "Dana Nurlanova",
+        "to": "Olivia Bennett",
+        "text": "Thank you so much, Olivia! 🙏",
+        "time": "2026-12-06T17:59:31.155Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Dana Nurlanova",
+        "text": "Anytime. Good luck next week!",
+        "time": "2026-12-06T18:04:09.170Z",
+        "read": true
+      },
+      {
+        "from": "Dana Nurlanova",
+        "to": "Olivia Bennett",
+        "text": "Thanks for the practice, Olivia! In my language we say \"Рахмет\" 😊",
+        "time": "2026-12-06T18:06:09.170Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Dana Nurlanova",
+        "text": "Anytime, Dana! Talk soon 👋",
+        "time": "2026-12-06T18:10:09.170Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "bcf3ba8f-e2fd-471c-9622-e3249e826111",
+        "name": "Alikhan Serikov",
+        "native": "Kazakh",
+        "learning": "English"
+      },
+      {
+        "id": "565114df-c743-4d5f-b0f0-759424f9a785",
+        "name": "Chloe Adams",
+        "native": "English",
+        "learning": "Italian"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "messages": [
+      {
+        "from": "Alikhan Serikov",
+        "to": "Chloe Adams",
+        "text": "Do you play any instrument, Chloe?",
+        "time": "2026-12-07T14:55:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Alikhan Serikov",
+        "text": "I play guitar, badly 😄 Do you?",
+        "time": "2026-12-07T14:59:31.081Z",
+        "read": true
+      },
+      {
+        "from": "Alikhan Serikov",
+        "to": "Chloe Adams",
+        "text": "I play piano from childhood.",
+        "time": "2026-12-07T15:02:11.839Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Alikhan Serikov",
+        "text": "\"Since childhood\" — nice! Do you have a favourite composer?",
+        "time": "2026-12-07T15:05:56.415Z",
+        "read": true
+      },
+      {
+        "from": "Alikhan Serikov",
+        "to": "Chloe Adams",
+        "text": "Chopin, I think. His music is very calm.",
+        "time": "2026-12-07T15:06:27.125Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Alikhan Serikov",
+        "text": "Beautiful choice. Could you recommend a piece for me to listen to?",
+        "time": "2026-12-07T15:11:29.867Z",
+        "read": true
+      },
+      {
+        "from": "Alikhan Serikov",
+        "to": "Chloe Adams",
+        "text": "Try Nocturne in E flat, it is my favourite.",
+        "time": "2026-12-07T15:15:04.669Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Alikhan Serikov",
+        "text": "Adding it to my playlist right now 🎶",
+        "time": "2026-12-07T15:17:37.577Z",
+        "read": true
+      },
+      {
+        "from": "Alikhan Serikov",
+        "to": "Chloe Adams",
+        "text": "I hope you like it!",
+        "time": "2026-12-07T15:19:43.933Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Alikhan Serikov",
+        "text": "I'm sure I will.",
+        "time": "2026-12-07T15:21:49.558Z",
+        "read": true
+      },
+      {
+        "from": "Alikhan Serikov",
+        "to": "Chloe Adams",
+        "text": "Thanks for the practice, Chloe! In my language we say \"Рахмет\" 😊",
+        "time": "2026-12-07T15:25:49.558Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Alikhan Serikov",
+        "text": "Anytime, Alikhan! Talk soon 👋",
+        "time": "2026-12-07T15:29:49.558Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "1dee79b1-2457-4d4b-910d-cbd2d87b229f",
+        "name": "Madina Abdrakhmanova",
+        "native": "Kazakh",
+        "learning": "English"
+      },
+      {
+        "id": "7e48b0e4-ef86-4847-9845-c5b836391d03",
+        "name": "Grace Hall",
+        "native": "English",
+        "learning": "Italian"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "messages": [
+      {
+        "from": "Madina Abdrakhmanova",
+        "to": "Grace Hall",
+        "text": "Hello Grace! Nice to meet you. My name is Madina. I am learning English since one year.",
+        "time": "2026-12-01T16:58:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Grace Hall",
+        "to": "Madina Abdrakhmanova",
+        "text": "Hi Madina! Great to meet you 😊 Small tip: we say \"I've been learning English for a year.\" Your English is already really good!",
+        "time": "2026-12-01T17:00:37.487Z",
+        "read": true
+      },
+      {
+        "from": "Madina Abdrakhmanova",
+        "to": "Grace Hall",
+        "text": "Thank you! \"I have been learning English for one year.\" Right?",
+        "time": "2026-12-01T17:04:56.285Z",
+        "read": true
+      },
+      {
+        "from": "Grace Hall",
+        "to": "Madina Abdrakhmanova",
+        "text": "Perfect! What made you start learning?",
+        "time": "2026-12-01T17:09:46.053Z",
+        "read": true
+      },
+      {
+        "from": "Madina Abdrakhmanova",
+        "to": "Grace Hall",
+        "text": "I want to travel and I want a job in international company.",
+        "time": "2026-12-01T17:10:26.986Z",
+        "read": true
+      },
+      {
+        "from": "Grace Hall",
+        "to": "Madina Abdrakhmanova",
+        "text": "Nice goals! Just a tiny fix: \"an international company\". Where would you like to travel first?",
+        "time": "2026-12-01T17:13:07.275Z",
+        "read": true
+      },
+      {
+        "from": "Madina Abdrakhmanova",
+        "to": "Grace Hall",
+        "text": "Maybe London. And you, what do you do?",
+        "time": "2026-12-01T17:13:27.068Z",
+        "read": true
+      },
+      {
+        "from": "Grace Hall",
+        "to": "Madina Abdrakhmanova",
+        "text": "I work in a bookshop and I'm studying in my free time too. We can help each other 😄",
+        "time": "2026-12-01T17:17:40.203Z",
+        "read": true
+      },
+      {
+        "from": "Madina Abdrakhmanova",
+        "to": "Grace Hall",
+        "text": "Yes, that is great idea!",
+        "time": "2026-12-01T17:22:04.568Z",
+        "read": true
+      },
+      {
+        "from": "Grace Hall",
+        "to": "Madina Abdrakhmanova",
+        "text": "\"That's a great idea!\" — you're nearly there. Talk tomorrow?",
+        "time": "2026-12-01T17:24:26.239Z",
+        "read": true
+      },
+      {
+        "from": "Madina Abdrakhmanova",
+        "to": "Grace Hall",
+        "text": "Yes, see you tomorrow!",
+        "time": "2026-12-01T17:25:44.195Z",
+        "read": true
+      },
+      {
+        "from": "Madina Abdrakhmanova",
+        "to": "Grace Hall",
+        "text": "Thanks for the practice, Grace! In my language we say \"Рахмет\" 😊",
+        "time": "2026-12-01T17:26:44.195Z",
+        "read": true
+      },
+      {
+        "from": "Grace Hall",
+        "to": "Madina Abdrakhmanova",
+        "text": "Anytime, Madina! Talk soon 👋",
+        "time": "2026-12-01T17:33:44.195Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "27e4a8e8-451e-4bd7-b4e5-af17e947f80b",
+        "name": "Timur Kassymov",
+        "native": "Kazakh",
+        "learning": "English"
+      },
+      {
+        "id": "09314997-fd80-49f7-b4ce-0e0295e08a5f",
+        "name": "Jack Thompson",
+        "native": "English",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "messages": [
+      {
+        "from": "Jack Thompson",
+        "to": "Timur Kassymov",
+        "text": "Hey Timur, how was your weekend?",
+        "time": "2026-12-03T03:25:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Timur Kassymov",
+        "to": "Jack Thompson",
+        "text": "Hi Jack! It was good. On Saturday I go to the mountains with my friends.",
+        "time": "2026-12-03T03:27:51.582Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Timur Kassymov",
+        "text": "Sounds amazing! Quick note: \"I went to the mountains\" — \"go\" is irregular: go, went, gone.",
+        "time": "2026-12-03T03:31:10.899Z",
+        "read": true
+      },
+      {
+        "from": "Timur Kassymov",
+        "to": "Jack Thompson",
+        "text": "Ah, I went to the mountains. We were walking five hours!",
+        "time": "2026-12-03T03:33:04.850Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Timur Kassymov",
+        "text": "Five hours, wow! You could also say \"we walked for five hours\". Was the weather nice?",
+        "time": "2026-12-03T03:37:43.895Z",
+        "read": true
+      },
+      {
+        "from": "Timur Kassymov",
+        "to": "Jack Thompson",
+        "text": "Yes, sunny but very cold in the top.",
+        "time": "2026-12-03T03:41:02.148Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Timur Kassymov",
+        "text": "\"At the top\" 🙂 Did you take photos?",
+        "time": "2026-12-03T03:45:35.758Z",
+        "read": true
+      },
+      {
+        "from": "Timur Kassymov",
+        "to": "Jack Thompson",
+        "text": "Of course! I will send you one later.",
+        "time": "2026-12-03T03:50:19.546Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Timur Kassymov",
+        "text": "Please do! I'd love to see it.",
+        "time": "2026-12-03T03:55:34.133Z",
+        "read": true
+      },
+      {
+        "from": "Timur Kassymov",
+        "to": "Jack Thompson",
+        "text": "Thanks for the practice, Jack! In my language we say \"Рахмет\" 😊",
+        "time": "2026-12-03T03:59:34.133Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Timur Kassymov",
+        "text": "Anytime, Timur! Talk soon 👋",
+        "time": "2026-12-03T04:00:34.133Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "3c5c19cf-4484-4414-9a9b-b90ef15af50d",
+        "name": "Aigerim Sadykova",
+        "native": "Kazakh",
+        "learning": "English"
+      },
+      {
+        "id": "a2012552-d0df-4094-87ff-59030a2661c9",
+        "name": "Olivia Bennett",
+        "native": "English",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "messages": [
+      {
+        "from": "Aigerim Sadykova",
+        "to": "Olivia Bennett",
+        "text": "Olivia, can you recommend me a film in English for practice?",
+        "time": "2026-11-26T13:50:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Aigerim Sadykova",
+        "text": "Sure! Try watching something with English subtitles first. Do you like comedies or thrillers?",
+        "time": "2026-11-26T13:50:57.101Z",
+        "read": true
+      },
+      {
+        "from": "Aigerim Sadykova",
+        "to": "Olivia Bennett",
+        "text": "I like comedy. But I don't understand when they speak fast.",
+        "time": "2026-11-26T13:55:12.781Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Aigerim Sadykova",
+        "text": "That's normal! Pause and repeat lines out loud — it's called shadowing, and it really helps.",
+        "time": "2026-11-26T13:58:46.897Z",
+        "read": true
+      },
+      {
+        "from": "Aigerim Sadykova",
+        "to": "Olivia Bennett",
+        "text": "Shadowing, I will try. Which series is good?",
+        "time": "2026-11-26T13:59:26.342Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Aigerim Sadykova",
+        "text": "\"Friends\" is a classic for learners, the language is everyday and clear.",
+        "time": "2026-11-26T14:03:13.192Z",
+        "read": true
+      },
+      {
+        "from": "Aigerim Sadykova",
+        "to": "Olivia Bennett",
+        "text": "Thanks! Tonight I watch first episode.",
+        "time": "2026-11-26T14:04:24.457Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Aigerim Sadykova",
+        "text": "\"I'll watch the first episode tonight.\" Let me know how it goes!",
+        "time": "2026-11-26T14:06:30.011Z",
+        "read": true
+      },
+      {
+        "from": "Aigerim Sadykova",
+        "to": "Olivia Bennett",
+        "text": "Thanks for the practice, Olivia! In my language we say \"Рахмет\" 😊",
+        "time": "2026-11-26T14:14:30.011Z",
+        "read": true
+      },
+      {
+        "from": "Olivia Bennett",
+        "to": "Aigerim Sadykova",
+        "text": "Anytime, Aigerim! Talk soon 👋",
+        "time": "2026-11-26T14:17:30.011Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "ccfd7184-349d-4116-8ea2-18164316196a",
+        "name": "Yerlan Zhumabekov",
+        "native": "Kazakh",
+        "learning": "Japanese"
+      },
+      {
+        "id": "45c995a9-f80b-4112-b6fc-e2d8c28e7759",
+        "name": "Haruka Tanaka",
+        "native": "Japanese",
+        "learning": "English"
+      }
+    ],
+    "languages": [
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Yerlan Zhumabekov",
+        "to": "Haruka Tanaka",
+        "text": "こんにちは！今日は日本語のテストがありました。",
+        "time": "2026-12-04T12:50:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Yerlan Zhumabekov",
+        "text": "お疲れさまでした！どうでしたか？",
+        "time": "2026-12-04T12:53:42.689Z",
+        "read": true
+      },
+      {
+        "from": "Yerlan Zhumabekov",
+        "to": "Haruka Tanaka",
+        "text": "ちょっとむずかしかったです。でも、たのしかったです。",
+        "time": "2026-12-04T12:58:46.474Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Yerlan Zhumabekov",
+        "text": "結果が出たら教えてくださいね。",
+        "time": "2026-12-04T12:59:05.142Z",
+        "read": true
+      },
+      {
+        "from": "Yerlan Zhumabekov",
+        "to": "Haruka Tanaka",
+        "text": "はい、そうします。ありがとうございます、Harukaさん。",
+        "time": "2026-12-04T13:02:26.445Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Yerlan Zhumabekov",
+        "text": "どういたしまして！またいつでも話しましょう。",
+        "time": "2026-12-04T13:07:07.769Z",
+        "read": true
+      },
+      {
+        "from": "Yerlan Zhumabekov",
+        "to": "Haruka Tanaka",
+        "text": "Thanks for the practice, Haruka! In my language we say \"Рахмет\" 😊",
+        "time": "2026-12-04T13:14:07.769Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Yerlan Zhumabekov",
+        "text": "Anytime, Yerlan! Talk soon 👋",
+        "time": "2026-12-04T13:20:07.769Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "e1f3126b-11d0-4d6e-be88-cc13241f8fbe",
+        "name": "Zarina Omarova",
+        "native": "Kazakh",
+        "learning": "Japanese"
+      },
+      {
+        "id": "51f27e30-7dcb-412c-a6ff-66a648d55be8",
+        "name": "Ren Kobayashi",
+        "native": "Japanese",
+        "learning": "English"
+      }
+    ],
+    "languages": [
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Zarina Omarova",
+        "to": "Ren Kobayashi",
+        "text": "はじめまして、Zarinaです。日本語を勉強しています。",
+        "time": "2026-12-02T00:07:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Zarina Omarova",
+        "text": "はじめまして！Renです。よろしくお願いします😊",
+        "time": "2026-12-02T00:08:52.528Z",
+        "read": true
+      },
+      {
+        "from": "Zarina Omarova",
+        "to": "Ren Kobayashi",
+        "text": "よろしくお願いします。わたしは大学生です。",
+        "time": "2026-12-02T00:13:41.599Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Zarina Omarova",
+        "text": "そうなんですね！何を勉強していますか？",
+        "time": "2026-12-02T00:14:17.403Z",
+        "read": true
+      },
+      {
+        "from": "Zarina Omarova",
+        "to": "Ren Kobayashi",
+        "text": "コンピューターを勉強しています。Renさんは？",
+        "time": "2026-12-02T00:18:45.653Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Zarina Omarova",
+        "text": "私は会社員です。IT関係の仕事をしています。",
+        "time": "2026-12-02T00:23:15.617Z",
+        "read": true
+      },
+      {
+        "from": "Zarina Omarova",
+        "to": "Ren Kobayashi",
+        "text": "すごいですね！日本語はむずかしいですが、おもしろいです。",
+        "time": "2026-12-02T00:28:12.792Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Zarina Omarova",
+        "text": "とても上手ですよ！「難しいですが、面白いです」と漢字で書くこともできます。",
+        "time": "2026-12-02T00:33:04.155Z",
+        "read": true
+      },
+      {
+        "from": "Zarina Omarova",
+        "to": "Ren Kobayashi",
+        "text": "ありがとうございます。漢字をもっと勉強します。",
+        "time": "2026-12-02T00:34:40.235Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Zarina Omarova",
+        "text": "頑張ってください！応援しています。",
+        "time": "2026-12-02T00:39:02.626Z",
+        "read": true
+      },
+      {
+        "from": "Zarina Omarova",
+        "to": "Ren Kobayashi",
+        "text": "Thanks for the practice, Ren! In my language we say \"Рахмет\" 😊",
+        "time": "2026-12-02T00:42:02.626Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Zarina Omarova",
+        "text": "Anytime, Zarina! Talk soon 👋",
+        "time": "2026-12-02T00:44:02.626Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "a36fd4fd-85fc-46d6-8d7e-7d233d72b645",
+        "name": "Bekzat Tulegenov",
+        "native": "Kazakh",
+        "learning": "Japanese"
+      },
+      {
+        "id": "07ff3cf7-f058-4f61-9133-fda79d08d65d",
+        "name": "Kenji Yamamoto",
+        "native": "Japanese",
+        "learning": "English"
+      }
+    ],
+    "languages": [
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Kenji Yamamoto",
+        "to": "Bekzat Tulegenov",
+        "text": "週末は何をしましたか？",
+        "time": "2026-12-04T17:32:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Bekzat Tulegenov",
+        "to": "Kenji Yamamoto",
+        "text": "土曜日に友だちと映画を見ます。",
+        "time": "2026-12-04T17:36:52.168Z",
+        "read": true
+      },
+      {
+        "from": "Kenji Yamamoto",
+        "to": "Bekzat Tulegenov",
+        "text": "いいですね！ちょっとだけ直しますね。過去のことは「見ました」と言います。",
+        "time": "2026-12-04T17:41:27.502Z",
+        "read": true
+      },
+      {
+        "from": "Bekzat Tulegenov",
+        "to": "Kenji Yamamoto",
+        "text": "あ、見ました！映画はおもしろかったです。",
+        "time": "2026-12-04T17:45:33.318Z",
+        "read": true
+      },
+      {
+        "from": "Kenji Yamamoto",
+        "to": "Bekzat Tulegenov",
+        "text": "完璧です！どんな映画でしたか？",
+        "time": "2026-12-04T17:46:22.153Z",
+        "read": true
+      },
+      {
+        "from": "Bekzat Tulegenov",
+        "to": "Kenji Yamamoto",
+        "text": "アニメの映画です。とてもきれいでした。",
+        "time": "2026-12-04T17:47:47.180Z",
+        "read": true
+      },
+      {
+        "from": "Kenji Yamamoto",
+        "to": "Bekzat Tulegenov",
+        "text": "日本のアニメですか？",
+        "time": "2026-12-04T17:52:11.959Z",
+        "read": true
+      },
+      {
+        "from": "Bekzat Tulegenov",
+        "to": "Kenji Yamamoto",
+        "text": "はい、そうです。日本のアニメがだいすきです。",
+        "time": "2026-12-04T17:55:23.077Z",
+        "read": true
+      },
+      {
+        "from": "Kenji Yamamoto",
+        "to": "Bekzat Tulegenov",
+        "text": "うれしいです😊 おすすめを教えましょうか？",
+        "time": "2026-12-04T17:56:39.428Z",
+        "read": true
+      },
+      {
+        "from": "Bekzat Tulegenov",
+        "to": "Kenji Yamamoto",
+        "text": "はい、おねがいします！",
+        "time": "2026-12-04T17:57:04.645Z",
+        "read": true
+      },
+      {
+        "from": "Bekzat Tulegenov",
+        "to": "Kenji Yamamoto",
+        "text": "Thanks for the practice, Kenji! In my language we say \"Рахмет\" 😊",
+        "time": "2026-12-04T18:01:04.645Z",
+        "read": true
+      },
+      {
+        "from": "Kenji Yamamoto",
+        "to": "Bekzat Tulegenov",
+        "text": "Anytime, Bekzat! Talk soon 👋",
+        "time": "2026-12-04T18:05:04.645Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "15dde4df-6bfa-4caa-9bb6-72553451ead2",
+        "name": "Aliya Mukhametova",
+        "native": "Kazakh",
+        "learning": "Italian"
+      },
+      {
+        "id": "e95caa52-4fec-4c55-9fc1-0179f57f44da",
+        "name": "Davide Ricci",
+        "native": "Italian",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "Italian"
+    ],
+    "messages": [
+      {
+        "from": "Aliya Mukhametova",
+        "to": "Davide Ricci",
+        "text": "Buongiorno Davide! Oggi ho un esame di italiano.",
+        "time": "2026-12-13T10:40:22.007Z",
+        "read": true
+      },
+      {
+        "from": "Davide Ricci",
+        "to": "Aliya Mukhametova",
+        "text": "In bocca al lupo!",
+        "time": "2026-12-13T10:43:59.128Z",
+        "read": true
+      },
+      {
+        "from": "Aliya Mukhametova",
+        "to": "Davide Ricci",
+        "text": "Crepi! Ho letto che si risponde così.",
+        "time": "2026-12-13T10:48:56.243Z",
+        "read": true
+      },
+      {
+        "from": "Davide Ricci",
+        "to": "Aliya Mukhametova",
+        "text": "Esatto, bravissimo! Vedrai che andrà benissimo.",
+        "time": "2026-12-13T10:53:05.458Z",
+        "read": true
+      },
+      {
+        "from": "Aliya Mukhametova",
+        "to": "Davide Ricci",
+        "text": "Ti racconto tutto stasera.",
+        "time": "2026-12-13T10:57:52.019Z",
+        "read": true
+      },
+      {
+        "from": "Davide Ricci",
+        "to": "Aliya Mukhametova",
+        "text": "Aspetto notizie! Ciao ciao 👋",
+        "time": "2026-12-13T10:58:17.252Z",
+        "read": true
+      },
+      {
+        "from": "Aliya Mukhametova",
+        "to": "Davide Ricci",
+        "text": "Thanks for the practice, Davide! In my language we say \"Рахмет\" 😊",
+        "time": "2026-12-13T11:01:17.252Z",
+        "read": false
+      },
+      {
+        "from": "Davide Ricci",
+        "to": "Aliya Mukhametova",
+        "text": "Anytime, Aliya! Talk soon 👋",
+        "time": "2026-12-13T11:09:17.252Z",
+        "read": false
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "0ca75855-5d2f-40be-bce1-ac3dde89bc34",
+        "name": "Dias Karimov",
+        "native": "Kazakh",
+        "learning": "Italian"
+      },
+      {
+        "id": "c74040f5-0cb1-472f-86f1-3b6b735a3eb2",
+        "name": "Matteo Greco",
+        "native": "Italian",
+        "learning": "English"
+      }
+    ],
+    "languages": [
+      "Italian"
+    ],
+    "messages": [
+      {
+        "from": "Dias Karimov",
+        "to": "Matteo Greco",
+        "text": "Ciao Matteo! Mi chiamo Dias. Studio italiano da sei mesi.",
+        "time": "2026-11-20T14:50:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Matteo Greco",
+        "to": "Dias Karimov",
+        "text": "Ciao Dias! Piacere di conoscerti 😊 Il tuo italiano è già molto buono!",
+        "time": "2026-11-20T14:53:57.777Z",
+        "read": true
+      },
+      {
+        "from": "Dias Karimov",
+        "to": "Matteo Greco",
+        "text": "Grazie! Ma faccio ancora tanti errori.",
+        "time": "2026-11-20T14:58:03.714Z",
+        "read": true
+      },
+      {
+        "from": "Matteo Greco",
+        "to": "Dias Karimov",
+        "text": "Sbagliando si impara! Perché hai deciso di studiare l'italiano?",
+        "time": "2026-11-20T15:02:44.615Z",
+        "read": true
+      },
+      {
+        "from": "Dias Karimov",
+        "to": "Matteo Greco",
+        "text": "Perché amo l'Italia e vorrei visitare Roma.",
+        "time": "2026-11-20T15:03:13.500Z",
+        "read": true
+      },
+      {
+        "from": "Matteo Greco",
+        "to": "Dias Karimov",
+        "text": "Bellissima idea! Ti consiglio anche Firenze e Bologna.",
+        "time": "2026-11-20T15:07:27.678Z",
+        "read": true
+      },
+      {
+        "from": "Dias Karimov",
+        "to": "Matteo Greco",
+        "text": "Grazie per il consiglio. Tu sei di Roma?",
+        "time": "2026-11-20T15:11:17.027Z",
+        "read": true
+      },
+      {
+        "from": "Matteo Greco",
+        "to": "Dias Karimov",
+        "text": "No, io sono di Milano, ma Roma è una città magnifica.",
+        "time": "2026-11-20T15:16:03.073Z",
+        "read": true
+      },
+      {
+        "from": "Dias Karimov",
+        "to": "Matteo Greco",
+        "text": "Allora un giorno vengo a trovarti!",
+        "time": "2026-11-20T15:21:20.640Z",
+        "read": true
+      },
+      {
+        "from": "Matteo Greco",
+        "to": "Dias Karimov",
+        "text": "Volentieri! Ti faccio assaggiare il risotto 🍚",
+        "time": "2026-11-20T15:26:01.545Z",
+        "read": true
+      },
+      {
+        "from": "Dias Karimov",
+        "to": "Matteo Greco",
+        "text": "Thanks for the practice, Matteo! In my language we say \"Рахмет\" 😊",
+        "time": "2026-11-20T15:34:01.545Z",
+        "read": true
+      },
+      {
+        "from": "Matteo Greco",
+        "to": "Dias Karimov",
+        "text": "Anytime, Dias! Talk soon 👋",
+        "time": "2026-11-20T15:42:01.545Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "fdbab1c3-0d02-4c08-903d-60df19998516",
+        "name": "Asel Ibragimova",
+        "native": "Kazakh",
+        "learning": "English"
+      },
+      {
+        "id": "deebdb48-47d5-4411-966a-4553a2d9623e",
+        "name": "Sophie Turner",
+        "native": "English",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "messages": [
+      {
+        "from": "Asel Ibragimova",
+        "to": "Sophie Turner",
+        "text": "Yesterday I tried to cook pasta, but it was too salty 😅",
+        "time": "2026-12-04T03:48:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Asel Ibragimova",
+        "text": "Haha, it happens to everyone! Did you taste it while cooking?",
+        "time": "2026-12-04T03:50:09.292Z",
+        "read": true
+      },
+      {
+        "from": "Asel Ibragimova",
+        "to": "Sophie Turner",
+        "text": "No, I forgot. Next time I will taste before.",
+        "time": "2026-12-04T03:55:20.579Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Asel Ibragimova",
+        "text": "\"I'll taste it first\" or \"before serving\". Good plan!",
+        "time": "2026-12-04T03:57:10.304Z",
+        "read": true
+      },
+      {
+        "from": "Asel Ibragimova",
+        "to": "Sophie Turner",
+        "text": "What is your favourite food?",
+        "time": "2026-12-04T03:58:32.768Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Asel Ibragimova",
+        "text": "Probably homemade pizza. And you?",
+        "time": "2026-12-04T04:02:28.730Z",
+        "read": true
+      },
+      {
+        "from": "Asel Ibragimova",
+        "to": "Sophie Turner",
+        "text": "I love plov. It's traditional dish from my country.",
+        "time": "2026-12-04T04:04:45.613Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Asel Ibragimova",
+        "text": "Oh nice, I'd love to try it. \"A traditional dish\" — don't forget the little \"a\" 😉",
+        "time": "2026-12-04T04:06:20.403Z",
+        "read": true
+      },
+      {
+        "from": "Asel Ibragimova",
+        "to": "Sophie Turner",
+        "text": "Maybe I teach you to cook it one day!",
+        "time": "2026-12-04T04:08:50.397Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Asel Ibragimova",
+        "text": "Deal! \"Maybe I'll teach you\" — it would be great.",
+        "time": "2026-12-04T04:11:39.769Z",
+        "read": true
+      },
+      {
+        "from": "Asel Ibragimova",
+        "to": "Sophie Turner",
+        "text": "Thanks for the practice, Sophie! In my language we say \"Рахмет\" 😊",
+        "time": "2026-12-04T04:18:39.769Z",
+        "read": true
+      },
+      {
+        "from": "Sophie Turner",
+        "to": "Asel Ibragimova",
+        "text": "Anytime, Asel! Talk soon 👋",
+        "time": "2026-12-04T04:26:39.769Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "8a4d5ea6-c748-4f0d-b621-921c5a3d9815",
+        "name": "Nurlan Bekov",
+        "native": "Kazakh",
+        "learning": "Japanese"
+      },
+      {
+        "id": "0db76e9e-193b-4c6d-b7a1-d1c53f3f800d",
+        "name": "Takumi Watanabe",
+        "native": "Japanese",
+        "learning": "Italian"
+      }
+    ],
+    "languages": [
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Nurlan Bekov",
+        "to": "Takumi Watanabe",
+        "text": "Takumiさん、日本の食べ物で何がいちばん有名ですか？",
+        "time": "2026-12-12T16:10:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Takumi Watanabe",
+        "to": "Nurlan Bekov",
+        "text": "やっぱり寿司とラーメンだと思います。Nurlanさんは食べたことがありますか？",
+        "time": "2026-12-12T16:10:33.675Z",
+        "read": true
+      },
+      {
+        "from": "Nurlan Bekov",
+        "to": "Takumi Watanabe",
+        "text": "すしはあります。ラーメンはまだです。",
+        "time": "2026-12-12T16:12:42.017Z",
+        "read": true
+      },
+      {
+        "from": "Takumi Watanabe",
+        "to": "Nurlan Bekov",
+        "text": "ぜひ食べてみてください。味噌ラーメンがおすすめですよ。",
+        "time": "2026-12-12T16:14:55.221Z",
+        "read": true
+      },
+      {
+        "from": "Nurlan Bekov",
+        "to": "Takumi Watanabe",
+        "text": "みそラーメン、メモします！",
+        "time": "2026-12-12T16:20:02.469Z",
+        "read": true
+      },
+      {
+        "from": "Takumi Watanabe",
+        "to": "Nurlan Bekov",
+        "text": "「味噌」の漢字、覚えていますか？",
+        "time": "2026-12-12T16:25:17.734Z",
+        "read": true
+      },
+      {
+        "from": "Nurlan Bekov",
+        "to": "Takumi Watanabe",
+        "text": "いいえ、まだです。むずかしいですか？",
+        "time": "2026-12-12T16:26:30.285Z",
+        "read": true
+      },
+      {
+        "from": "Takumi Watanabe",
+        "to": "Nurlan Bekov",
+        "text": "少し難しいですが、毎日書けば大丈夫です。",
+        "time": "2026-12-12T16:27:26.644Z",
+        "read": true
+      },
+      {
+        "from": "Nurlan Bekov",
+        "to": "Takumi Watanabe",
+        "text": "がんばります！",
+        "time": "2026-12-12T16:28:25.975Z",
+        "read": true
+      },
+      {
+        "from": "Nurlan Bekov",
+        "to": "Takumi Watanabe",
+        "text": "Thanks for the practice, Takumi! In my language we say \"Рахмет\" 😊",
+        "time": "2026-12-12T16:36:25.975Z",
+        "read": false
+      },
+      {
+        "from": "Takumi Watanabe",
+        "to": "Nurlan Bekov",
+        "text": "Anytime, Nurlan! Talk soon 👋",
+        "time": "2026-12-12T16:44:25.975Z",
+        "read": false
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "0db76e9e-193b-4c6d-b7a1-d1c53f3f800d",
+        "name": "Takumi Watanabe",
+        "native": "Japanese",
+        "learning": "Italian"
+      },
+      {
+        "id": "2e05ce35-6f83-400b-91fc-56ff440bb6b0",
+        "name": "Nikita Orlov",
+        "native": "Russian",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Nikita Orlov",
+        "to": "Takumi Watanabe",
+        "text": "おはようございます！",
+        "time": "2026-11-22T12:24:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Takumi Watanabe",
+        "to": "Nikita Orlov",
+        "text": "おはようございます！今日は早いですね。",
+        "time": "2026-11-22T12:26:45.592Z",
+        "read": true
+      },
+      {
+        "from": "Nikita Orlov",
+        "to": "Takumi Watanabe",
+        "text": "はい、毎朝六時に起きます。そして、コーヒーを飲みます。",
+        "time": "2026-11-22T12:28:18.054Z",
+        "read": true
+      },
+      {
+        "from": "Takumi Watanabe",
+        "to": "Nikita Orlov",
+        "text": "素晴らしいです！「六時に起きます」はとても自然ですよ。",
+        "time": "2026-11-22T12:32:56.689Z",
+        "read": true
+      },
+      {
+        "from": "Nikita Orlov",
+        "to": "Takumi Watanabe",
+        "text": "仕事の前に、30分日本語を勉強します。",
+        "time": "2026-11-22T12:35:45.853Z",
+        "read": true
+      },
+      {
+        "from": "Takumi Watanabe",
+        "to": "Nikita Orlov",
+        "text": "すごい！毎日続けるのが大事ですよ。",
+        "time": "2026-11-22T12:37:21.209Z",
+        "read": true
+      },
+      {
+        "from": "Nikita Orlov",
+        "to": "Takumi Watanabe",
+        "text": "ありがとうございます。きょうもがんばります。",
+        "time": "2026-11-22T12:38:58.780Z",
+        "read": true
+      },
+      {
+        "from": "Takumi Watanabe",
+        "to": "Nikita Orlov",
+        "text": "私もがんばります！",
+        "time": "2026-11-22T12:43:57.477Z",
+        "read": true
+      },
+      {
+        "from": "Nikita Orlov",
+        "to": "Takumi Watanabe",
+        "text": "Thanks for the practice, Takumi! In my language we say \"Спасибо\" 😊",
+        "time": "2026-11-22T12:51:57.477Z",
+        "read": true
+      },
+      {
+        "from": "Takumi Watanabe",
+        "to": "Nikita Orlov",
+        "text": "Anytime, Nikita! Talk soon 👋",
+        "time": "2026-11-22T12:55:57.477Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "45c995a9-f80b-4112-b6fc-e2d8c28e7759",
+        "name": "Haruka Tanaka",
+        "native": "Japanese",
+        "learning": "English"
+      },
+      {
+        "id": "1458988e-2928-4e75-aba2-5e617ea67571",
+        "name": "Martina Costa",
+        "native": "Italian",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Martina Costa",
+        "to": "Haruka Tanaka",
+        "text": "Harukaさんの趣味は何ですか？",
+        "time": "2026-12-05T17:47:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Martina Costa",
+        "text": "私の趣味は写真と散歩です。Martinaさんは？",
+        "time": "2026-12-05T17:50:19.026Z",
+        "read": true
+      },
+      {
+        "from": "Martina Costa",
+        "to": "Haruka Tanaka",
+        "text": "わたしのしゅみは音楽をききます。",
+        "time": "2026-12-05T17:54:56.901Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Martina Costa",
+        "text": "「音楽を聞くことです」と言うと、もっと自然ですよ。",
+        "time": "2026-12-05T18:00:00.050Z",
+        "read": true
+      },
+      {
+        "from": "Martina Costa",
+        "to": "Haruka Tanaka",
+        "text": "音楽を聞くことです。ありがとうございます！",
+        "time": "2026-12-05T18:03:47.319Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Martina Costa",
+        "text": "どんな音楽が好きですか？",
+        "time": "2026-12-05T18:08:36.959Z",
+        "read": true
+      },
+      {
+        "from": "Martina Costa",
+        "to": "Haruka Tanaka",
+        "text": "ロックとジャズが好きです。",
+        "time": "2026-12-05T18:10:03.123Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Martina Costa",
+        "text": "いいですね！私もジャズが好きです。",
+        "time": "2026-12-05T18:13:22.593Z",
+        "read": true
+      },
+      {
+        "from": "Martina Costa",
+        "to": "Haruka Tanaka",
+        "text": "こんど、おすすめのバンドをおしえてください。",
+        "time": "2026-12-05T18:17:23.506Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Martina Costa",
+        "text": "もちろん！",
+        "time": "2026-12-05T18:19:50.545Z",
+        "read": true
+      },
+      {
+        "from": "Martina Costa",
+        "to": "Haruka Tanaka",
+        "text": "Thanks for the practice, Haruka! In my language we say \"Grazie\" 😊",
+        "time": "2026-12-05T18:21:50.545Z",
+        "read": true
+      },
+      {
+        "from": "Haruka Tanaka",
+        "to": "Martina Costa",
+        "text": "Anytime, Martina! Talk soon 👋",
+        "time": "2026-12-05T18:26:50.545Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "09314997-fd80-49f7-b4ce-0e0295e08a5f",
+        "name": "Jack Thompson",
+        "native": "English",
+        "learning": "Japanese"
+      },
+      {
+        "id": "51f27e30-7dcb-412c-a6ff-66a648d55be8",
+        "name": "Ren Kobayashi",
+        "native": "Japanese",
+        "learning": "English"
+      }
+    ],
+    "languages": [
+      "Japanese",
+      "English"
+    ],
+    "messages": [
+      {
+        "from": "Jack Thompson",
+        "to": "Ren Kobayashi",
+        "text": "こんにちは！今日は日本語のテストがありました。",
+        "time": "2026-12-03T03:25:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Jack Thompson",
+        "text": "お疲れさまでした！どうでしたか？",
+        "time": "2026-12-03T03:26:08.770Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Ren Kobayashi",
+        "text": "ちょっとむずかしかったです。でも、たのしかったです。",
+        "time": "2026-12-03T03:30:39.385Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Jack Thompson",
+        "text": "結果が出たら教えてくださいね。",
+        "time": "2026-12-03T03:33:05.179Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Ren Kobayashi",
+        "text": "はい、そうします。ありがとうございます、Renさん。",
+        "time": "2026-12-03T03:37:09.304Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Jack Thompson",
+        "text": "どういたしまして！またいつでも話しましょう。",
+        "time": "2026-12-03T03:40:43.954Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Jack Thompson",
+        "text": "Shall we switch to English now? Now it's my turn to practise 😄",
+        "time": "2026-12-03T03:41:43.954Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Ren Kobayashi",
+        "text": "Of course, let's do it!",
+        "time": "2026-12-03T03:43:43.954Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Jack Thompson",
+        "text": "Jack, I have an English exam next week and I am nervous.",
+        "time": "2026-12-03T03:45:32.778Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Ren Kobayashi",
+        "text": "Don't worry, you'll do fine! What part worries you most?",
+        "time": "2026-12-03T03:46:11.216Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Jack Thompson",
+        "text": "Speaking. I forget words when I speak.",
+        "time": "2026-12-03T03:49:40.106Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Ren Kobayashi",
+        "text": "Totally normal. When that happens, explain it another way: \"the thing you use to…\" People do it all the time.",
+        "time": "2026-12-03T03:54:55.105Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Jack Thompson",
+        "text": "This is good trick! Can we practice speaking now?",
+        "time": "2026-12-03T03:57:43.991Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Ren Kobayashi",
+        "text": "Of course. Describe your morning routine in 3-4 sentences.",
+        "time": "2026-12-03T03:58:32.829Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Jack Thompson",
+        "text": "I wake up at seven. I drink coffee and I read news. Then I go to university by bus. I am arrive at nine.",
+        "time": "2026-12-03T04:02:34.123Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Ren Kobayashi",
+        "text": "Very clear! Only one fix: \"I arrive at nine\" — no \"am\". Great job!",
+        "time": "2026-12-03T04:05:00.507Z",
+        "read": true
+      },
+      {
+        "from": "Ren Kobayashi",
+        "to": "Jack Thompson",
+        "text": "Thank you so much, Jack! 🙏",
+        "time": "2026-12-03T04:06:39.216Z",
+        "read": true
+      },
+      {
+        "from": "Jack Thompson",
+        "to": "Ren Kobayashi",
+        "text": "Anytime. Good luck next week!",
+        "time": "2026-12-03T04:08:47.758Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "c361e610-8ba9-45f7-aec5-369266763eb1",
+        "name": "Liam O'Connor",
+        "native": "English",
+        "learning": "Japanese"
+      },
+      {
+        "id": "fdbab1c3-0d02-4c08-903d-60df19998516",
+        "name": "Asel Ibragimova",
+        "native": "Kazakh",
+        "learning": "English"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "messages": [
+      {
+        "from": "Asel Ibragimova",
+        "to": "Liam O'Connor",
+        "text": "Do you play any instrument, Liam?",
+        "time": "2026-11-25T00:34:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Asel Ibragimova",
+        "text": "I play guitar, badly 😄 Do you?",
+        "time": "2026-11-25T00:35:34.078Z",
+        "read": true
+      },
+      {
+        "from": "Asel Ibragimova",
+        "to": "Liam O'Connor",
+        "text": "I play piano from childhood.",
+        "time": "2026-11-25T00:40:13.665Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Asel Ibragimova",
+        "text": "\"Since childhood\" — nice! Do you have a favourite composer?",
+        "time": "2026-11-25T00:41:59.027Z",
+        "read": true
+      },
+      {
+        "from": "Asel Ibragimova",
+        "to": "Liam O'Connor",
+        "text": "Chopin, I think. His music is very calm.",
+        "time": "2026-11-25T00:44:15.842Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Asel Ibragimova",
+        "text": "Beautiful choice. Could you recommend a piece for me to listen to?",
+        "time": "2026-11-25T00:45:22.872Z",
+        "read": true
+      },
+      {
+        "from": "Asel Ibragimova",
+        "to": "Liam O'Connor",
+        "text": "Try Nocturne in E flat, it is my favourite.",
+        "time": "2026-11-25T00:50:35.263Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Asel Ibragimova",
+        "text": "Adding it to my playlist right now 🎶",
+        "time": "2026-11-25T00:55:38.689Z",
+        "read": true
+      },
+      {
+        "from": "Asel Ibragimova",
+        "to": "Liam O'Connor",
+        "text": "I hope you like it!",
+        "time": "2026-11-25T00:57:23.631Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Asel Ibragimova",
+        "text": "I'm sure I will.",
+        "time": "2026-11-25T01:00:48.446Z",
+        "read": true
+      },
+      {
+        "from": "Asel Ibragimova",
+        "to": "Liam O'Connor",
+        "text": "Thanks for the practice, Liam! In my language we say \"Рахмет\" 😊",
+        "time": "2026-11-25T01:08:48.446Z",
+        "read": true
+      },
+      {
+        "from": "Liam O'Connor",
+        "to": "Asel Ibragimova",
+        "text": "Anytime, Asel! Talk soon 👋",
+        "time": "2026-11-25T01:16:48.446Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "565114df-c743-4d5f-b0f0-759424f9a785",
+        "name": "Chloe Adams",
+        "native": "English",
+        "learning": "Italian"
+      },
+      {
+        "id": "227c289b-7220-4849-8936-7dd7151bc800",
+        "name": "Federico Gallo",
+        "native": "Italian",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "Italian"
+    ],
+    "messages": [
+      {
+        "from": "Chloe Adams",
+        "to": "Federico Gallo",
+        "text": "Ieri ho andato al cinema con un amico.",
+        "time": "2026-12-07T14:05:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Federico Gallo",
+        "to": "Chloe Adams",
+        "text": "Che bello! Piccola correzione: \"Ieri sono andato al cinema\". Con \"andare\" si usa \"essere\", non \"avere\".",
+        "time": "2026-12-07T14:06:43.646Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Federico Gallo",
+        "text": "Ah, capito! Ieri sono andato al cinema.",
+        "time": "2026-12-07T14:08:36.011Z",
+        "read": true
+      },
+      {
+        "from": "Federico Gallo",
+        "to": "Chloe Adams",
+        "text": "Perfetto! Che film avete visto?",
+        "time": "2026-12-07T14:10:47.682Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Federico Gallo",
+        "text": "Un film italiano, ma non ho capito tutto.",
+        "time": "2026-12-07T14:15:40.188Z",
+        "read": true
+      },
+      {
+        "from": "Federico Gallo",
+        "to": "Chloe Adams",
+        "text": "Succede, non preoccuparti. Con i sottotitoli aiuta molto!",
+        "time": "2026-12-07T14:16:33.066Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Federico Gallo",
+        "text": "Sì, la prossima volta uso i sottotitoli.",
+        "time": "2026-12-07T14:20:22.288Z",
+        "read": true
+      },
+      {
+        "from": "Federico Gallo",
+        "to": "Chloe Adams",
+        "text": "Ottima idea 👍",
+        "time": "2026-12-07T14:25:28.150Z",
+        "read": true
+      },
+      {
+        "from": "Chloe Adams",
+        "to": "Federico Gallo",
+        "text": "Thanks for the practice, Federico! 😊",
+        "time": "2026-12-07T14:28:28.150Z",
+        "read": true
+      },
+      {
+        "from": "Federico Gallo",
+        "to": "Chloe Adams",
+        "text": "Anytime, Chloe! Talk soon 👋",
+        "time": "2026-12-07T14:36:28.150Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "6e278e7e-b3b6-46ba-9bb0-a1025575ccc9",
+        "name": "Harry Mitchell",
+        "native": "English",
+        "learning": "Italian"
+      },
+      {
+        "id": "e95caa52-4fec-4c55-9fc1-0179f57f44da",
+        "name": "Davide Ricci",
+        "native": "Italian",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "Italian"
+    ],
+    "messages": [
+      {
+        "from": "Harry Mitchell",
+        "to": "Davide Ricci",
+        "text": "Qual è il tuo piatto preferito, Davide?",
+        "time": "2026-12-12T12:14:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Davide Ricci",
+        "to": "Harry Mitchell",
+        "text": "Sicuramente la lasagna della nonna! E il tuo?",
+        "time": "2026-12-12T12:15:50.830Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Davide Ricci",
+        "text": "Mi piace molto la pizza margherita.",
+        "time": "2026-12-12T12:16:30.734Z",
+        "read": true
+      },
+      {
+        "from": "Davide Ricci",
+        "to": "Harry Mitchell",
+        "text": "Classica e sempre buona! Sai che in Italia non si mette l'ananas? 😂",
+        "time": "2026-12-12T12:19:51.911Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Davide Ricci",
+        "text": "Lo so, lo so! Non lo faccio mai.",
+        "time": "2026-12-12T12:20:51.144Z",
+        "read": true
+      },
+      {
+        "from": "Davide Ricci",
+        "to": "Harry Mitchell",
+        "text": "Bravo! Un'altra regola: il cappuccino si beve solo la mattina.",
+        "time": "2026-12-12T12:23:42.190Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Davide Ricci",
+        "text": "Davvero? Io lo bevo anche dopo cena!",
+        "time": "2026-12-12T12:28:26.898Z",
+        "read": true
+      },
+      {
+        "from": "Davide Ricci",
+        "to": "Harry Mitchell",
+        "text": "Allora al bar ti guarderebbero male 😄",
+        "time": "2026-12-12T12:30:49.383Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Davide Ricci",
+        "text": "Ahah, imparo qualcosa di nuovo ogni giorno!",
+        "time": "2026-12-12T12:31:13.826Z",
+        "read": true
+      },
+      {
+        "from": "Harry Mitchell",
+        "to": "Davide Ricci",
+        "text": "Thanks for the practice, Davide! 😊",
+        "time": "2026-12-12T12:35:13.826Z",
+        "read": true
+      },
+      {
+        "from": "Davide Ricci",
+        "to": "Harry Mitchell",
+        "text": "Anytime, Harry! Talk soon 👋",
+        "time": "2026-12-12T12:38:13.826Z",
+        "read": false
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "700fb0a6-e1b6-475a-8fea-1529ff6b0ce0",
+        "name": "Daniel Reed",
+        "native": "English",
+        "learning": "Japanese"
+      },
+      {
+        "id": "edae2da5-7995-4a2c-9a9d-b8dbb0194b9f",
+        "name": "Nanami Kimura",
+        "native": "Japanese",
+        "learning": "Italian"
+      }
+    ],
+    "languages": [
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Daniel Reed",
+        "to": "Nanami Kimura",
+        "text": "はじめまして、Danielです。日本語を勉強しています。",
+        "time": "2026-11-25T23:27:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Nanami Kimura",
+        "to": "Daniel Reed",
+        "text": "はじめまして！Nanamiです。よろしくお願いします😊",
+        "time": "2026-11-25T23:31:20.260Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Nanami Kimura",
+        "text": "よろしくお願いします。わたしは大学生です。",
+        "time": "2026-11-25T23:35:45.010Z",
+        "read": true
+      },
+      {
+        "from": "Nanami Kimura",
+        "to": "Daniel Reed",
+        "text": "そうなんですね！何を勉強していますか？",
+        "time": "2026-11-25T23:39:32.847Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Nanami Kimura",
+        "text": "コンピューターを勉強しています。Nanamiさんは？",
+        "time": "2026-11-25T23:43:00.898Z",
+        "read": true
+      },
+      {
+        "from": "Nanami Kimura",
+        "to": "Daniel Reed",
+        "text": "私は会社員です。IT関係の仕事をしています。",
+        "time": "2026-11-25T23:44:08.696Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Nanami Kimura",
+        "text": "すごいですね！日本語はむずかしいですが、おもしろいです。",
+        "time": "2026-11-25T23:46:03.189Z",
+        "read": true
+      },
+      {
+        "from": "Nanami Kimura",
+        "to": "Daniel Reed",
+        "text": "とても上手ですよ！「難しいですが、面白いです」と漢字で書くこともできます。",
+        "time": "2026-11-25T23:48:08.199Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Nanami Kimura",
+        "text": "ありがとうございます。漢字をもっと勉強します。",
+        "time": "2026-11-25T23:50:42.070Z",
+        "read": true
+      },
+      {
+        "from": "Nanami Kimura",
+        "to": "Daniel Reed",
+        "text": "頑張ってください！応援しています。",
+        "time": "2026-11-25T23:51:48.645Z",
+        "read": true
+      },
+      {
+        "from": "Daniel Reed",
+        "to": "Nanami Kimura",
+        "text": "Thanks for the practice, Nanami! 😊",
+        "time": "2026-11-25T23:55:48.645Z",
+        "read": true
+      },
+      {
+        "from": "Nanami Kimura",
+        "to": "Daniel Reed",
+        "text": "Anytime, Daniel! Talk soon 👋",
+        "time": "2026-11-25T23:58:48.645Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "c69876ac-c6da-487c-b4ec-130c46c0327d",
+        "name": "Elena Marino",
+        "native": "Italian",
+        "learning": "Japanese"
+      },
+      {
+        "id": "b9777120-7290-47d5-96a8-ff22c23a87b2",
+        "name": "Sergey Popov",
+        "native": "Russian",
+        "learning": "Italian"
+      }
+    ],
+    "languages": [
+      "Italian"
+    ],
+    "messages": [
+      {
+        "from": "Elena Marino",
+        "to": "Sergey Popov",
+        "text": "Che programmi hai per il weekend, Sergey?",
+        "time": "2026-12-12T11:45:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Sergey Popov",
+        "to": "Elena Marino",
+        "text": "Sabato vado al mercato e domenica studio italiano.",
+        "time": "2026-12-12T11:46:33.229Z",
+        "read": true
+      },
+      {
+        "from": "Elena Marino",
+        "to": "Sergey Popov",
+        "text": "Molto bene! Al mercato puoi anche parlare con i venditori, è un ottimo esercizio.",
+        "time": "2026-12-12T11:51:07.674Z",
+        "read": true
+      },
+      {
+        "from": "Sergey Popov",
+        "to": "Elena Marino",
+        "text": "Hai ragione! Ma ho un po' di paura di sbagliare.",
+        "time": "2026-12-12T11:51:51.213Z",
+        "read": true
+      },
+      {
+        "from": "Elena Marino",
+        "to": "Sergey Popov",
+        "text": "Nessun problema, gli italiani apprezzano chi prova a parlare la loro lingua.",
+        "time": "2026-12-12T11:52:58.408Z",
+        "read": true
+      },
+      {
+        "from": "Sergey Popov",
+        "to": "Elena Marino",
+        "text": "Grazie, mi dai coraggio!",
+        "time": "2026-12-12T11:55:31.040Z",
+        "read": true
+      },
+      {
+        "from": "Elena Marino",
+        "to": "Sergey Popov",
+        "text": "Poi raccontami com'è andata!",
+        "time": "2026-12-12T11:58:08.925Z",
+        "read": true
+      },
+      {
+        "from": "Sergey Popov",
+        "to": "Elena Marino",
+        "text": "Certo, ti scrivo domenica sera.",
+        "time": "2026-12-12T12:02:39.366Z",
+        "read": true
+      },
+      {
+        "from": "Sergey Popov",
+        "to": "Elena Marino",
+        "text": "Thanks for the practice, Elena! In my language we say \"Спасибо\" 😊",
+        "time": "2026-12-12T12:08:39.366Z",
+        "read": true
+      },
+      {
+        "from": "Elena Marino",
+        "to": "Sergey Popov",
+        "text": "Anytime, Sergey! Talk soon 👋",
+        "time": "2026-12-12T12:14:39.366Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+        "name": "Aoi Nakamura",
+        "native": "Japanese",
+        "learning": "English"
+      },
+      {
+        "id": "2e05ce35-6f83-400b-91fc-56ff440bb6b0",
+        "name": "Nikita Orlov",
+        "native": "Russian",
+        "learning": "Japanese"
+      }
+    ],
+    "languages": [
+      "Japanese"
+    ],
+    "messages": [
+      {
+        "from": "Aoi Nakamura",
+        "to": "Nikita Orlov",
+        "text": "週末は何をしましたか？",
+        "time": "2026-11-27T10:13:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Nikita Orlov",
+        "to": "Aoi Nakamura",
+        "text": "土曜日に友だちと映画を見ます。",
+        "time": "2026-11-27T10:18:07.776Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Nikita Orlov",
+        "text": "いいですね！ちょっとだけ直しますね。過去のことは「見ました」と言います。",
+        "time": "2026-11-27T10:21:56.338Z",
+        "read": true
+      },
+      {
+        "from": "Nikita Orlov",
+        "to": "Aoi Nakamura",
+        "text": "あ、見ました！映画はおもしろかったです。",
+        "time": "2026-11-27T10:23:58.893Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Nikita Orlov",
+        "text": "完璧です！どんな映画でしたか？",
+        "time": "2026-11-27T10:25:09.605Z",
+        "read": true
+      },
+      {
+        "from": "Nikita Orlov",
+        "to": "Aoi Nakamura",
+        "text": "アニメの映画です。とてもきれいでした。",
+        "time": "2026-11-27T10:27:11.697Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Nikita Orlov",
+        "text": "日本のアニメですか？",
+        "time": "2026-11-27T10:30:05.678Z",
+        "read": true
+      },
+      {
+        "from": "Nikita Orlov",
+        "to": "Aoi Nakamura",
+        "text": "はい、そうです。日本のアニメがだいすきです。",
+        "time": "2026-11-27T10:34:31.441Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Nikita Orlov",
+        "text": "うれしいです😊 おすすめを教えましょうか？",
+        "time": "2026-11-27T10:35:44.692Z",
+        "read": true
+      },
+      {
+        "from": "Nikita Orlov",
+        "to": "Aoi Nakamura",
+        "text": "はい、おねがいします！",
+        "time": "2026-11-27T10:40:07.914Z",
+        "read": true
+      },
+      {
+        "from": "Nikita Orlov",
+        "to": "Aoi Nakamura",
+        "text": "Thanks for the practice, Aoi! In my language we say \"Спасибо\" 😊",
+        "time": "2026-11-27T10:46:07.914Z",
+        "read": true
+      },
+      {
+        "from": "Aoi Nakamura",
+        "to": "Nikita Orlov",
+        "text": "Anytime, Nikita! Talk soon 👋",
+        "time": "2026-11-27T10:50:07.914Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "cd026216-dcbb-4057-9c8a-6920d8ac3fc6",
+        "name": "Isla Cooper",
+        "native": "English",
+        "learning": "Italian"
+      },
+      {
+        "id": "3c5c19cf-4484-4414-9a9b-b90ef15af50d",
+        "name": "Aigerim Sadykova",
+        "native": "Kazakh",
+        "learning": "English"
+      }
+    ],
+    "languages": [
+      "English"
+    ],
+    "messages": [
+      {
+        "from": "Aigerim Sadykova",
+        "to": "Isla Cooper",
+        "text": "Hello Isla! Nice to meet you. My name is Aigerim. I am learning English since one year.",
+        "time": "2026-12-08T12:24:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Aigerim Sadykova",
+        "text": "Hi Aigerim! Great to meet you 😊 Small tip: we say \"I've been learning English for a year.\" Your English is already really good!",
+        "time": "2026-12-08T12:28:58.806Z",
+        "read": true
+      },
+      {
+        "from": "Aigerim Sadykova",
+        "to": "Isla Cooper",
+        "text": "Thank you! \"I have been learning English for one year.\" Right?",
+        "time": "2026-12-08T12:32:46.528Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Aigerim Sadykova",
+        "text": "Perfect! What made you start learning?",
+        "time": "2026-12-08T12:34:42.016Z",
+        "read": true
+      },
+      {
+        "from": "Aigerim Sadykova",
+        "to": "Isla Cooper",
+        "text": "I want to travel and I want a job in international company.",
+        "time": "2026-12-08T12:37:34.891Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Aigerim Sadykova",
+        "text": "Nice goals! Just a tiny fix: \"an international company\". Where would you like to travel first?",
+        "time": "2026-12-08T12:38:11.005Z",
+        "read": true
+      },
+      {
+        "from": "Aigerim Sadykova",
+        "to": "Isla Cooper",
+        "text": "Maybe London. And you, what do you do?",
+        "time": "2026-12-08T12:40:11.901Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Aigerim Sadykova",
+        "text": "I work in a bookshop and I'm studying in my free time too. We can help each other 😄",
+        "time": "2026-12-08T12:45:18.497Z",
+        "read": true
+      },
+      {
+        "from": "Aigerim Sadykova",
+        "to": "Isla Cooper",
+        "text": "Yes, that is great idea!",
+        "time": "2026-12-08T12:49:10.470Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Aigerim Sadykova",
+        "text": "\"That's a great idea!\" — you're nearly there. Talk tomorrow?",
+        "time": "2026-12-08T12:49:52.506Z",
+        "read": true
+      },
+      {
+        "from": "Aigerim Sadykova",
+        "to": "Isla Cooper",
+        "text": "Yes, see you tomorrow!",
+        "time": "2026-12-08T12:53:41.624Z",
+        "read": true
+      },
+      {
+        "from": "Aigerim Sadykova",
+        "to": "Isla Cooper",
+        "text": "Thanks for the practice, Isla! In my language we say \"Рахмет\" 😊",
+        "time": "2026-12-08T13:01:41.624Z",
+        "read": true
+      },
+      {
+        "from": "Isla Cooper",
+        "to": "Aigerim Sadykova",
+        "text": "Anytime, Aigerim! Talk soon 👋",
+        "time": "2026-12-08T13:02:41.624Z",
+        "read": true
+      }
+    ]
+  },
+  {
+    "participants": [
+      {
+        "id": "c74040f5-0cb1-472f-86f1-3b6b735a3eb2",
+        "name": "Matteo Greco",
+        "native": "Italian",
+        "learning": "English"
+      },
+      {
+        "id": "04850d6c-d37c-49e7-ac25-6a2c351eda37",
+        "name": "Ksenia Zaitseva",
+        "native": "Russian",
+        "learning": "Italian"
+      }
+    ],
+    "languages": [
+      "Italian"
+    ],
+    "messages": [
+      {
+        "from": "Ksenia Zaitseva",
+        "to": "Matteo Greco",
+        "text": "Che musica ti piace, Matteo?",
+        "time": "2026-12-12T14:04:00.000Z",
+        "read": true
+      },
+      {
+        "from": "Matteo Greco",
+        "to": "Ksenia Zaitseva",
+        "text": "Mi piace il pop italiano, ma anche un po' di rock. E a te?",
+        "time": "2026-12-12T14:06:43.778Z",
+        "read": true
+      },
+      {
+        "from": "Ksenia Zaitseva",
+        "to": "Matteo Greco",
+        "text": "A me piace la musica classica. Suono il pianoforte.",
+        "time": "2026-12-12T14:10:36.180Z",
+        "read": true
+      },
+      {
+        "from": "Matteo Greco",
+        "to": "Ksenia Zaitseva",
+        "text": "Che bello! Da quanto tempo suoni?",
+        "time": "2026-12-12T14:13:59.054Z",
+        "read": true
+      },
+      {
+        "from": "Ksenia Zaitseva",
+        "to": "Matteo Greco",
+        "text": "Suono da dieci anni.",
+        "time": "2026-12-12T14:17:46.960Z",
+        "read": true
+      },
+      {
+        "from": "Matteo Greco",
+        "to": "Ksenia Zaitseva",
+        "text": "Complimenti! \"Suono il pianoforte da dieci anni\": usi già benissimo il presente con \"da\".",
+        "time": "2026-12-12T14:21:35.573Z",
+        "read": true
+      },
+      {
+        "from": "Ksenia Zaitseva",
+        "to": "Matteo Greco",
+        "text": "Grazie mille, sei gentile!",
+        "time": "2026-12-12T14:25:17.704Z",
+        "read": true
+      },
+      {
+        "from": "Matteo Greco",
+        "to": "Ksenia Zaitseva",
+        "text": "Figurati, è la verità 😊",
+        "time": "2026-12-12T14:29:24.322Z",
+        "read": true
+      },
+      {
+        "from": "Ksenia Zaitseva",
+        "to": "Matteo Greco",
+        "text": "Thanks for the practice, Matteo! In my language we say \"Спасибо\" 😊",
+        "time": "2026-12-12T14:36:24.322Z",
+        "read": false
+      },
+      {
+        "from": "Matteo Greco",
+        "to": "Ksenia Zaitseva",
+        "text": "Anytime, Ksenia! Talk soon 👋",
+        "time": "2026-12-12T14:37:24.322Z",
+        "read": false
+      }
+    ]
+  }
+]

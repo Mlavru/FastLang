@@ -1,0 +1,36 @@
+receipt_no,transaction_id,date_utc,status,customer,email,course,list_price_usd,discount_pct,promo,amount_usd,card,failure_reason,email_status
+R-000001,FL-20261101-6XZVL2,2026-11-01T07:58:00.000Z,failed,"Chloe Adams",chloe.adams@demo.fastlang.test,Advanced Italian,45.00,0,,45.00,Visa ending 8037,"Insufficient funds.",
+R-000002,FL-20261101-SXMSZU,2026-11-01T08:22:00.000Z,paid,"Chloe Adams",chloe.adams@demo.fastlang.test,Advanced Italian,45.00,0,,45.00,Visa ending 1965,"",sent
+R-000003,FL-20261104-Q8BU7T,2026-11-04T07:39:00.000Z,paid,"Sergey Popov",sergey.popov@demo.fastlang.test,Advanced Italian,45.00,0,,45.00,Visa ending 1188,"",sent
+R-000004,FL-20261107-K3Z86J,2026-11-07T08:48:00.000Z,paid,"Bekzat Tulegenov",bekzat.tulegenov@demo.fastlang.test,Advanced Japanese,45.00,10,WELCOME10,40.50,Visa ending 5013,"",sent
+R-000005,FL-20261109-2YHF9Y,2026-11-09T10:52:00.000Z,paid,"Martina Costa",martina.costa@demo.fastlang.test,Advanced Japanese,45.00,0,,45.00,Visa ending 7290,"",sent
+R-000006,FL-20261117-WL8UPX,2026-11-17T08:02:00.000Z,paid,"Haruka Tanaka",haruka.tanaka@demo.fastlang.test,Advanced English,45.00,0,,45.00,Mir ending 2040,"",sent
+R-000007,FL-20261120-HF5JWK,2026-11-20T14:59:00.000Z,paid,"Federico Gallo",federico.gallo@demo.fastlang.test,Advanced Japanese,45.00,0,,45.00,Mastercard ending 7192,"",sent
+R-000008,FL-20261121-4UAFVT,2026-11-21T08:20:00.000Z,paid,"Zarina Omarova",zarina.omarova@demo.fastlang.test,Advanced Japanese,45.00,10,WELCOME10,40.50,Mastercard ending 7686,"",sent
+R-000009,FL-20261127-YHPPSM,2026-11-27T11:24:00.000Z,paid,"Ivan Morozov",ivan.morozov@demo.fastlang.test,Advanced English,45.00,0,,45.00,Mastercard ending 4695,"",sent
+R-000010,FL-20261127-T9XD96,2026-11-27T14:03:00.000Z,paid,"Matteo Greco",matteo.greco@demo.fastlang.test,Advanced English,45.00,0,,45.00,American Express ending 7195,"",sent
+R-000011,FL-20261128-8QBN78,2026-11-28T14:24:00.000Z,paid,"Андрей Олегович",andreio@gmail.com,Advanced English,45.00,0,,45.00,Visa ending 5303,"",sent
+R-000012,FL-20261201-H6CMNL,2026-12-01T08:30:00.000Z,paid,"Nanami Kimura",nanami.kimura@demo.fastlang.test,Advanced Italian,45.00,0,,45.00,Mastercard ending 8695,"",sent
+R-000013,FL-20261202-Z46XUC,2026-12-02T06:44:00.000Z,failed,"Aliya Mukhametova",aliya.mukhametova@demo.fastlang.test,Advanced Italian,45.00,0,,45.00,Visa ending 6668,"Insufficient funds.",
+R-000014,FL-20261202-XGVLPT,2026-12-02T07:05:00.000Z,paid,"Aliya Mukhametova",aliya.mukhametova@demo.fastlang.test,Advanced Italian,45.00,0,,45.00,Mastercard ending 5403,"",sent
+R-000015,FL-20261202-UHV6PN,2026-12-02T09:15:00.000Z,paid,"Isla Cooper",isla.cooper@demo.fastlang.test,Advanced Italian,45.00,0,,45.00,Visa ending 9199,"",sent
+R-000016,FL-20261204-27AVXE,2026-12-04T02:03:00.000Z,failed,"Sophie Turner",sophie.turner@demo.fastlang.test,Advanced Japanese,45.00,0,,45.00,Visa ending 1620,"Your card was declined.",
+R-000017,FL-20261204-SF244A,2026-12-04T13:20:00.000Z,paid,"Nurlan Bekov",nurlan.bekov@demo.fastlang.test,Advanced Japanese,45.00,0,,45.00,Visa ending 6983,"",sent
+R-000018,FL-20261206-43Y99W,2026-12-06T08:00:00.000Z,paid,"Polina Lebedeva",polina.lebedeva@demo.fastlang.test,Advanced Japanese,45.00,0,,45.00,Mastercard ending 8749,"",sent
+R-000019,FL-20261207-WSLQ8R,2026-12-07T13:43:00.000Z,failed,"Alikhan Serikov",alikhan.serikov@demo.fastlang.test,Advanced English,45.00,0,,45.00,Visa ending 1326,"Your card was declined.",
+R-000020,FL-20261207-U92K7Q,2026-12-07T13:54:00.000Z,paid,"Alikhan Serikov",alikhan.serikov@demo.fastlang.test,Advanced English,45.00,0,,45.00,American Express ending 0763,"",sent
+R-000021,FL-20261208-8F9G32,2026-12-08T08:22:00.000Z,paid,"Ksenia Zaitseva",ksenia.zaitseva@demo.fastlang.test,Advanced Italian,45.00,0,,45.00,Visa ending 5083,"",sent
+R-000022,FL-20261208-NDYT2D,2026-12-08T08:25:00.000Z,paid,"Aigerim Sadykova",aigerim.sadykova@demo.fastlang.test,Advanced English,45.00,0,,45.00,Mir ending 6166,"",sent
+R-000023,FL-20261208-HY5C4E,2026-12-08T11:14:17.252Z,refunded,"Nikita Orlov",nikita.orlov@demo.fastlang.test,Advanced Japanese,45.00,10,WELCOME10,40.50,Mastercard ending 8693,"",sent
+R-000024,FL-20261208-Z97EVT,2026-12-08T14:00:00.000Z,paid,"Daniel Reed",daniel.reed@demo.fastlang.test,Advanced Japanese,45.00,20,STUDENT20,36.00,Mastercard ending 4041,"",sent
+R-000025,FL-20261209-QPAS9J,2026-12-09T11:14:17.252Z,failed,"Anna Volkova",anna.volkova@demo.fastlang.test,Advanced English,45.00,0,,45.00,Mir ending 7292,"Your card was declined.",
+R-000026,FL-20261210-KBJFFC,2026-12-10T11:14:17.252Z,refunded,"Sakura Ito",sakura.ito@demo.fastlang.test,Advanced English,45.00,0,,45.00,Visa ending 7351,"",sent
+R-000027,FL-20261211-DP7XM7,2026-12-11T06:08:00.000Z,paid,"Aoi Nakamura",aoi.nakamura@demo.fastlang.test,Advanced English,45.00,0,,45.00,Mastercard ending 5584,"",sent
+R-000028,FL-20261211-D7HUM5,2026-12-11T13:37:00.000Z,failed,"Artem Kuznetsov",artem.kuznetsov@demo.fastlang.test,Advanced Japanese,45.00,0,,45.00,Visa ending 2891,"Your card was declined.",
+R-000029,FL-20261211-CHFTR8,2026-12-11T13:48:00.000Z,paid,"Artem Kuznetsov",artem.kuznetsov@demo.fastlang.test,Advanced Japanese,45.00,10,WELCOME10,40.50,Visa ending 4873,"",sent
+R-000030,FL-20261212-95YX2C,2026-12-12T01:14:17.252Z,paid,"Timur Kassymov",timur.kassymov@demo.fastlang.test,Advanced English,45.00,0,,45.00,Mastercard ending 7333,"",sent
+R-000031,FL-20261212-FP97EY,2026-12-12T02:14:17.252Z,paid,"Yuki Sato",yuki.sato@demo.fastlang.test,Advanced English,45.00,10,WELCOME10,40.50,Visa ending 4451,"",sent
+R-000032,FL-20261212-HC7AJY,2026-12-12T10:21:00.000Z,paid,"Kenji Yamamoto",kenji.yamamoto@demo.fastlang.test,Advanced English,45.00,20,STUDENT20,36.00,Visa ending 8131,"",sent
+R-000033,FL-20261212-EK3242,2026-12-12T10:54:00.000Z,paid,"Giulia Rossi",giulia.rossi@demo.fastlang.test,Advanced English,45.00,0,,45.00,Visa ending 0416,"",sent
+R-000034,FL-20261212-C25FQ7,2026-12-12T11:12:00.000Z,paid,"Dana Nurlanova",dana.nurlanova@demo.fastlang.test,Advanced English,45.00,10,WELCOME10,40.50,Mastercard ending 0297,"",sent
+R-000035,FL-20261212-4JFGJW,2026-12-12T11:49:00.000Z,paid,"Grace Hall",grace.hall@demo.fastlang.test,Advanced Italian,45.00,0,,45.00,Visa ending 6304,"",sent

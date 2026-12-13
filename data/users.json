@@ -1,0 +1,3201 @@
+{
+  "emily.carter@demo.fastlang.test": {
+    "id": "566bd503-63b1-44f2-bd38-735b4b3079fe",
+    "name": "Emily Carter",
+    "email": "emily.carter@demo.fastlang.test",
+    "salt": "025602a5c1999673dcf5cd044be4b04b",
+    "hash": "3260d4005f518dcfb15631c34a2ce415657b247970fd8b4c5e8026b6e6db71c6cb7aabb639bac8771fdbad1dd4059b78091cb240be41c0ef150bf0bd36fcd201",
+    "createdAt": "2026-12-08T05:44:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 10,
+      "streak": {
+        "count": 1,
+        "last": "2026-12-12"
+      },
+      "freezes": 0,
+      "courses": {
+        "japanese": {
+          "done": [
+            1
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "English",
+      "learning": "Japanese",
+      "bio": "Painting and hiking fan from Manchester. Learning Japanese."
+    },
+    "demo": true
+  },
+  "jack.thompson@demo.fastlang.test": {
+    "id": "09314997-fd80-49f7-b4ce-0e0295e08a5f",
+    "name": "Jack Thompson",
+    "email": "jack.thompson@demo.fastlang.test",
+    "salt": "004b1f60ec0a7033f2ea7c3628108417",
+    "hash": "a05a2692a7b19a8799c061982a03c3274de4e2dd987a60a8a066005e08d96bf9958de3a00c4442d2be1f965ac0d0f32d7c1228386f7dcc38669e7ceec9cb3942",
+    "createdAt": "2026-12-03T01:25:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 60,
+      "streak": {
+        "count": 4,
+        "last": "2026-12-12"
+      },
+      "freezes": 0,
+      "courses": {
+        "japanese": {
+          "done": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "claimed": false
+        },
+        "italian": {
+          "done": [
+            1,
+            2
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "English",
+      "learning": "Japanese",
+      "bio": "Guitar and gaming fan from Toronto. Learning Japanese."
+    },
+    "demo": true
+  },
+  "olivia.bennett@demo.fastlang.test": {
+    "id": "a2012552-d0df-4094-87ff-59030a2661c9",
+    "name": "Olivia Bennett",
+    "email": "olivia.bennett@demo.fastlang.test",
+    "salt": "1698fc4756bfed4066052c8224a024e4",
+    "hash": "ee2c274d20d841e579c0397ee0514da12558527db809c3eab6b7e43d092d78d1c7a2322c8603984ae4dcdd846cb7031245fad32878615773060845ba45ad55e5",
+    "createdAt": "2026-10-29T19:20:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 90,
+      "xp": 210,
+      "streak": {
+        "count": 7,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "japanese": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": true
+        },
+        "japanese_kanji": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [
+        "badge_fox"
+      ],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": "badge_fox"
+      }
+    },
+    "profile": {
+      "native": "English",
+      "learning": "Japanese",
+      "bio": "Running and hiking fan from Melbourne. Learning Japanese."
+    },
+    "demo": true
+  },
+  "liam.oconnor@demo.fastlang.test": {
+    "id": "c361e610-8ba9-45f7-aec5-369266763eb1",
+    "name": "Liam O'Connor",
+    "email": "liam.oconnor@demo.fastlang.test",
+    "salt": "aba15f4d725626831d96f7dc6e061f28",
+    "hash": "cfb489241d98fc7ffbabe487be8f3efc3d19550f949c6490b676188ee6673cd244b3d5fcc54dcb26067ff59005007a50e59fcf601458f27ec5a066718756df62",
+    "createdAt": "2026-11-24T22:34:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 150,
+      "xp": 140,
+      "streak": {
+        "count": 6,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "japanese": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": true
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "English",
+      "learning": "Japanese",
+      "bio": "Running and travel fan from Dublin. Learning Japanese."
+    },
+    "demo": true
+  },
+  "sophie.turner@demo.fastlang.test": {
+    "id": "deebdb48-47d5-4411-966a-4553a2d9623e",
+    "name": "Sophie Turner",
+    "email": "sophie.turner@demo.fastlang.test",
+    "salt": "b456d211bed3d844e7e5a7a5aa9d4b7d",
+    "hash": "66966860ab0a91771f5969cd7e93f23cc49671fb40a5cb01d9a784291a9c7138bb426029c9679b6146a673e8ae5f2ddb35b1982b7dfa1f0324d76b91de3e7ffe",
+    "createdAt": "2026-12-04T01:48:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 20,
+      "streak": {
+        "count": 1,
+        "last": "2026-12-12"
+      },
+      "freezes": 0,
+      "courses": {
+        "japanese": {
+          "done": [
+            1,
+            2
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "English",
+      "learning": "Japanese",
+      "bio": "Travel and chess fan from Boston. Learning Japanese."
+    },
+    "demo": true
+  },
+  "daniel.reed@demo.fastlang.test": {
+    "id": "700fb0a6-e1b6-475a-8fea-1529ff6b0ce0",
+    "name": "Daniel Reed",
+    "email": "daniel.reed@demo.fastlang.test",
+    "salt": "19224f23a8351e79156ac6a7a20e7b4e",
+    "hash": "1a63eb436ef9bc959c671ebb2ef1cfe9c5b6679e49102732bd4e44faf90b9f0a99eeee454a3667fa9f68e52187b986ded115e0bacdc2e3e57496b956dc378abf",
+    "createdAt": "2026-11-25T21:27:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 270,
+      "xp": 280,
+      "streak": {
+        "count": 14,
+        "last": "2026-12-09"
+      },
+      "freezes": 0,
+      "courses": {
+        "japanese": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": true
+        },
+        "japanese_kanji": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "japanese_adv": {
+          "done": [
+            1,
+            2
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [
+        "badge_owl"
+      ],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": "badge_owl"
+      }
+    },
+    "profile": {
+      "native": "English",
+      "learning": "Japanese",
+      "bio": "Travel and cooking fan from Leeds. Learning Japanese."
+    },
+    "demo": true
+  },
+  "grace.hall@demo.fastlang.test": {
+    "id": "7e48b0e4-ef86-4847-9845-c5b836391d03",
+    "name": "Grace Hall",
+    "email": "grace.hall@demo.fastlang.test",
+    "salt": "860fc627fc55cdf8c8a15e8675168d83",
+    "hash": "5d37cf111d5eab9a69c809ad623a722451fb1719aa0f559ab8553dc42b4e9dd960c187c3ee538a124b334b0a03685c4c021e971da9e7cb5a8df5816d3c1ae67b",
+    "createdAt": "2026-10-23T09:28:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 30,
+      "xp": 270,
+      "streak": {
+        "count": 7,
+        "last": "2026-12-12"
+      },
+      "freezes": 0,
+      "courses": {
+        "italian": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": true
+        },
+        "italian_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": false
+        },
+        "italian_adv": {
+          "done": [
+            1
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [
+        "badge_panda",
+        "badge_fox"
+      ],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": "badge_fox"
+      }
+    },
+    "profile": {
+      "native": "English",
+      "learning": "Italian",
+      "bio": "Travel and painting fan from Sydney. Learning Italian."
+    },
+    "demo": true
+  },
+  "noah.fisher@demo.fastlang.test": {
+    "id": "ac60af16-0657-45a7-84f2-fc9fa82463da",
+    "name": "Noah Fisher",
+    "email": "noah.fisher@demo.fastlang.test",
+    "salt": "43b4eb2c91a13038caaa126c093584b3",
+    "hash": "2d245ed5b6f94162e30f67211bd6cb6eb9c3cd0d4bbda3dc3bcf94025860ed2fe3ff3eb2965c5cc8f23a5c6cdd1330180d006960540dd3417962b329dc63eb06",
+    "createdAt": "2026-12-09T22:54:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 0,
+      "streak": {
+        "count": 0,
+        "last": null
+      },
+      "freezes": 0,
+      "courses": {},
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "English",
+      "learning": "Italian",
+      "bio": "Coffee and cooking fan from Bristol. Learning Italian."
+    },
+    "demo": true
+  },
+  "chloe.adams@demo.fastlang.test": {
+    "id": "565114df-c743-4d5f-b0f0-759424f9a785",
+    "name": "Chloe Adams",
+    "email": "chloe.adams@demo.fastlang.test",
+    "salt": "b38db5d72d6ff91509dab4df3cedc357",
+    "hash": "5e719573ffc1f11e472e92d9e66c91b94dac4ccb2ef6d8987b8d18f8380f0c36d12651b7d77431aec3f2e358bf04245048355fa63ff3cca8396c1f3db2e612a4",
+    "createdAt": "2026-10-16T05:54:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 1100,
+      "streak": {
+        "count": 57,
+        "last": "2026-12-13"
+      },
+      "freezes": 1,
+      "courses": {
+        "italian": {
+          "done": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "claimed": true
+        },
+        "italian_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "italian_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": true
+        }
+      },
+      "inv": [
+        "badge_owl",
+        "theme_midnight",
+        "theme_forest",
+        "chest_gold"
+      ],
+      "eq": {
+        "theme": "theme_forest",
+        "chest": "chest_gold",
+        "badge": "badge_owl"
+      }
+    },
+    "profile": {
+      "native": "English",
+      "learning": "Italian",
+      "bio": "Football and travel fan from Austin. Learning Italian."
+    },
+    "demo": true
+  },
+  "harry.mitchell@demo.fastlang.test": {
+    "id": "6e278e7e-b3b6-46ba-9bb0-a1025575ccc9",
+    "name": "Harry Mitchell",
+    "email": "harry.mitchell@demo.fastlang.test",
+    "salt": "6f2bcacdbf6d40024e7a543a5f167bf1",
+    "hash": "f5d81ee56f1e5a58bb56ca3b719ac03a7d0a073c4ef56049953d6a067f288afc9fe1e2184fb70e07d7c43b35b7ff2cbedb714a3807b12ac6d883586c1b968492",
+    "createdAt": "2026-12-04T19:03:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 90,
+      "streak": {
+        "count": 8,
+        "last": "2026-12-12"
+      },
+      "freezes": 0,
+      "courses": {
+        "italian": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "claimed": false
+        },
+        "japanese": {
+          "done": [
+            1,
+            2
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "English",
+      "learning": "Italian",
+      "bio": "Painting and football fan from Cardiff. Learning Italian."
+    },
+    "demo": true
+  },
+  "isla.cooper@demo.fastlang.test": {
+    "id": "cd026216-dcbb-4057-9c8a-6920d8ac3fc6",
+    "name": "Isla Cooper",
+    "email": "isla.cooper@demo.fastlang.test",
+    "salt": "de4d61712ebed82410cbb74f38f6ca3a",
+    "hash": "364eb3048e65b34e1f57936fe8a2e7544e7818d9ced7a94fb0285d8cfb306e7f84b51cf6be3f5d841ef282f979c66f8d9f0ad6fb70365a3fde35496cc5a25aee",
+    "createdAt": "2026-10-16T21:12:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 50,
+      "xp": 410,
+      "streak": {
+        "count": 22,
+        "last": "2026-12-12"
+      },
+      "freezes": 0,
+      "courses": {
+        "italian": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "claimed": true
+        },
+        "italian_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "italian_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": true
+        }
+      },
+      "inv": [
+        "badge_fox",
+        "badge_owl",
+        "badge_dragon",
+        "badge_panda",
+        "theme_midnight"
+      ],
+      "eq": {
+        "theme": "theme_midnight",
+        "chest": null,
+        "badge": "badge_panda"
+      }
+    },
+    "profile": {
+      "native": "English",
+      "learning": "Italian",
+      "bio": "Coffee and books fan from Vancouver. Learning Italian."
+    },
+    "demo": true
+  },
+  "haruka.tanaka@demo.fastlang.test": {
+    "id": "45c995a9-f80b-4112-b6fc-e2d8c28e7759",
+    "name": "Haruka Tanaka",
+    "email": "haruka.tanaka@demo.fastlang.test",
+    "salt": "6eb955963e76fcb8e589ffe6f15b76fa",
+    "hash": "d611ebfb1bbaf36ba07c49ef7f3c18dd6140b9dd066327c2f2666be60014c23ea7ac4e6c086d711d78ce636a4c4fe088a1282fb35cca70e933dff98bd49927a8",
+    "createdAt": "2026-10-14T18:00:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 30,
+      "xp": 780,
+      "streak": {
+        "count": 38,
+        "last": "2026-12-12"
+      },
+      "freezes": 2,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": true
+        },
+        "english_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "english_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": true
+        }
+      },
+      "inv": [
+        "badge_owl",
+        "badge_panda",
+        "theme_forest",
+        "badge_dragon",
+        "badge_fox"
+      ],
+      "eq": {
+        "theme": "theme_forest",
+        "chest": null,
+        "badge": "badge_fox"
+      }
+    },
+    "profile": {
+      "native": "Japanese",
+      "learning": "English",
+      "bio": "Cycling and hiking fan from Osaka. Learning English."
+    },
+    "demo": true
+  },
+  "yuki.sato@demo.fastlang.test": {
+    "id": "22a4ca62-190e-47e6-b8a8-2084ef6c0b77",
+    "name": "Yuki Sato",
+    "email": "yuki.sato@demo.fastlang.test",
+    "salt": "eba2f9414ac6ccc0924bfcaa85635002",
+    "hash": "40c083a4f23d45ba3b45481bc7eb94f5585f5caacbcce243957bd66418baa7aaab87f9a4ea09a1e1768b697a19d8d9778f20ec51136d33f69217fd9e578fd62c",
+    "createdAt": "2026-11-24T19:13:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 120,
+      "streak": {
+        "count": 9,
+        "last": "2026-12-08"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "claimed": false
+        },
+        "japanese": {
+          "done": [
+            1,
+            2,
+            3
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Japanese",
+      "learning": "English",
+      "bio": "Running and travel fan from Sapporo. Learning English."
+    },
+    "demo": true
+  },
+  "kenji.yamamoto@demo.fastlang.test": {
+    "id": "07ff3cf7-f058-4f61-9133-fda79d08d65d",
+    "name": "Kenji Yamamoto",
+    "email": "kenji.yamamoto@demo.fastlang.test",
+    "salt": "1d13fb514cdd881221ada7b3089ddc2e",
+    "hash": "a4300fdf831535a6216343c54475d77215ff19dbb2c4e94f2323701ab47527416e68a9a1448fa9b1fb7a4f70bf3c6ec1d568bd2d9746b98d61caed569b892a37",
+    "createdAt": "2026-10-14T21:30:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 250,
+      "xp": 270,
+      "streak": {
+        "count": 9,
+        "last": "2026-12-12"
+      },
+      "freezes": 2,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": true
+        },
+        "english_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "english_adv": {
+          "done": [
+            1
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Japanese",
+      "learning": "English",
+      "bio": "Books and chess fan from Fukuoka. Learning English."
+    },
+    "demo": true
+  },
+  "aoi.nakamura@demo.fastlang.test": {
+    "id": "4f13db19-a7a2-4d4d-9cdf-863416fae5ec",
+    "name": "Aoi Nakamura",
+    "email": "aoi.nakamura@demo.fastlang.test",
+    "salt": "46a1a7db5113d35be085dc783cdaa360",
+    "hash": "bd6e73d6c4455fbc7675c9f8c66816c1659ca7b2a5942475013d7f8cface47f0c6eb3003e5f6650f010250705ac2fbdbf2f50aa3a0d2c46791000f9b68f2318f",
+    "createdAt": "2026-11-27T08:13:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 460,
+      "xp": 360,
+      "streak": {
+        "count": 16,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": true
+        },
+        "english_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "english_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": true
+        }
+      },
+      "inv": [
+        "badge_owl",
+        "badge_fox"
+      ],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": "badge_fox"
+      }
+    },
+    "profile": {
+      "native": "Japanese",
+      "learning": "English",
+      "bio": "Football and anime fan from Nagoya. Learning English."
+    },
+    "demo": true
+  },
+  "ren.kobayashi@demo.fastlang.test": {
+    "id": "51f27e30-7dcb-412c-a6ff-66a648d55be8",
+    "name": "Ren Kobayashi",
+    "email": "ren.kobayashi@demo.fastlang.test",
+    "salt": "b023e6bb807ed5bb15ecf58d39e5c31e",
+    "hash": "239653bcf6ddfd49e8f0fae69285d59c5a6cf35f5e817eb571375f5b57821aa5807dbe7b6e41da8fc49740b80c6820a968cba2663f04715a550c8d08e2f95e01",
+    "createdAt": "2026-12-01T22:07:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 70,
+      "streak": {
+        "count": 6,
+        "last": "2026-12-09"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Japanese",
+      "learning": "English",
+      "bio": "Football and books fan from Kyoto. Learning English."
+    },
+    "demo": true
+  },
+  "sakura.ito@demo.fastlang.test": {
+    "id": "6e31b5f2-9aef-40f6-90c5-118094ec447d",
+    "name": "Sakura Ito",
+    "email": "sakura.ito@demo.fastlang.test",
+    "salt": "427c8b2166165052c8c5131b8a118875",
+    "hash": "a0d7497a9ac48d353d82639d3c224687b1d693b534157f78214e80dee7cfb6342f77f8fa37a5127312368e3b751e21c7d93f6cc62f9025c7d630eb5b3bb727cd",
+    "createdAt": "2026-11-24T09:09:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 70,
+      "streak": {
+        "count": 3,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Japanese",
+      "learning": "English",
+      "bio": "Piano and travel fan from Sendai. Learning English."
+    },
+    "demo": true
+  },
+  "takumi.watanabe@demo.fastlang.test": {
+    "id": "0db76e9e-193b-4c6d-b7a1-d1c53f3f800d",
+    "name": "Takumi Watanabe",
+    "email": "takumi.watanabe@demo.fastlang.test",
+    "salt": "8702e03648a872462cb1a5919036a39e",
+    "hash": "c44b4f9cfc0f0f96653859b7badb804e09e05dadb2ec2c2bd7d23ab581e509d2230b077d49604a06d37925afb11b038591ce6e01e53ca7a3cf9125782ba92094",
+    "createdAt": "2026-11-16T06:53:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 90,
+      "xp": 150,
+      "streak": {
+        "count": 5,
+        "last": "2026-12-12"
+      },
+      "freezes": 0,
+      "courses": {
+        "italian": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": true
+        },
+        "italian_mid": {
+          "done": [
+            1
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [
+        "badge_fox"
+      ],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Japanese",
+      "learning": "Italian",
+      "bio": "Films and cycling fan from Kobe. Learning Italian."
+    },
+    "demo": true
+  },
+  "mio.suzuki@demo.fastlang.test": {
+    "id": "65a57e00-ca3b-424c-aee7-f876ee1ecf1f",
+    "name": "Mio Suzuki",
+    "email": "mio.suzuki@demo.fastlang.test",
+    "salt": "bf3fb670563fc1dc83a0acaafad24419",
+    "hash": "625e85ef8bd10804c03da86ea1d468c64383eee70b13e08dc8a34ae26db20a11c7a97537703e842c14a964eef32eed06fae4cb10a790722db6ff0ffd1c6bd8ee",
+    "createdAt": "2026-11-29T08:20:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 80,
+      "streak": {
+        "count": 5,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "italian": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Japanese",
+      "learning": "Italian",
+      "bio": "Chess and travel fan from Yokohama. Learning Italian."
+    },
+    "demo": true
+  },
+  "daiki.hayashi@demo.fastlang.test": {
+    "id": "6037c9c4-5f7f-4c45-9240-00f7e8b11601",
+    "name": "Daiki Hayashi",
+    "email": "daiki.hayashi@demo.fastlang.test",
+    "salt": "b1b5f76cc3662358038c3421a3447fac",
+    "hash": "41aa5e5cd5fbe89f0a57c27bab99a62736bd3d978b84a068344e588ad58216f41a0100365384ef7bc4503fe5c3cf9335c2d6c8939ea7ffb64f8d7aca7634f1b5",
+    "createdAt": "2026-11-27T03:16:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 30,
+      "xp": 160,
+      "streak": {
+        "count": 9,
+        "last": "2026-12-12"
+      },
+      "freezes": 0,
+      "courses": {
+        "italian": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": true
+        },
+        "italian_mid": {
+          "done": [
+            1,
+            2
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [
+        "theme_sunset"
+      ],
+      "eq": {
+        "theme": "theme_sunset",
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Japanese",
+      "learning": "Italian",
+      "bio": "Football and gaming fan from Hiroshima. Learning Italian."
+    },
+    "demo": true
+  },
+  "nanami.kimura@demo.fastlang.test": {
+    "id": "edae2da5-7995-4a2c-9a9d-b8dbb0194b9f",
+    "name": "Nanami Kimura",
+    "email": "nanami.kimura@demo.fastlang.test",
+    "salt": "6e82fbf8f9a6441bdcc26402ffc38633",
+    "hash": "e1a4c1f5b924110d151baab95395893cfb2230f4bf51c675f35aa6d2a2ce3387c188092a7b918ae2c9d109bf5868baac61a4fa43ef5b0d6aed840368e84f9782",
+    "createdAt": "2026-11-09T21:39:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 40,
+      "xp": 500,
+      "streak": {
+        "count": 28,
+        "last": "2026-12-13"
+      },
+      "freezes": 1,
+      "courses": {
+        "italian": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": true
+        },
+        "italian_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "italian_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [
+        "badge_fox",
+        "badge_owl",
+        "theme_forest"
+      ],
+      "eq": {
+        "theme": "theme_forest",
+        "chest": null,
+        "badge": "badge_owl"
+      }
+    },
+    "profile": {
+      "native": "Japanese",
+      "learning": "Italian",
+      "bio": "Gaming and piano fan from Nara. Learning Italian."
+    },
+    "demo": true
+  },
+  "giulia.rossi@demo.fastlang.test": {
+    "id": "22a06bc4-faff-4b30-a61a-32b3cbc8497a",
+    "name": "Giulia Rossi",
+    "email": "giulia.rossi@demo.fastlang.test",
+    "salt": "b0a0c782e34462f84c1ac1d2dce223c0",
+    "hash": "93e98e458b98aa17b4735edc0bf4b5013c44307822fd31cd86aa8b60482a2d4a4a025112be0f9366d48e00b739abd789761dcc5c5f3bd22cda5f233232090fda",
+    "createdAt": "2026-11-25T06:32:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 290,
+      "streak": {
+        "count": 18,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": false
+        },
+        "english_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "english_adv": {
+          "done": [
+            1,
+            2,
+            3
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [
+        "theme_midnight"
+      ],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Italian",
+      "learning": "English",
+      "bio": "Books and coffee fan from Milan. Learning English."
+    },
+    "demo": true
+  },
+  "marco.bianchi@demo.fastlang.test": {
+    "id": "94b2ff9c-7d9a-495a-80bd-bb415400a4f8",
+    "name": "Marco Bianchi",
+    "email": "marco.bianchi@demo.fastlang.test",
+    "salt": "54ef5bcd48e0b5b2ba610b8cb6060d21",
+    "hash": "e704ebc4b8fb824ddb37e55669ebd54cbd1b365e86123bebbdbc28c55f18c6a1b5e5879b2a5c672c5b75095794efce132f5b57229226073676a9316ec1f310be",
+    "createdAt": "2026-12-09T23:27:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 30,
+      "streak": {
+        "count": 2,
+        "last": "2026-12-12"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2,
+            3
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Italian",
+      "learning": "English",
+      "bio": "Cooking and coffee fan from Naples. Learning English."
+    },
+    "demo": true
+  },
+  "chiara.ferrari@demo.fastlang.test": {
+    "id": "77d8668a-374b-4ae9-9736-28ce3231c9b1",
+    "name": "Chiara Ferrari",
+    "email": "chiara.ferrari@demo.fastlang.test",
+    "salt": "d4c3bcede493f41beb579156f94b6945",
+    "hash": "0aa1653f864c8fb8646669de55589cd807cb1b56dd19fb9861c97955b8c2283917b886518db2565024fd02631e9ae3d70ac119cfd74b34c2dbfbb99fc756af93",
+    "createdAt": "2026-11-29T00:50:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 60,
+      "streak": {
+        "count": 4,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Italian",
+      "learning": "English",
+      "bio": "Anime and books fan from Turin. Learning English."
+    },
+    "demo": true
+  },
+  "luca.romano@demo.fastlang.test": {
+    "id": "988f0ebf-b1e6-48eb-bdb5-d0b8810b9df1",
+    "name": "Luca Romano",
+    "email": "luca.romano@demo.fastlang.test",
+    "salt": "5e49fec8efa488e2f0fdb63d632a7ccb",
+    "hash": "b1e9807993b1b3e69ee7cbf54be8581e6c4ead3994ff6baf584b8ff64fecb693dd87bda85a1400edf47f21d0be196487cf9392e165b4c771a7060ba3d808a9bf",
+    "createdAt": "2026-11-18T10:26:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 180,
+      "streak": {
+        "count": 10,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": true
+        },
+        "english_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [
+        "badge_dragon"
+      ],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": "badge_dragon"
+      }
+    },
+    "profile": {
+      "native": "Italian",
+      "learning": "English",
+      "bio": "Painting and piano fan from Bologna. Learning English."
+    },
+    "demo": true
+  },
+  "sofia.conti@demo.fastlang.test": {
+    "id": "7262b056-a52e-403b-bd37-ba1d635626f4",
+    "name": "Sofia Conti",
+    "email": "sofia.conti@demo.fastlang.test",
+    "salt": "cadd7990b960c647586cd1cf64487f22",
+    "hash": "37e72184ddf92653059cbb08a35c1d917de171fc3b7b50af05d60b13be1682312c67ef67f99248589303468976381c3d10589fad2c674c1d7ec9986647d261cf",
+    "createdAt": "2026-12-07T03:31:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 0,
+      "streak": {
+        "count": 0,
+        "last": null
+      },
+      "freezes": 0,
+      "courses": {},
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Italian",
+      "learning": "English",
+      "bio": "Piano and coffee fan from Florence. Learning English."
+    },
+    "demo": true
+  },
+  "matteo.greco@demo.fastlang.test": {
+    "id": "c74040f5-0cb1-472f-86f1-3b6b735a3eb2",
+    "name": "Matteo Greco",
+    "email": "matteo.greco@demo.fastlang.test",
+    "salt": "fe446986c23c8bd815ac615750720a1e",
+    "hash": "2f6d84767229b18fc3b5b21ba3c821ad90ae0313246ebba9438fd7bf6a2540810bd8f15f479e218f8b0cd6bbed03dc64eb72fa6c6335cad996eef3cd48580c24",
+    "createdAt": "2026-10-14T09:00:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 550,
+      "streak": {
+        "count": 24,
+        "last": "2026-12-12"
+      },
+      "freezes": 2,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "claimed": true
+        },
+        "english_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "english_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": true
+        }
+      },
+      "inv": [
+        "theme_forest",
+        "theme_sunset",
+        "badge_panda",
+        "theme_midnight"
+      ],
+      "eq": {
+        "theme": "theme_midnight",
+        "chest": null,
+        "badge": "badge_panda"
+      }
+    },
+    "profile": {
+      "native": "Italian",
+      "learning": "English",
+      "bio": "Travel and cooking fan from Palermo. Learning English."
+    },
+    "demo": true
+  },
+  "elena.marino@demo.fastlang.test": {
+    "id": "c69876ac-c6da-487c-b4ec-130c46c0327d",
+    "name": "Elena Marino",
+    "email": "elena.marino@demo.fastlang.test",
+    "salt": "28ec492119bc3543be70882414ad1150",
+    "hash": "5b3df46186a26402797414f13ef28e1e21278762f20410ce8e75e002725e8d3b24f681fcf7f2c664e29aa119e9c50cddedbcc4d7edea7dbd6cb3cb2b88f3eb19",
+    "createdAt": "2026-12-06T08:08:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 60,
+      "streak": {
+        "count": 5,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "japanese": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Italian",
+      "learning": "Japanese",
+      "bio": "Running and anime fan from Verona. Learning Japanese."
+    },
+    "demo": true
+  },
+  "davide.ricci@demo.fastlang.test": {
+    "id": "e95caa52-4fec-4c55-9fc1-0179f57f44da",
+    "name": "Davide Ricci",
+    "email": "davide.ricci@demo.fastlang.test",
+    "salt": "5d4972cef80dcbcf286fbbe62a937d8f",
+    "hash": "82d9c508e582b7588da91b74354491cfe6fbbfdba89c30b8c75c462f3bc3e9038e9c2b196c1e8b45563427579d0d655092f4726aa9c68381908415f4e95e53c7",
+    "createdAt": "2026-12-10T08:24:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 20,
+      "streak": {
+        "count": 2,
+        "last": "2026-12-12"
+      },
+      "freezes": 0,
+      "courses": {
+        "japanese": {
+          "done": [
+            1,
+            2
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Italian",
+      "learning": "Japanese",
+      "bio": "Books and gaming fan from Genoa. Learning Japanese."
+    },
+    "demo": true
+  },
+  "federico.gallo@demo.fastlang.test": {
+    "id": "227c289b-7220-4849-8936-7dd7151bc800",
+    "name": "Federico Gallo",
+    "email": "federico.gallo@demo.fastlang.test",
+    "salt": "42f5918381430d5a15ce000ae5072075",
+    "hash": "e875cb99b26813d5cd740fa9f00a8febeede38421f338a59c6001933a2f0f5644db66bddb151db03620e0dd033b1457221496db91679e8f24a30e0ada5214c3d",
+    "createdAt": "2026-11-03T07:47:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 690,
+      "streak": {
+        "count": 41,
+        "last": "2026-12-13"
+      },
+      "freezes": 2,
+      "courses": {
+        "japanese": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "claimed": true
+        },
+        "japanese_kanji": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "japanese_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": true
+        }
+      },
+      "inv": [
+        "chest_gold",
+        "badge_owl",
+        "badge_panda",
+        "badge_dragon",
+        "badge_fox"
+      ],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": "badge_fox"
+      }
+    },
+    "profile": {
+      "native": "Italian",
+      "learning": "Japanese",
+      "bio": "Chess and guitar fan from Rome. Learning Japanese."
+    },
+    "demo": true
+  },
+  "martina.costa@demo.fastlang.test": {
+    "id": "1458988e-2928-4e75-aba2-5e617ea67571",
+    "name": "Martina Costa",
+    "email": "martina.costa@demo.fastlang.test",
+    "salt": "0568eb07b41fedc9987dcbb03dcf9782",
+    "hash": "c126511f268f9a4fa408b480fb75c8eac4fea847f50812ca5f567f2f37f4945255cdfe275c4df3d9cb0e792896d30985c1aecf73e50c140eba8e8a352e622ec1",
+    "createdAt": "2026-10-16T00:10:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 940,
+      "streak": {
+        "count": 45,
+        "last": "2026-12-13"
+      },
+      "freezes": 2,
+      "courses": {
+        "japanese": {
+          "done": [
+            1,
+            2
+          ],
+          "claimed": true
+        },
+        "japanese_kanji": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "japanese_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": true
+        }
+      },
+      "inv": [
+        "chest_gold",
+        "badge_owl",
+        "badge_dragon",
+        "theme_sunset"
+      ],
+      "eq": {
+        "theme": null,
+        "chest": "chest_gold",
+        "badge": "badge_dragon"
+      }
+    },
+    "profile": {
+      "native": "Italian",
+      "learning": "Japanese",
+      "bio": "Books and football fan from Bari. Learning Japanese."
+    },
+    "demo": true
+  },
+  "anna.volkova@demo.fastlang.test": {
+    "id": "d4dc2155-437d-46d6-8216-6637ce8d44c9",
+    "name": "Anna Volkova",
+    "email": "anna.volkova@demo.fastlang.test",
+    "salt": "88c18b2b111b14d0cbde86f1436cca19",
+    "hash": "3f0086cfc2ef37c78de0e32a1f2789e64eae49327c31043c803bb6784eff417900f993a19b52cd92a35d50787d0b60d5828585d51444e701cd310c053d35c5af",
+    "createdAt": "2026-12-03T01:56:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 60,
+      "streak": {
+        "count": 3,
+        "last": "2026-12-12"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Russian",
+      "learning": "English",
+      "bio": "Running and painting fan from Almaty. Learning English."
+    },
+    "demo": true
+  },
+  "dmitry.sokolov@demo.fastlang.test": {
+    "id": "16820005-3363-4c10-9fdc-857d463d7d58",
+    "name": "Dmitry Sokolov",
+    "email": "dmitry.sokolov@demo.fastlang.test",
+    "salt": "13d11e3fae8c1ad232dc50873f304caf",
+    "hash": "8a83fa9599eba329c4a378b570cd34e36c51dee73eb2989ad8d3d0c5ea6690cbcd5f9858bc83df420082f2758018d840b598b54669501abc6eca60fece4215d7",
+    "createdAt": "2026-12-08T02:09:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 10,
+      "streak": {
+        "count": 1,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Russian",
+      "learning": "English",
+      "bio": "Films and football fan from Karaganda. Learning English."
+    },
+    "demo": true
+  },
+  "maria.petrova@demo.fastlang.test": {
+    "id": "7c883442-0308-4243-a533-f8838449b887",
+    "name": "Maria Petrova",
+    "email": "maria.petrova@demo.fastlang.test",
+    "salt": "8e35d7a46655a2a2c25f2dfd53722878",
+    "hash": "214e0213746d76aa42f885700c8fdf6c1abca8ee94215b5d636bafdcb95a02f826f4ea5c75872bca1907d31ccc93860713937ae42682b5fe66d1ec08ddf61415",
+    "createdAt": "2026-12-08T08:32:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 30,
+      "streak": {
+        "count": 2,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "italian": {
+          "done": [
+            1
+          ],
+          "claimed": false
+        },
+        "english": {
+          "done": [
+            1,
+            2
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Russian",
+      "learning": "English",
+      "bio": "Running and gaming fan from Kazan. Learning English."
+    },
+    "demo": true
+  },
+  "ivan.morozov@demo.fastlang.test": {
+    "id": "0705fd11-0a34-4d03-a758-dff99ee60508",
+    "name": "Ivan Morozov",
+    "email": "ivan.morozov@demo.fastlang.test",
+    "salt": "df35b8933947f1b9b8c18be97e387aee",
+    "hash": "e08405d19ca2fa74c8240a022620912ab0e0ca2a7fec52db7dd68c5dad21ae309a4e5782eb4d28a9d3c6b5db95f83860545ce116db275c0895c383810923d428",
+    "createdAt": "2026-10-14T15:00:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 10,
+      "xp": 610,
+      "streak": {
+        "count": 31,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2
+          ],
+          "claimed": true
+        },
+        "italian": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "claimed": false
+        },
+        "english_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "english_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": true
+        }
+      },
+      "inv": [
+        "theme_forest",
+        "badge_owl",
+        "badge_panda",
+        "badge_fox",
+        "theme_sunset",
+        "chest_gold"
+      ],
+      "eq": {
+        "theme": "theme_sunset",
+        "chest": null,
+        "badge": "badge_fox"
+      }
+    },
+    "profile": {
+      "native": "Russian",
+      "learning": "English",
+      "bio": "Photography and anime fan from Omsk. Learning English."
+    },
+    "demo": true
+  },
+  "olga.smirnova@demo.fastlang.test": {
+    "id": "bc367898-18d1-46fb-b952-9e3c4a1e9e32",
+    "name": "Olga Smirnova",
+    "email": "olga.smirnova@demo.fastlang.test",
+    "salt": "b9a3664151c3f83422825770183573dd",
+    "hash": "daf07d9b484962f106920f0550ab39a9e9e1b2c2a67c4d09947466284c536d865b6c28aa1085c1eff45dad7c9734dcf95cdd88de3053661d602295f133ebb98e",
+    "createdAt": "2026-11-26T05:14:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 170,
+      "streak": {
+        "count": 12,
+        "last": "2026-12-12"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": true
+        },
+        "english_mid": {
+          "done": [
+            1,
+            2,
+            3
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [
+        "badge_dragon"
+      ],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Russian",
+      "learning": "English",
+      "bio": "Travel and anime fan from Shymkent. Learning English."
+    },
+    "demo": true
+  },
+  "artem.kuznetsov@demo.fastlang.test": {
+    "id": "eb3f29b0-61b6-49e9-8bd4-cf2297bd19b9",
+    "name": "Artem Kuznetsov",
+    "email": "artem.kuznetsov@demo.fastlang.test",
+    "salt": "9b9f12d13c460429e845215f4b49ce04",
+    "hash": "5c4ca3488977f0bb0fd097a9d756de80b41fbbe313d70e10bd150d5a00427687ac93a8b676c7cddf7cb9ea499130239462db024fe0df32eb680f289b888cdf10",
+    "createdAt": "2026-11-27T04:39:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 210,
+      "xp": 300,
+      "streak": {
+        "count": 15,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "japanese": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": true
+        },
+        "japanese_kanji": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "japanese_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [
+        "badge_panda",
+        "badge_owl"
+      ],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": "badge_owl"
+      }
+    },
+    "profile": {
+      "native": "Russian",
+      "learning": "Japanese",
+      "bio": "Running and cycling fan from Almaty. Learning Japanese."
+    },
+    "demo": true
+  },
+  "polina.lebedeva@demo.fastlang.test": {
+    "id": "7ad21380-c904-4cf6-82d3-ffea39e6efcb",
+    "name": "Polina Lebedeva",
+    "email": "polina.lebedeva@demo.fastlang.test",
+    "salt": "4a30164af5e564540ab1b663a13f31ec",
+    "hash": "04cced5c16b76356c6fb89de3d814ce40f6989cf7fb25bf04535bb719b72285d03836fdb880575e93960b2845f7b71d0214e7624a5d87ccfc9b5469dc82e99eb",
+    "createdAt": "2026-10-14T16:00:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 80,
+      "xp": 380,
+      "streak": {
+        "count": 14,
+        "last": "2026-12-12"
+      },
+      "freezes": 0,
+      "courses": {
+        "japanese": {
+          "done": [
+            1,
+            2
+          ],
+          "claimed": true
+        },
+        "japanese_kanji": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": false
+        },
+        "japanese_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": true
+        }
+      },
+      "inv": [
+        "badge_fox",
+        "badge_panda",
+        "theme_midnight"
+      ],
+      "eq": {
+        "theme": "theme_midnight",
+        "chest": null,
+        "badge": "badge_panda"
+      }
+    },
+    "profile": {
+      "native": "Russian",
+      "learning": "Japanese",
+      "bio": "Cooking and coffee fan from Novosibirsk. Learning Japanese."
+    },
+    "demo": true
+  },
+  "nikita.orlov@demo.fastlang.test": {
+    "id": "2e05ce35-6f83-400b-91fc-56ff440bb6b0",
+    "name": "Nikita Orlov",
+    "email": "nikita.orlov@demo.fastlang.test",
+    "salt": "4a86d44f3b3143028425544c4920ff2d",
+    "hash": "f27c5ecf938fe326c004166b11cfcd8d68497e1287fe3e7170d0aef42fc5eb7a3265e0a335d9952de0c3f386eec239c0cf3bea01b09803c96a0797905631e1bf",
+    "createdAt": "2026-11-15T00:42:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 90,
+      "xp": 150,
+      "streak": {
+        "count": 4,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1
+          ],
+          "claimed": false
+        },
+        "japanese": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": true
+        }
+      },
+      "inv": [
+        "badge_panda"
+      ],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": "badge_panda"
+      }
+    },
+    "profile": {
+      "native": "Russian",
+      "learning": "Japanese",
+      "bio": "Piano and painting fan from Almaty. Learning Japanese."
+    },
+    "demo": true
+  },
+  "daria.fedorova@demo.fastlang.test": {
+    "id": "8467ef80-86ea-431a-b857-d7de5e259a48",
+    "name": "Daria Fedorova",
+    "email": "daria.fedorova@demo.fastlang.test",
+    "salt": "892742dd618670812b96b2add6302560",
+    "hash": "bf6e7305f1193974912bff842699c77bb5c976f4aa5681496847f79a422446336264204b16785ccc5e98030e36e08af437853427448646ec4725a1d30e4dfcaf",
+    "createdAt": "2026-12-09T04:08:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 0,
+      "streak": {
+        "count": 0,
+        "last": null
+      },
+      "freezes": 0,
+      "courses": {},
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Russian",
+      "learning": "Italian",
+      "bio": "Coffee and guitar fan from Samara. Learning Italian."
+    },
+    "demo": true
+  },
+  "sergey.popov@demo.fastlang.test": {
+    "id": "b9777120-7290-47d5-96a8-ff22c23a87b2",
+    "name": "Sergey Popov",
+    "email": "sergey.popov@demo.fastlang.test",
+    "salt": "be50b9effe1d088ddf2693512d0b3bbc",
+    "hash": "d4f94a1a69ba653a4311ee7d4c9f28018500a38005da2bbe339ae76b41e86a4bda5f49da81bee0980f7dfc2376da425c3b9e50039b00bbfe685006e253a1731c",
+    "createdAt": "2026-10-19T03:23:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 30,
+      "xp": 980,
+      "streak": {
+        "count": 53,
+        "last": "2026-12-12"
+      },
+      "freezes": 0,
+      "courses": {
+        "italian": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": true
+        },
+        "italian_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": false
+        },
+        "italian_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [
+        "theme_sunset"
+      ],
+      "eq": {
+        "theme": "theme_sunset",
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Russian",
+      "learning": "Italian",
+      "bio": "Photography and gaming fan from Astana. Learning Italian."
+    },
+    "demo": true
+  },
+  "andreio@gmail.com": {
+    "id": "eefe85f9-0bc1-4e72-9b2d-320176ee43ac",
+    "name": "Андрей Олегович",
+    "email": "andreio@gmail.com",
+    "salt": "444a65eaa5f65279d77aa47df0ad447c",
+    "hash": "86c8495d9874fa8da346fac9677f473e1f226d50f0a1b6de717ab6c3fd98857cd5b68d6646587c57acd0f21d26ca176dc54fa665b69a1c8627e5e53e921fcd2e",
+    "createdAt": "2026-10-19T02:25:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 200,
+      "xp": 530,
+      "streak": {
+        "count": 23,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2,
+            3
+          ],
+          "claimed": true
+        },
+        "english_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "english_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": true
+        }
+      },
+      "inv": [
+        "badge_panda",
+        "badge_fox",
+        "theme_midnight",
+        "badge_owl"
+      ],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": "badge_owl"
+      }
+    },
+    "profile": {
+      "native": "Russian",
+      "learning": "English",
+      "bio": "Gaming and films fan from Almaty. Learning English."
+    },
+    "demo": true
+  },
+  "ksenia.zaitseva@demo.fastlang.test": {
+    "id": "04850d6c-d37c-49e7-ac25-6a2c351eda37",
+    "name": "Ksenia Zaitseva",
+    "email": "ksenia.zaitseva@demo.fastlang.test",
+    "salt": "0a531b4f436e2ac95bf15e305de6c98e",
+    "hash": "d4f5d2d114d12bd7f5b1b58333a598970a141c63036467575952bad83da68db758d083bfbd733aff15e60c02ee61226897f20d2228a6b76769df01c923eedbf8",
+    "createdAt": "2026-10-21T03:41:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 190,
+      "xp": 380,
+      "streak": {
+        "count": 12,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "italian": {
+          "done": [
+            1,
+            2
+          ],
+          "claimed": true
+        },
+        "italian_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "italian_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": true
+        }
+      },
+      "inv": [
+        "badge_owl",
+        "chest_gold",
+        "badge_fox",
+        "theme_sunset"
+      ],
+      "eq": {
+        "theme": "theme_sunset",
+        "chest": "chest_gold",
+        "badge": "badge_owl"
+      }
+    },
+    "profile": {
+      "native": "Russian",
+      "learning": "Italian",
+      "bio": "Hiking and gaming fan from Pavlodar. Learning Italian."
+    },
+    "demo": true
+  },
+  "dana.nurlanova@demo.fastlang.test": {
+    "id": "8c2c3571-985e-42e7-9f51-596d0ef841ad",
+    "name": "Dana Nurlanova",
+    "email": "dana.nurlanova@demo.fastlang.test",
+    "salt": "3820006b72c11b551dfbaeb731feeb01",
+    "hash": "0ed67af1cb70862a2163995ba697485117fedf4ff959d0aa5360f77f197f03b933fb813820c1c1b73be1af4e16ecbc287ee583d013dbe4ef1b187f3b291763a2",
+    "createdAt": "2026-10-22T23:35:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 230,
+      "xp": 270,
+      "streak": {
+        "count": 10,
+        "last": "2026-12-12"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": true
+        },
+        "english_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "english_adv": {
+          "done": [
+            1
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [
+        "badge_fox",
+        "badge_panda"
+      ],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": "badge_panda"
+      }
+    },
+    "profile": {
+      "native": "Kazakh",
+      "learning": "English",
+      "bio": "Photography and running fan from Almaty. Learning English."
+    },
+    "demo": true
+  },
+  "alikhan.serikov@demo.fastlang.test": {
+    "id": "bcf3ba8f-e2fd-471c-9622-e3249e826111",
+    "name": "Alikhan Serikov",
+    "email": "alikhan.serikov@demo.fastlang.test",
+    "salt": "8791ae253d721816499f22d88ab2af9d",
+    "hash": "86eb6ec27d87fbf3535e29a031eb9a261ad8ebc5f5c0f4ef6281cf66e6d0e45843aaea69b8d6447e2646fc57f5d0879de7734db6ebec6dc2a677fc57dce7ad63",
+    "createdAt": "2026-11-19T06:44:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 270,
+      "xp": 360,
+      "streak": {
+        "count": 20,
+        "last": "2026-12-12"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": false
+        },
+        "english_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "english_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": true
+        }
+      },
+      "inv": [
+        "theme_sunset",
+        "badge_fox"
+      ],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": "badge_fox"
+      }
+    },
+    "profile": {
+      "native": "Kazakh",
+      "learning": "English",
+      "bio": "Guitar and chess fan from Astana. Learning English."
+    },
+    "demo": true
+  },
+  "madina.abdrakhmanova@demo.fastlang.test": {
+    "id": "1dee79b1-2457-4d4b-910d-cbd2d87b229f",
+    "name": "Madina Abdrakhmanova",
+    "email": "madina.abdrakhmanova@demo.fastlang.test",
+    "salt": "ec7c20f7146720e0e385a04c340ee4d6",
+    "hash": "50d94d2f579096c2bc8d85891b2efa49e4228987c8b90bf7f1c19a2f4a58e813d60d503ab0c561c77e2b8b06a0b7c79f3c3a4e9ecc09fe6627f0df02a7370b13",
+    "createdAt": "2026-11-28T22:48:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 60,
+      "streak": {
+        "count": 3,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Kazakh",
+      "learning": "English",
+      "bio": "Books and coffee fan from Shymkent. Learning English."
+    },
+    "demo": true
+  },
+  "timur.kassymov@demo.fastlang.test": {
+    "id": "27e4a8e8-451e-4bd7-b4e5-af17e947f80b",
+    "name": "Timur Kassymov",
+    "email": "timur.kassymov@demo.fastlang.test",
+    "salt": "d24fb8c7afd28609f003d4bc87a99b41",
+    "hash": "96cc3695c3c1400ea0583af289091e60a4462b0fe01db8f35a9073ce8c6ef2660a6699e91df7511d89e3c1e9e96a55f2ffa2b6398584901ac8891b86a6570a91",
+    "createdAt": "2026-12-02T04:06:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 20,
+      "streak": {
+        "count": 1,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Kazakh",
+      "learning": "English",
+      "bio": "Coffee and painting fan from Aktobe. Learning English."
+    },
+    "demo": true
+  },
+  "aigerim.sadykova@demo.fastlang.test": {
+    "id": "3c5c19cf-4484-4414-9a9b-b90ef15af50d",
+    "name": "Aigerim Sadykova",
+    "email": "aigerim.sadykova@demo.fastlang.test",
+    "salt": "7b7df093f994bc3a878d9e5eee243380",
+    "hash": "ecbc601050954e08c58126240a729769788a36397604e4abf2dbf33db0dfd4edb5f30c83d2481ad9e46d9c50b8cd6ba78eb86b7f032206c359e8519b52a69fb1",
+    "createdAt": "2026-10-14T21:23:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 20,
+      "xp": 310,
+      "streak": {
+        "count": 13,
+        "last": "2026-12-12"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": true
+        },
+        "english_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "english_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [
+        "chest_gold",
+        "theme_forest",
+        "badge_panda"
+      ],
+      "eq": {
+        "theme": null,
+        "chest": "chest_gold",
+        "badge": "badge_panda"
+      }
+    },
+    "profile": {
+      "native": "Kazakh",
+      "learning": "English",
+      "bio": "Cooking and running fan from Karaganda. Learning English."
+    },
+    "demo": true
+  },
+  "yerlan.zhumabekov@demo.fastlang.test": {
+    "id": "ccfd7184-349d-4116-8ea2-18164316196a",
+    "name": "Yerlan Zhumabekov",
+    "email": "yerlan.zhumabekov@demo.fastlang.test",
+    "salt": "8900214e527394dc812645a6b4203d63",
+    "hash": "2e292d15c8502c9dc2fe31d91fdfaff43f715fbee7f98c11447d6d8023ef22ce32e8297aea9ddbe0e62285a40a2a100979f12d0f2ddba09abec58de6be3b928d",
+    "createdAt": "2026-12-04T10:50:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 80,
+      "streak": {
+        "count": 6,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "japanese": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [],
+      "eq": {
+        "theme": null,
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Kazakh",
+      "learning": "Japanese",
+      "bio": "Gaming and cycling fan from Atyrau. Learning Japanese."
+    },
+    "demo": true
+  },
+  "zarina.omarova@demo.fastlang.test": {
+    "id": "e1f3126b-11d0-4d6e-be88-cc13241f8fbe",
+    "name": "Zarina Omarova",
+    "email": "zarina.omarova@demo.fastlang.test",
+    "salt": "bff17920f791da17c2dd2a9b08f59a7c",
+    "hash": "68e209690c16d1100edb0dc1cad510a0e316626ea92cb307db7eeefbcd2f261d56e7e3d97349eb073b7569ab5c8c2698fc357c8956ac338b082a8f7e19c925a8",
+    "createdAt": "2026-10-14T06:00:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 30,
+      "xp": 620,
+      "streak": {
+        "count": 34,
+        "last": "2026-12-12"
+      },
+      "freezes": 2,
+      "courses": {
+        "japanese": {
+          "done": [
+            1,
+            2,
+            3
+          ],
+          "claimed": true
+        },
+        "english": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "claimed": false
+        },
+        "japanese_kanji": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "japanese_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": true
+        }
+      },
+      "inv": [
+        "badge_fox",
+        "theme_midnight",
+        "badge_panda",
+        "badge_dragon"
+      ],
+      "eq": {
+        "theme": "theme_midnight",
+        "chest": null,
+        "badge": "badge_dragon"
+      }
+    },
+    "profile": {
+      "native": "Kazakh",
+      "learning": "Japanese",
+      "bio": "Photography and anime fan from Almaty. Learning Japanese."
+    },
+    "demo": true
+  },
+  "bekzat.tulegenov@demo.fastlang.test": {
+    "id": "a36fd4fd-85fc-46d6-8d7e-7d233d72b645",
+    "name": "Bekzat Tulegenov",
+    "email": "bekzat.tulegenov@demo.fastlang.test",
+    "salt": "b72f24322f4070bd59c643add7edaf5b",
+    "hash": "feae04c8b4ce6daf42b5b4954257af193f3bd2ebea6bdd0709137207803924c97ccff4e1d8975c05731961329913e3dd255013ceed3a61b360bf11bd45eaca8e",
+    "createdAt": "2026-10-14T11:00:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 920,
+      "streak": {
+        "count": 49,
+        "last": "2026-12-13"
+      },
+      "freezes": 1,
+      "courses": {
+        "japanese": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": true
+        },
+        "japanese_kanji": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "japanese_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": true
+        }
+      },
+      "inv": [
+        "badge_owl",
+        "badge_dragon",
+        "theme_sunset",
+        "theme_midnight"
+      ],
+      "eq": {
+        "theme": "theme_midnight",
+        "chest": null,
+        "badge": "badge_dragon"
+      }
+    },
+    "profile": {
+      "native": "Kazakh",
+      "learning": "Japanese",
+      "bio": "Chess and cycling fan from Almaty. Learning Japanese."
+    },
+    "demo": true
+  },
+  "aliya.mukhametova@demo.fastlang.test": {
+    "id": "15dde4df-6bfa-4caa-9bb6-72553451ead2",
+    "name": "Aliya Mukhametova",
+    "email": "aliya.mukhametova@demo.fastlang.test",
+    "salt": "9a18e8ba2cd45c1dc73569f372c51e9e",
+    "hash": "3b68c55b1c487da92609896ecee38059b850e3b3c533b5739cec327f2af250c9ca49a92c6b7b4fc365137eb0544f537133a6ebd448cece5fa9ff897302305985",
+    "createdAt": "2026-10-14T08:00:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 70,
+      "xp": 430,
+      "streak": {
+        "count": 17,
+        "last": "2026-12-12"
+      },
+      "freezes": 1,
+      "courses": {
+        "italian": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "claimed": true
+        },
+        "italian_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "italian_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": true
+        }
+      },
+      "inv": [
+        "badge_dragon",
+        "badge_fox",
+        "theme_forest",
+        "chest_gold"
+      ],
+      "eq": {
+        "theme": "theme_forest",
+        "chest": "chest_gold",
+        "badge": "badge_fox"
+      }
+    },
+    "profile": {
+      "native": "Kazakh",
+      "learning": "Italian",
+      "bio": "Anime and guitar fan from Taraz. Learning Italian."
+    },
+    "demo": true
+  },
+  "dias.karimov@demo.fastlang.test": {
+    "id": "0ca75855-5d2f-40be-bce1-ac3dde89bc34",
+    "name": "Dias Karimov",
+    "email": "dias.karimov@demo.fastlang.test",
+    "salt": "5dba1c289a6d6e0ea860cf9d9f27f2d7",
+    "hash": "b33311602495efb2117ddca8878b7e025c1862073bb45426ab0ca7c21940226a7760a85768a9e1dc3b4a97ee238db8bfcac5a8ff31b487fd2e213a3385c16b26",
+    "createdAt": "2026-11-02T10:44:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 120,
+      "xp": 280,
+      "streak": {
+        "count": 11,
+        "last": "2026-12-12"
+      },
+      "freezes": 0,
+      "courses": {
+        "italian": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": true
+        },
+        "japanese": {
+          "done": [
+            1,
+            2
+          ],
+          "claimed": false
+        },
+        "italian_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        }
+      },
+      "inv": [
+        "chest_gold",
+        "badge_owl"
+      ],
+      "eq": {
+        "theme": null,
+        "chest": "chest_gold",
+        "badge": "badge_owl"
+      }
+    },
+    "profile": {
+      "native": "Kazakh",
+      "learning": "Italian",
+      "bio": "Football and guitar fan from Almaty. Learning Italian."
+    },
+    "demo": true
+  },
+  "asel.ibragimova@demo.fastlang.test": {
+    "id": "fdbab1c3-0d02-4c08-903d-60df19998516",
+    "name": "Asel Ibragimova",
+    "email": "asel.ibragimova@demo.fastlang.test",
+    "salt": "fb8d2e628fc563a2b9edf82c56faf690",
+    "hash": "c4f3ce128914400789f4b61807c68402998efec0ab6e5f520d7563567395324d6c81194c97622ce545e1a1078c52958b82e549077362a1c19fe4b0b83a106823",
+    "createdAt": "2026-11-01T19:20:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 30,
+      "xp": 210,
+      "streak": {
+        "count": 8,
+        "last": "2026-12-13"
+      },
+      "freezes": 0,
+      "courses": {
+        "english": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "claimed": true
+        },
+        "english_mid": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "claimed": false
+        }
+      },
+      "inv": [
+        "theme_sunset"
+      ],
+      "eq": {
+        "theme": "theme_sunset",
+        "chest": null,
+        "badge": null
+      }
+    },
+    "profile": {
+      "native": "Kazakh",
+      "learning": "English",
+      "bio": "Hiking and guitar fan from Kostanay. Learning English."
+    },
+    "demo": true
+  },
+  "nurlan.bekov@demo.fastlang.test": {
+    "id": "8a4d5ea6-c748-4f0d-b621-921c5a3d9815",
+    "name": "Nurlan Bekov",
+    "email": "nurlan.bekov@demo.fastlang.test",
+    "salt": "22c3f4e844f1cb21c6f85fda19ce1687",
+    "hash": "2a9fc12138e475725cf304cad567fd8fb9c31668d0bb787ccc8e1863fda4ff82157a63951107a41a503aebc4ca8366a22cfe7f67830864b4ab917276865d63ec",
+    "createdAt": "2026-11-15T00:38:00.000Z",
+    "state": {
+      "v": 1,
+      "coins": 0,
+      "xp": 430,
+      "streak": {
+        "count": 26,
+        "last": "2026-12-12"
+      },
+      "freezes": 0,
+      "courses": {
+        "japanese": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "claimed": true
+        },
+        "japanese_kanji": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "claimed": true
+        },
+        "japanese_adv": {
+          "done": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "claimed": true
+        }
+      },
+      "inv": [
+        "badge_dragon",
+        "chest_gold",
+        "theme_forest",
+        "badge_panda",
+        "theme_sunset"
+      ],
+      "eq": {
+        "theme": "theme_sunset",
+        "chest": "chest_gold",
+        "badge": "badge_panda"
+      }
+    },
+    "profile": {
+      "native": "Kazakh",
+      "learning": "Japanese",
+      "bio": "Films and chess fan from Semey. Learning Japanese."
+    },
+    "demo": true
+  }
+}

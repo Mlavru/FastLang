@@ -1,0 +1,752 @@
+FastLang demo chat logs (48 conversations, 655 messages, generated 2026-12-13)
+
+=== Chat 1: Chloe Adams (English, learning Italian)  <->  Chiara Ferrari (Italian, learning English)  [English + Italian] ===
+[2026-11-29 02:50] Chiara Ferrari: Chloe, can you recommend me a film in English for practice?
+[2026-11-29 02:52] Chloe Adams: Sure! Try watching something with English subtitles first. Do you like comedies or thrillers?
+[2026-11-29 02:56] Chiara Ferrari: I like comedy. But I don't understand when they speak fast.
+[2026-11-29 02:57] Chloe Adams: That's normal! Pause and repeat lines out loud — it's called shadowing, and it really helps.
+[2026-11-29 03:01] Chiara Ferrari: Shadowing, I will try. Which series is good?
+[2026-11-29 03:06] Chloe Adams: "Friends" is a classic for learners, the language is everyday and clear.
+[2026-11-29 03:09] Chiara Ferrari: Thanks! Tonight I watch first episode.
+[2026-11-29 03:13] Chloe Adams: "I'll watch the first episode tonight." Let me know how it goes!
+[2026-11-29 03:17] Chloe Adams: Shall we switch to Italian now? Now it's my turn to practise 😄
+[2026-11-29 03:20] Chiara Ferrari: Of course, let's do it!
+[2026-11-29 03:22] Chloe Adams: Ciao Chiara! Mi chiamo Chloe. Studio italiano da sei mesi.
+[2026-11-29 03:26] Chiara Ferrari: Ciao Chloe! Piacere di conoscerti 😊 Il tuo italiano è già molto buono!
+[2026-11-29 03:28] Chloe Adams: Grazie! Ma faccio ancora tanti errori.
+[2026-11-29 03:33] Chiara Ferrari: Sbagliando si impara! Perché hai deciso di studiare l'italiano?
+[2026-11-29 03:37] Chloe Adams: Perché amo l'Italia e vorrei visitare Roma.
+[2026-11-29 03:39] Chiara Ferrari: Bellissima idea! Ti consiglio anche Firenze e Bologna.
+[2026-11-29 03:41] Chloe Adams: Grazie per il consiglio. Tu sei di Roma?
+[2026-11-29 03:42] Chiara Ferrari: No, io sono di Milano, ma Roma è una città magnifica.
+[2026-11-29 03:43] Chloe Adams: Allora un giorno vengo a trovarti!
+[2026-11-29 03:46] Chiara Ferrari: Volentieri! Ti faccio assaggiare il risotto 🍚
+
+=== Chat 2: Daniel Reed (English, learning Japanese)  <->  Aoi Nakamura (Japanese, learning English)  [English + Japanese] ===
+[2026-11-27 10:13] Aoi Nakamura: Yesterday I tried to cook pasta, but it was too salty 😅
+[2026-11-27 10:13] Daniel Reed: Haha, it happens to everyone! Did you taste it while cooking?
+[2026-11-27 10:15] Aoi Nakamura: No, I forgot. Next time I will taste before.
+[2026-11-27 10:20] Daniel Reed: "I'll taste it first" or "before serving". Good plan!
+[2026-11-27 10:22] Aoi Nakamura: What is your favourite food?
+[2026-11-27 10:24] Daniel Reed: Probably homemade pizza. And you?
+[2026-11-27 10:29] Aoi Nakamura: I love plov. It's traditional dish from my country.
+[2026-11-27 10:31] Daniel Reed: Oh nice, I'd love to try it. "A traditional dish" — don't forget the little "a" 😉
+[2026-11-27 10:32] Aoi Nakamura: Maybe I teach you to cook it one day!
+[2026-11-27 10:33] Daniel Reed: Deal! "Maybe I'll teach you" — it would be great.
+[2026-11-27 10:37] Daniel Reed: Shall we switch to Japanese now? Now it's my turn to practise 😄
+[2026-11-27 10:40] Aoi Nakamura: Of course, let's do it!
+[2026-11-27 10:43] Daniel Reed: Aoiさんの趣味は何ですか？
+[2026-11-27 10:46] Aoi Nakamura: 私の趣味は写真と散歩です。Danielさんは？
+[2026-11-27 10:50] Daniel Reed: わたしのしゅみは音楽をききます。
+[2026-11-27 10:53] Aoi Nakamura: 「音楽を聞くことです」と言うと、もっと自然ですよ。
+[2026-11-27 10:56] Daniel Reed: 音楽を聞くことです。ありがとうございます！
+[2026-11-27 10:58] Aoi Nakamura: どんな音楽が好きですか？
+[2026-11-27 11:02] Daniel Reed: ロックとジャズが好きです。
+[2026-11-27 11:05] Aoi Nakamura: いいですね！私もジャズが好きです。
+[2026-11-27 11:09] Daniel Reed: こんど、おすすめのバンドをおしえてください。
+[2026-11-27 11:12] Aoi Nakamura: もちろん！
+
+=== Chat 3: Nanami Kimura (Japanese, learning Italian)  <->  Elena Marino (Italian, learning Japanese)  [Italian + Japanese] ===
+[2026-12-06 10:08] Nanami Kimura: Ieri ho andato al cinema con un amico.
+[2026-12-06 10:11] Elena Marino: Che bello! Piccola correzione: "Ieri sono andato al cinema". Con "andare" si usa "essere", non "avere".
+[2026-12-06 10:11] Nanami Kimura: Ah, capito! Ieri sono andato al cinema.
+[2026-12-06 10:11] Elena Marino: Perfetto! Che film avete visto?
+[2026-12-06 10:15] Nanami Kimura: Un film italiano, ma non ho capito tutto.
+[2026-12-06 10:17] Elena Marino: Succede, non preoccuparti. Con i sottotitoli aiuta molto!
+[2026-12-06 10:19] Nanami Kimura: Sì, la prossima volta uso i sottotitoli.
+[2026-12-06 10:22] Elena Marino: Ottima idea 👍
+[2026-12-06 10:27] Elena Marino: Shall we switch to Japanese now? Now it's my turn to practise 😄
+[2026-12-06 10:29] Nanami Kimura: Of course, let's do it!
+[2026-12-06 10:32] Elena Marino: こんにちは！今日は日本語のテストがありました。
+[2026-12-06 10:32] Nanami Kimura: お疲れさまでした！どうでしたか？
+[2026-12-06 10:33] Elena Marino: ちょっとむずかしかったです。でも、たのしかったです。
+[2026-12-06 10:35] Nanami Kimura: 結果が出たら教えてくださいね。
+[2026-12-06 10:38] Elena Marino: はい、そうします。ありがとうございます、Nanamiさん。
+[2026-12-06 10:41] Nanami Kimura: どういたしまして！またいつでも話しましょう。
+
+=== Chat 4: Daiki Hayashi (Japanese, learning Italian)  <->  Martina Costa (Italian, learning Japanese)  [Italian + Japanese] ===
+[2026-12-02 15:53] Daiki Hayashi: Qual è il tuo piatto preferito, Martina?
+[2026-12-02 15:56] Martina Costa: Sicuramente la lasagna della nonna! E il tuo?
+[2026-12-02 16:01] Daiki Hayashi: Mi piace molto la pizza margherita.
+[2026-12-02 16:04] Martina Costa: Classica e sempre buona! Sai che in Italia non si mette l'ananas? 😂
+[2026-12-02 16:06] Daiki Hayashi: Lo so, lo so! Non lo faccio mai.
+[2026-12-02 16:08] Martina Costa: Bravo! Un'altra regola: il cappuccino si beve solo la mattina.
+[2026-12-02 16:13] Daiki Hayashi: Davvero? Io lo bevo anche dopo cena!
+[2026-12-02 16:18] Martina Costa: Allora al bar ti guarderebbero male 😄
+[2026-12-02 16:20] Daiki Hayashi: Ahah, imparo qualcosa di nuovo ogni giorno!
+[2026-12-02 16:24] Martina Costa: Shall we switch to Japanese now? Now it's my turn to practise 😄
+[2026-12-02 16:27] Daiki Hayashi: Of course, let's do it!
+[2026-12-02 16:28] Martina Costa: はじめまして、Martinaです。日本語を勉強しています。
+[2026-12-02 16:30] Daiki Hayashi: はじめまして！Daikiです。よろしくお願いします😊
+[2026-12-02 16:32] Martina Costa: よろしくお願いします。わたしは大学生です。
+[2026-12-02 16:34] Daiki Hayashi: そうなんですね！何を勉強していますか？
+[2026-12-02 16:37] Martina Costa: コンピューターを勉強しています。Daikiさんは？
+[2026-12-02 16:42] Daiki Hayashi: 私は会社員です。IT関係の仕事をしています。
+[2026-12-02 16:45] Martina Costa: すごいですね！日本語はむずかしいですが、おもしろいです。
+[2026-12-02 16:46] Daiki Hayashi: とても上手ですよ！「難しいですが、面白いです」と漢字で書くこともできます。
+[2026-12-02 16:51] Martina Costa: ありがとうございます。漢字をもっと勉強します。
+[2026-12-02 16:52] Daiki Hayashi: 頑張ってください！応援しています。
+
+=== Chat 5: Jack Thompson (English, learning Japanese)  <->  Haruka Tanaka (Japanese, learning English)  [English + Japanese] ===
+[2026-12-03 03:25] Haruka Tanaka: Jack, I have an English exam next week and I am nervous.
+[2026-12-03 03:28] Jack Thompson: Don't worry, you'll do fine! What part worries you most?
+[2026-12-03 03:30] Haruka Tanaka: Speaking. I forget words when I speak.
+[2026-12-03 03:32] Jack Thompson: Totally normal. When that happens, explain it another way: "the thing you use to…" People do it all the time.
+[2026-12-03 03:33] Haruka Tanaka: This is good trick! Can we practice speaking now?
+[2026-12-03 03:37] Jack Thompson: Of course. Describe your morning routine in 3-4 sentences.
+[2026-12-03 03:40] Haruka Tanaka: I wake up at seven. I drink coffee and I read news. Then I go to university by bus. I am arrive at nine.
+[2026-12-03 03:43] Jack Thompson: Very clear! Only one fix: "I arrive at nine" — no "am". Great job!
+[2026-12-03 03:46] Haruka Tanaka: Thank you so much, Jack! 🙏
+[2026-12-03 03:48] Jack Thompson: Anytime. Good luck next week!
+[2026-12-03 03:50] Jack Thompson: Shall we switch to Japanese now? Now it's my turn to practise 😄
+[2026-12-03 03:52] Haruka Tanaka: Of course, let's do it!
+[2026-12-03 03:55] Haruka Tanaka: 週末は何をしましたか？
+[2026-12-03 03:57] Jack Thompson: 土曜日に友だちと映画を見ます。
+[2026-12-03 04:01] Haruka Tanaka: いいですね！ちょっとだけ直しますね。過去のことは「見ました」と言います。
+[2026-12-03 04:05] Jack Thompson: あ、見ました！映画はおもしろかったです。
+[2026-12-03 04:08] Haruka Tanaka: 完璧です！どんな映画でしたか？
+[2026-12-03 04:14] Jack Thompson: アニメの映画です。とてもきれいでした。
+[2026-12-03 04:15] Haruka Tanaka: 日本のアニメですか？
+[2026-12-03 04:19] Jack Thompson: はい、そうです。日本のアニメがだいすきです。
+[2026-12-03 04:24] Haruka Tanaka: うれしいです😊 おすすめを教えましょうか？
+[2026-12-03 04:28] Jack Thompson: はい、おねがいします！
+
+=== Chat 6: Liam O'Connor (English, learning Japanese)  <->  Kenji Yamamoto (Japanese, learning English)  [English + Japanese] ===
+[2026-11-25 00:34] Kenji Yamamoto: Do you play any instrument, Liam?
+[2026-11-25 00:38] Liam O'Connor: I play guitar, badly 😄 Do you?
+[2026-11-25 00:42] Kenji Yamamoto: I play piano from childhood.
+[2026-11-25 00:43] Liam O'Connor: "Since childhood" — nice! Do you have a favourite composer?
+[2026-11-25 00:47] Kenji Yamamoto: Chopin, I think. His music is very calm.
+[2026-11-25 00:49] Liam O'Connor: Beautiful choice. Could you recommend a piece for me to listen to?
+[2026-11-25 00:50] Kenji Yamamoto: Try Nocturne in E flat, it is my favourite.
+[2026-11-25 00:52] Liam O'Connor: Adding it to my playlist right now 🎶
+[2026-11-25 00:55] Kenji Yamamoto: I hope you like it!
+[2026-11-25 00:59] Liam O'Connor: I'm sure I will.
+[2026-11-25 01:01] Liam O'Connor: Shall we switch to Japanese now? Now it's my turn to practise 😄
+[2026-11-25 01:05] Kenji Yamamoto: Of course, let's do it!
+[2026-11-25 01:07] Liam O'Connor: Kenjiさん、日本の食べ物で何がいちばん有名ですか？
+[2026-11-25 01:12] Kenji Yamamoto: やっぱり寿司とラーメンだと思います。Liamさんは食べたことがありますか？
+[2026-11-25 01:15] Liam O'Connor: すしはあります。ラーメンはまだです。
+[2026-11-25 01:16] Kenji Yamamoto: ぜひ食べてみてください。味噌ラーメンがおすすめですよ。
+[2026-11-25 01:21] Liam O'Connor: みそラーメン、メモします！
+[2026-11-25 01:24] Kenji Yamamoto: 「味噌」の漢字、覚えていますか？
+[2026-11-25 01:27] Liam O'Connor: いいえ、まだです。むずかしいですか？
+[2026-11-25 01:31] Kenji Yamamoto: 少し難しいですが、毎日書けば大丈夫です。
+[2026-11-25 01:33] Liam O'Connor: がんばります！
+
+=== Chat 7: Olivia Bennett (English, learning Japanese)  <->  Yuki Sato (Japanese, learning English)  [English + Japanese] ===
+[2026-12-12 12:34] Yuki Sato: Hello Olivia! Nice to meet you. My name is Yuki. I am learning English since one year.
+[2026-12-12 12:35] Olivia Bennett: Hi Yuki! Great to meet you 😊 Small tip: we say "I've been learning English for a year." Your English is already really good!
+[2026-12-12 12:36] Yuki Sato: Thank you! "I have been learning English for one year." Right?
+[2026-12-12 12:37] Olivia Bennett: Perfect! What made you start learning?
+[2026-12-12 12:39] Yuki Sato: I want to travel and I want a job in international company.
+[2026-12-12 12:44] Olivia Bennett: Nice goals! Just a tiny fix: "an international company". Where would you like to travel first?
+[2026-12-12 12:48] Yuki Sato: Maybe London. And you, what do you do?
+[2026-12-12 12:48] Olivia Bennett: I work in a bookshop and I'm studying in my free time too. We can help each other 😄
+[2026-12-12 12:53] Yuki Sato: Yes, that is great idea!
+[2026-12-12 12:54] Olivia Bennett: "That's a great idea!" — you're nearly there. Talk tomorrow?
+[2026-12-12 12:55] Yuki Sato: Yes, see you tomorrow!
+[2026-12-12 12:59] Olivia Bennett: Shall we switch to Japanese now? Now it's my turn to practise 😄
+[2026-12-12 13:01] Yuki Sato: Of course, let's do it!
+[2026-12-12 13:05] Olivia Bennett: おはようございます！
+[2026-12-12 13:08] Yuki Sato: おはようございます！今日は早いですね。
+[2026-12-12 13:11] Olivia Bennett: はい、毎朝六時に起きます。そして、コーヒーを飲みます。
+[2026-12-12 13:15] Yuki Sato: 素晴らしいです！「六時に起きます」はとても自然ですよ。
+[2026-12-12 13:18] Olivia Bennett: 仕事の前に、30分日本語を勉強します。
+[2026-12-12 13:22] Yuki Sato: すごい！毎日続けるのが大事ですよ。
+[2026-12-12 13:24] Olivia Bennett: ありがとうございます。きょうもがんばります。
+[2026-12-12 13:29] Yuki Sato: 私もがんばります！
+
+=== Chat 8: Isla Cooper (English, learning Italian)  <->  Giulia Rossi (Italian, learning English)  [Italian + English] ===
+[2026-12-13 10:10] Giulia Rossi: Che programmi hai per il weekend, Isla?
+[2026-12-13 10:13] Isla Cooper: Sabato vado al mercato e domenica studio italiano.
+[2026-12-13 10:18] Giulia Rossi: Molto bene! Al mercato puoi anche parlare con i venditori, è un ottimo esercizio.
+[2026-12-13 10:21] Isla Cooper: Hai ragione! Ma ho un po' di paura di sbagliare.
+[2026-12-13 10:25] Giulia Rossi: Nessun problema, gli italiani apprezzano chi prova a parlare la loro lingua.
+[2026-12-13 10:26] Isla Cooper: Grazie, mi dai coraggio!
+[2026-12-13 10:28] Giulia Rossi: Poi raccontami com'è andata!
+[2026-12-13 10:32] Isla Cooper: Certo, ti scrivo domenica sera.
+[2026-12-13 10:37] Giulia Rossi: Shall we switch to English now? Now it's my turn to practise 😄
+[2026-12-13 10:41] Isla Cooper: Of course, let's do it!
+[2026-12-13 10:45] Isla Cooper: Hey Giulia, how was your weekend?
+[2026-12-13 10:49] Giulia Rossi: Hi Isla! It was good. On Saturday I go to the mountains with my friends.
+[2026-12-13 10:52] Isla Cooper: Sounds amazing! Quick note: "I went to the mountains" — "go" is irregular: go, went, gone.
+[2026-12-13 10:54] Giulia Rossi: Ah, I went to the mountains. We were walking five hours!
+[2026-12-13 10:59] Isla Cooper: Five hours, wow! You could also say "we walked for five hours". Was the weather nice?
+[2026-12-13 10:59] Giulia Rossi: Yes, sunny but very cold in the top.
+[2026-12-13 11:02] Isla Cooper: "At the top" 🙂 Did you take photos?
+[2026-12-13 11:04] Giulia Rossi: Of course! I will send you one later.
+[2026-12-13 11:09] Isla Cooper: Please do! I'd love to see it.
+
+=== Chat 9: Takumi Watanabe (Japanese, learning Italian)  <->  Davide Ricci (Italian, learning Japanese)  [Italian + Japanese] ===
+[2026-12-10 10:24] Takumi Watanabe: Che musica ti piace, Davide?
+[2026-12-10 10:28] Davide Ricci: Mi piace il pop italiano, ma anche un po' di rock. E a te?
+[2026-12-10 10:30] Takumi Watanabe: A me piace la musica classica. Suono il pianoforte.
+[2026-12-10 10:32] Davide Ricci: Che bello! Da quanto tempo suoni?
+[2026-12-10 10:35] Takumi Watanabe: Suono da dieci anni.
+[2026-12-10 10:40] Davide Ricci: Complimenti! "Suono il pianoforte da dieci anni": usi già benissimo il presente con "da".
+[2026-12-10 10:45] Takumi Watanabe: Grazie mille, sei gentile!
+[2026-12-10 10:48] Davide Ricci: Figurati, è la verità 😊
+[2026-12-10 10:51] Davide Ricci: Shall we switch to Japanese now? Now it's my turn to practise 😄
+[2026-12-10 10:52] Takumi Watanabe: Of course, let's do it!
+[2026-12-10 10:54] Davide Ricci: Takumiさんの趣味は何ですか？
+[2026-12-10 10:54] Takumi Watanabe: 私の趣味は写真と散歩です。Davideさんは？
+[2026-12-10 10:57] Davide Ricci: わたしのしゅみは音楽をききます。
+[2026-12-10 10:59] Takumi Watanabe: 「音楽を聞くことです」と言うと、もっと自然ですよ。
+[2026-12-10 11:03] Davide Ricci: 音楽を聞くことです。ありがとうございます！
+[2026-12-10 11:06] Takumi Watanabe: どんな音楽が好きですか？
+[2026-12-10 11:07] Davide Ricci: ロックとジャズが好きです。
+[2026-12-10 11:11] Takumi Watanabe: いいですね！私もジャズが好きです。
+[2026-12-10 11:15] Davide Ricci: こんど、おすすめのバンドをおしえてください。
+[2026-12-10 11:16] Takumi Watanabe: もちろん！
+
+=== Chat 10: Grace Hall (English, learning Italian)  <->  Luca Romano (Italian, learning English)  [Italian + English] ===
+[2026-12-13 10:30] Grace Hall: Buongiorno Luca! Oggi ho un esame di italiano.
+[2026-12-13 10:33] Luca Romano: In bocca al lupo!
+[2026-12-13 10:36] Grace Hall: Crepi! Ho letto che si risponde così.
+[2026-12-13 10:38] Luca Romano: Esatto, bravissimo! Vedrai che andrà benissimo.
+[2026-12-13 10:42] Grace Hall: Ti racconto tutto stasera.
+[2026-12-13 10:46] Luca Romano: Aspetto notizie! Ciao ciao 👋
+[2026-12-13 10:48] Luca Romano: Shall we switch to English now? Now it's my turn to practise 😄
+[2026-12-13 10:49] Grace Hall: Of course, let's do it!
+[2026-12-13 10:50] Luca Romano: Grace, can you recommend me a film in English for practice?
+[2026-12-13 10:50] Grace Hall: Sure! Try watching something with English subtitles first. Do you like comedies or thrillers?
+[2026-12-13 10:51] Luca Romano: I like comedy. But I don't understand when they speak fast.
+[2026-12-13 10:56] Grace Hall: That's normal! Pause and repeat lines out loud — it's called shadowing, and it really helps.
+[2026-12-13 10:58] Luca Romano: Shadowing, I will try. Which series is good?
+[2026-12-13 10:59] Grace Hall: "Friends" is a classic for learners, the language is everyday and clear.
+[2026-12-13 11:04] Luca Romano: Thanks! Tonight I watch first episode.
+[2026-12-13 11:09] Grace Hall: "I'll watch the first episode tonight." Let me know how it goes!
+
+=== Chat 11: Harry Mitchell (English, learning Italian)  <->  Marco Bianchi (Italian, learning English)  [Italian + English] ===
+[2026-12-10 01:27] Harry Mitchell: Ciao Marco! Mi chiamo Harry. Studio italiano da sei mesi.
+[2026-12-10 01:30] Marco Bianchi: Ciao Harry! Piacere di conoscerti 😊 Il tuo italiano è già molto buono!
+[2026-12-10 01:32] Harry Mitchell: Grazie! Ma faccio ancora tanti errori.
+[2026-12-10 01:34] Marco Bianchi: Sbagliando si impara! Perché hai deciso di studiare l'italiano?
+[2026-12-10 01:38] Harry Mitchell: Perché amo l'Italia e vorrei visitare Roma.
+[2026-12-10 01:39] Marco Bianchi: Bellissima idea! Ti consiglio anche Firenze e Bologna.
+[2026-12-10 01:42] Harry Mitchell: Grazie per il consiglio. Tu sei di Roma?
+[2026-12-10 01:45] Marco Bianchi: No, io sono di Milano, ma Roma è una città magnifica.
+[2026-12-10 01:49] Harry Mitchell: Allora un giorno vengo a trovarti!
+[2026-12-10 01:50] Marco Bianchi: Volentieri! Ti faccio assaggiare il risotto 🍚
+[2026-12-10 01:53] Marco Bianchi: Shall we switch to English now? Now it's my turn to practise 😄
+[2026-12-10 01:55] Harry Mitchell: Of course, let's do it!
+[2026-12-10 01:58] Marco Bianchi: Yesterday I tried to cook pasta, but it was too salty 😅
+[2026-12-10 02:02] Harry Mitchell: Haha, it happens to everyone! Did you taste it while cooking?
+[2026-12-10 02:07] Marco Bianchi: No, I forgot. Next time I will taste before.
+[2026-12-10 02:09] Harry Mitchell: "I'll taste it first" or "before serving". Good plan!
+[2026-12-10 02:14] Marco Bianchi: What is your favourite food?
+[2026-12-10 02:15] Harry Mitchell: Probably homemade pizza. And you?
+[2026-12-10 02:18] Marco Bianchi: I love plov. It's traditional dish from my country.
+[2026-12-10 02:20] Harry Mitchell: Oh nice, I'd love to try it. "A traditional dish" — don't forget the little "a" 😉
+[2026-12-10 02:21] Marco Bianchi: Maybe I teach you to cook it one day!
+[2026-12-10 02:24] Harry Mitchell: Deal! "Maybe I'll teach you" — it would be great.
+
+=== Chat 12: Mio Suzuki (Japanese, learning Italian)  <->  Federico Gallo (Italian, learning Japanese)  [Italian + Japanese] ===
+[2026-11-29 10:20] Mio Suzuki: Ieri ho andato al cinema con un amico.
+[2026-11-29 10:21] Federico Gallo: Che bello! Piccola correzione: "Ieri sono andato al cinema". Con "andare" si usa "essere", non "avere".
+[2026-11-29 10:26] Mio Suzuki: Ah, capito! Ieri sono andato al cinema.
+[2026-11-29 10:27] Federico Gallo: Perfetto! Che film avete visto?
+[2026-11-29 10:29] Mio Suzuki: Un film italiano, ma non ho capito tutto.
+[2026-11-29 10:32] Federico Gallo: Succede, non preoccuparti. Con i sottotitoli aiuta molto!
+[2026-11-29 10:33] Mio Suzuki: Sì, la prossima volta uso i sottotitoli.
+[2026-11-29 10:34] Federico Gallo: Ottima idea 👍
+[2026-11-29 10:35] Federico Gallo: Shall we switch to Japanese now? Now it's my turn to practise 😄
+[2026-11-29 10:38] Mio Suzuki: Of course, let's do it!
+[2026-11-29 10:41] Federico Gallo: こんにちは！今日は日本語のテストがありました。
+[2026-11-29 10:46] Mio Suzuki: お疲れさまでした！どうでしたか？
+[2026-11-29 10:47] Federico Gallo: ちょっとむずかしかったです。でも、たのしかったです。
+[2026-11-29 10:51] Mio Suzuki: 結果が出たら教えてくださいね。
+[2026-11-29 10:52] Federico Gallo: はい、そうします。ありがとうございます、Mioさん。
+[2026-11-29 10:54] Mio Suzuki: どういたしまして！またいつでも話しましょう。
+
+=== Chat 13: Sophie Turner (English, learning Japanese)  <->  Ren Kobayashi (Japanese, learning English)  [Japanese + English] ===
+[2026-12-04 03:48] Sophie Turner: はじめまして、Sophieです。日本語を勉強しています。
+[2026-12-04 03:48] Ren Kobayashi: はじめまして！Renです。よろしくお願いします😊
+[2026-12-04 03:48] Sophie Turner: よろしくお願いします。わたしは大学生です。
+[2026-12-04 03:53] Ren Kobayashi: そうなんですね！何を勉強していますか？
+[2026-12-04 03:58] Sophie Turner: コンピューターを勉強しています。Renさんは？
+[2026-12-04 03:59] Ren Kobayashi: 私は会社員です。IT関係の仕事をしています。
+[2026-12-04 04:03] Sophie Turner: すごいですね！日本語はむずかしいですが、おもしろいです。
+[2026-12-04 04:06] Ren Kobayashi: とても上手ですよ！「難しいですが、面白いです」と漢字で書くこともできます。
+[2026-12-04 04:07] Sophie Turner: ありがとうございます。漢字をもっと勉強します。
+[2026-12-04 04:10] Ren Kobayashi: 頑張ってください！応援しています。
+[2026-12-04 04:14] Ren Kobayashi: Shall we switch to English now? Now it's my turn to practise 😄
+[2026-12-04 04:17] Sophie Turner: Of course, let's do it!
+[2026-12-04 04:19] Ren Kobayashi: Sophie, I have an English exam next week and I am nervous.
+[2026-12-04 04:23] Sophie Turner: Don't worry, you'll do fine! What part worries you most?
+[2026-12-04 04:25] Ren Kobayashi: Speaking. I forget words when I speak.
+[2026-12-04 04:29] Sophie Turner: Totally normal. When that happens, explain it another way: "the thing you use to…" People do it all the time.
+[2026-12-04 04:34] Ren Kobayashi: This is good trick! Can we practice speaking now?
+[2026-12-04 04:37] Sophie Turner: Of course. Describe your morning routine in 3-4 sentences.
+[2026-12-04 04:41] Ren Kobayashi: I wake up at seven. I drink coffee and I read news. Then I go to university by bus. I am arrive at nine.
+[2026-12-04 04:44] Sophie Turner: Very clear! Only one fix: "I arrive at nine" — no "am". Great job!
+[2026-12-04 04:45] Ren Kobayashi: Thank you so much, Sophie! 🙏
+[2026-12-04 04:51] Sophie Turner: Anytime. Good luck next week!
+
+=== Chat 14: Sakura Ito (Japanese, learning English)  <->  Artem Kuznetsov (Russian, learning Japanese)  [Japanese] ===
+[2026-11-27 06:39] Sakura Ito: 週末は何をしましたか？
+[2026-11-27 06:40] Artem Kuznetsov: 土曜日に友だちと映画を見ます。
+[2026-11-27 06:45] Sakura Ito: いいですね！ちょっとだけ直しますね。過去のことは「見ました」と言います。
+[2026-11-27 06:48] Artem Kuznetsov: あ、見ました！映画はおもしろかったです。
+[2026-11-27 06:49] Sakura Ito: 完璧です！どんな映画でしたか？
+[2026-11-27 06:53] Artem Kuznetsov: アニメの映画です。とてもきれいでした。
+[2026-11-27 06:56] Sakura Ito: 日本のアニメですか？
+[2026-11-27 06:59] Artem Kuznetsov: はい、そうです。日本のアニメがだいすきです。
+[2026-11-27 07:03] Sakura Ito: うれしいです😊 おすすめを教えましょうか？
+[2026-11-27 07:03] Artem Kuznetsov: はい、おねがいします！
+[2026-11-27 07:08] Artem Kuznetsov: Thanks for the practice, Sakura! In my language we say "Спасибо" 😊
+[2026-11-27 07:15] Sakura Ito: Anytime, Artem! Talk soon 👋
+
+=== Chat 15: Matteo Greco (Italian, learning English)  <->  Sergey Popov (Russian, learning Italian)  [Italian] ===
+[2026-12-04 15:46] Sergey Popov: Qual è il tuo piatto preferito, Matteo?
+[2026-12-04 15:49] Matteo Greco: Sicuramente la lasagna della nonna! E il tuo?
+[2026-12-04 15:52] Sergey Popov: Mi piace molto la pizza margherita.
+[2026-12-04 15:56] Matteo Greco: Classica e sempre buona! Sai che in Italia non si mette l'ananas? 😂
+[2026-12-04 15:57] Sergey Popov: Lo so, lo so! Non lo faccio mai.
+[2026-12-04 15:58] Matteo Greco: Bravo! Un'altra regola: il cappuccino si beve solo la mattina.
+[2026-12-04 15:59] Sergey Popov: Davvero? Io lo bevo anche dopo cena!
+[2026-12-04 16:02] Matteo Greco: Allora al bar ti guarderebbero male 😄
+[2026-12-04 16:04] Sergey Popov: Ahah, imparo qualcosa di nuovo ogni giorno!
+[2026-12-04 16:11] Sergey Popov: Thanks for the practice, Matteo! In my language we say "Спасибо" 😊
+[2026-12-04 16:19] Matteo Greco: Anytime, Sergey! Talk soon 👋
+
+=== Chat 16: Anna Volkova (Russian, learning English)  <->  Isla Cooper (English, learning Italian)  [English] ===
+[2026-12-03 12:32] Anna Volkova: Do you play any instrument, Isla?
+[2026-12-03 12:35] Isla Cooper: I play guitar, badly 😄 Do you?
+[2026-12-03 12:37] Anna Volkova: I play piano from childhood.
+[2026-12-03 12:39] Isla Cooper: "Since childhood" — nice! Do you have a favourite composer?
+[2026-12-03 12:39] Anna Volkova: Chopin, I think. His music is very calm.
+[2026-12-03 12:43] Isla Cooper: Beautiful choice. Could you recommend a piece for me to listen to?
+[2026-12-03 12:45] Anna Volkova: Try Nocturne in E flat, it is my favourite.
+[2026-12-03 12:48] Isla Cooper: Adding it to my playlist right now 🎶
+[2026-12-03 12:51] Anna Volkova: I hope you like it!
+[2026-12-03 12:53] Isla Cooper: I'm sure I will.
+[2026-12-03 12:55] Anna Volkova: Thanks for the practice, Isla! In my language we say "Спасибо" 😊
+[2026-12-03 12:58] Isla Cooper: Anytime, Anna! Talk soon 👋
+
+=== Chat 17: Maria Petrova (Russian, learning English)  <->  Liam O'Connor (English, learning Japanese)  [English] ===
+[2026-12-08 10:32] Maria Petrova: Hello Liam! Nice to meet you. My name is Maria. I am learning English since one year.
+[2026-12-08 10:36] Liam O'Connor: Hi Maria! Great to meet you 😊 Small tip: we say "I've been learning English for a year." Your English is already really good!
+[2026-12-08 10:38] Maria Petrova: Thank you! "I have been learning English for one year." Right?
+[2026-12-08 10:43] Liam O'Connor: Perfect! What made you start learning?
+[2026-12-08 10:48] Maria Petrova: I want to travel and I want a job in international company.
+[2026-12-08 10:49] Liam O'Connor: Nice goals! Just a tiny fix: "an international company". Where would you like to travel first?
+[2026-12-08 10:50] Maria Petrova: Maybe London. And you, what do you do?
+[2026-12-08 10:53] Liam O'Connor: I work in a bookshop and I'm studying in my free time too. We can help each other 😄
+[2026-12-08 10:56] Maria Petrova: Yes, that is great idea!
+[2026-12-08 10:59] Liam O'Connor: "That's a great idea!" — you're nearly there. Talk tomorrow?
+[2026-12-08 11:02] Maria Petrova: Yes, see you tomorrow!
+[2026-12-08 11:08] Maria Petrova: Thanks for the practice, Liam! In my language we say "Спасибо" 😊
+[2026-12-08 11:16] Liam O'Connor: Anytime, Maria! Talk soon 👋
+
+=== Chat 18: Ivan Morozov (Russian, learning English)  <->  Daniel Reed (English, learning Japanese)  [English] ===
+[2026-11-25 23:27] Daniel Reed: Hey Ivan, how was your weekend?
+[2026-11-25 23:32] Ivan Morozov: Hi Daniel! It was good. On Saturday I go to the mountains with my friends.
+[2026-11-25 23:32] Daniel Reed: Sounds amazing! Quick note: "I went to the mountains" — "go" is irregular: go, went, gone.
+[2026-11-25 23:37] Ivan Morozov: Ah, I went to the mountains. We were walking five hours!
+[2026-11-25 23:40] Daniel Reed: Five hours, wow! You could also say "we walked for five hours". Was the weather nice?
+[2026-11-25 23:43] Ivan Morozov: Yes, sunny but very cold in the top.
+[2026-11-25 23:46] Daniel Reed: "At the top" 🙂 Did you take photos?
+[2026-11-25 23:48] Ivan Morozov: Of course! I will send you one later.
+[2026-11-25 23:52] Daniel Reed: Please do! I'd love to see it.
+[2026-11-25 23:57] Ivan Morozov: Thanks for the practice, Daniel! In my language we say "Спасибо" 😊
+[2026-11-26 00:02] Daniel Reed: Anytime, Ivan! Talk soon 👋
+
+=== Chat 19: Olga Smirnova (Russian, learning English)  <->  Sophie Turner (English, learning Japanese)  [English] ===
+[2026-12-04 03:48] Olga Smirnova: Sophie, can you recommend me a film in English for practice?
+[2026-12-04 03:52] Sophie Turner: Sure! Try watching something with English subtitles first. Do you like comedies or thrillers?
+[2026-12-04 03:56] Olga Smirnova: I like comedy. But I don't understand when they speak fast.
+[2026-12-04 03:56] Sophie Turner: That's normal! Pause and repeat lines out loud — it's called shadowing, and it really helps.
+[2026-12-04 04:00] Olga Smirnova: Shadowing, I will try. Which series is good?
+[2026-12-04 04:05] Sophie Turner: "Friends" is a classic for learners, the language is everyday and clear.
+[2026-12-04 04:10] Olga Smirnova: Thanks! Tonight I watch first episode.
+[2026-12-04 04:12] Sophie Turner: "I'll watch the first episode tonight." Let me know how it goes!
+[2026-12-04 04:15] Olga Smirnova: Thanks for the practice, Sophie! In my language we say "Спасибо" 😊
+[2026-12-04 04:20] Sophie Turner: Anytime, Olga! Talk soon 👋
+
+=== Chat 20: Artem Kuznetsov (Russian, learning Japanese)  <->  Mio Suzuki (Japanese, learning Italian)  [Japanese] ===
+[2026-11-29 10:20] Artem Kuznetsov: Mioさん、日本の食べ物で何がいちばん有名ですか？
+[2026-11-29 10:24] Mio Suzuki: やっぱり寿司とラーメンだと思います。Artemさんは食べたことがありますか？
+[2026-11-29 10:29] Artem Kuznetsov: すしはあります。ラーメンはまだです。
+[2026-11-29 10:31] Mio Suzuki: ぜひ食べてみてください。味噌ラーメンがおすすめですよ。
+[2026-11-29 10:33] Artem Kuznetsov: みそラーメン、メモします！
+[2026-11-29 10:35] Mio Suzuki: 「味噌」の漢字、覚えていますか？
+[2026-11-29 10:39] Artem Kuznetsov: いいえ、まだです。むずかしいですか？
+[2026-11-29 10:42] Mio Suzuki: 少し難しいですが、毎日書けば大丈夫です。
+[2026-11-29 10:45] Artem Kuznetsov: がんばります！
+[2026-11-29 10:48] Artem Kuznetsov: Thanks for the practice, Mio! In my language we say "Спасибо" 😊
+[2026-11-29 10:56] Mio Suzuki: Anytime, Artem! Talk soon 👋
+
+=== Chat 21: Polina Lebedeva (Russian, learning Japanese)  <->  Aoi Nakamura (Japanese, learning English)  [Japanese] ===
+[2026-12-09 17:25] Polina Lebedeva: おはようございます！
+[2026-12-09 17:27] Aoi Nakamura: おはようございます！今日は早いですね。
+[2026-12-09 17:28] Polina Lebedeva: はい、毎朝六時に起きます。そして、コーヒーを飲みます。
+[2026-12-09 17:32] Aoi Nakamura: 素晴らしいです！「六時に起きます」はとても自然ですよ。
+[2026-12-09 17:32] Polina Lebedeva: 仕事の前に、30分日本語を勉強します。
+[2026-12-09 17:37] Aoi Nakamura: すごい！毎日続けるのが大事ですよ。
+[2026-12-09 17:40] Polina Lebedeva: ありがとうございます。きょうもがんばります。
+[2026-12-09 17:45] Aoi Nakamura: 私もがんばります！
+[2026-12-09 17:49] Polina Lebedeva: Thanks for the practice, Aoi! In my language we say "Спасибо" 😊
+[2026-12-09 17:52] Aoi Nakamura: Anytime, Polina! Talk soon 👋
+
+=== Chat 22: Nikita Orlov (Russian, learning Japanese)  <->  Yuki Sato (Japanese, learning English)  [Japanese] ===
+[2026-11-24 21:13] Nikita Orlov: Yukiさんの趣味は何ですか？
+[2026-11-24 21:17] Yuki Sato: 私の趣味は写真と散歩です。Nikitaさんは？
+[2026-11-24 21:22] Nikita Orlov: わたしのしゅみは音楽をききます。
+[2026-11-24 21:27] Yuki Sato: 「音楽を聞くことです」と言うと、もっと自然ですよ。
+[2026-11-24 21:30] Nikita Orlov: 音楽を聞くことです。ありがとうございます！
+[2026-11-24 21:30] Yuki Sato: どんな音楽が好きですか？
+[2026-11-24 21:32] Nikita Orlov: ロックとジャズが好きです。
+[2026-11-24 21:33] Yuki Sato: いいですね！私もジャズが好きです。
+[2026-11-24 21:34] Nikita Orlov: こんど、おすすめのバンドをおしえてください。
+[2026-11-24 21:37] Yuki Sato: もちろん！
+[2026-11-24 21:38] Nikita Orlov: Thanks for the practice, Yuki! In my language we say "Спасибо" 😊
+[2026-11-24 21:44] Yuki Sato: Anytime, Nikita! Talk soon 👋
+
+=== Chat 23: Sergey Popov (Russian, learning Italian)  <->  Martina Costa (Italian, learning Japanese)  [Italian] ===
+[2026-12-13 10:40] Martina Costa: Che programmi hai per il weekend, Sergey?
+[2026-12-13 10:41] Sergey Popov: Sabato vado al mercato e domenica studio italiano.
+[2026-12-13 10:44] Martina Costa: Molto bene! Al mercato puoi anche parlare con i venditori, è un ottimo esercizio.
+[2026-12-13 10:48] Sergey Popov: Hai ragione! Ma ho un po' di paura di sbagliare.
+[2026-12-13 10:52] Martina Costa: Nessun problema, gli italiani apprezzano chi prova a parlare la loro lingua.
+[2026-12-13 10:56] Sergey Popov: Grazie, mi dai coraggio!
+[2026-12-13 10:58] Martina Costa: Poi raccontami com'è andata!
+[2026-12-13 11:00] Sergey Popov: Certo, ti scrivo domenica sera.
+[2026-12-13 11:08] Sergey Popov: Thanks for the practice, Martina! In my language we say "Спасибо" 😊
+[2026-12-13 11:09] Martina Costa: Anytime, Sergey! Talk soon 👋
+
+=== Chat 24: Андрей Олегович (Russian, learning English)  <->  Harry Mitchell (English, learning Italian)  [English] ===
+[2026-12-04 21:03] Андрей Олегович: Yesterday I tried to cook pasta, but it was too salty 😅
+[2026-12-04 21:07] Harry Mitchell: Haha, it happens to everyone! Did you taste it while cooking?
+[2026-12-04 21:11] Андрей Олегович: No, I forgot. Next time I will taste before.
+[2026-12-04 21:17] Harry Mitchell: "I'll taste it first" or "before serving". Good plan!
+[2026-12-04 21:22] Андрей Олегович: What is your favourite food?
+[2026-12-04 21:25] Harry Mitchell: Probably homemade pizza. And you?
+[2026-12-04 21:25] Андрей Олегович: I love plov. It's traditional dish from my country.
+[2026-12-04 21:26] Harry Mitchell: Oh nice, I'd love to try it. "A traditional dish" — don't forget the little "a" 😉
+[2026-12-04 21:30] Андрей Олегович: Maybe I teach you to cook it one day!
+[2026-12-04 21:32] Harry Mitchell: Deal! "Maybe I'll teach you" — it would be great.
+[2026-12-04 21:38] Андрей Олегович: Thanks for the practice, Harry! In my language we say "Спасибо" 😊
+[2026-12-04 21:41] Harry Mitchell: Anytime, Андрей! Talk soon 👋
+
+=== Chat 25: Ksenia Zaitseva (Russian, learning Italian)  <->  Federico Gallo (Italian, learning Japanese)  [Italian] ===
+[2026-12-12 12:53] Ksenia Zaitseva: Che musica ti piace, Federico?
+[2026-12-12 12:55] Federico Gallo: Mi piace il pop italiano, ma anche un po' di rock. E a te?
+[2026-12-12 12:59] Ksenia Zaitseva: A me piace la musica classica. Suono il pianoforte.
+[2026-12-12 13:03] Federico Gallo: Che bello! Da quanto tempo suoni?
+[2026-12-12 13:04] Ksenia Zaitseva: Suono da dieci anni.
+[2026-12-12 13:05] Federico Gallo: Complimenti! "Suono il pianoforte da dieci anni": usi già benissimo il presente con "da".
+[2026-12-12 13:08] Ksenia Zaitseva: Grazie mille, sei gentile!
+[2026-12-12 13:10] Federico Gallo: Figurati, è la verità 😊
+[2026-12-12 13:15] Ksenia Zaitseva: Thanks for the practice, Federico! In my language we say "Спасибо" 😊
+[2026-12-12 13:20] Federico Gallo: Anytime, Ksenia! Talk soon 👋
+
+=== Chat 26: Dana Nurlanova (Kazakh, learning English)  <->  Olivia Bennett (English, learning Japanese)  [English] ===
+[2026-12-06 17:41] Dana Nurlanova: Olivia, I have an English exam next week and I am nervous.
+[2026-12-06 17:42] Olivia Bennett: Don't worry, you'll do fine! What part worries you most?
+[2026-12-06 17:46] Dana Nurlanova: Speaking. I forget words when I speak.
+[2026-12-06 17:48] Olivia Bennett: Totally normal. When that happens, explain it another way: "the thing you use to…" People do it all the time.
+[2026-12-06 17:49] Dana Nurlanova: This is good trick! Can we practice speaking now?
+[2026-12-06 17:49] Olivia Bennett: Of course. Describe your morning routine in 3-4 sentences.
+[2026-12-06 17:54] Dana Nurlanova: I wake up at seven. I drink coffee and I read news. Then I go to university by bus. I am arrive at nine.
+[2026-12-06 17:57] Olivia Bennett: Very clear! Only one fix: "I arrive at nine" — no "am". Great job!
+[2026-12-06 17:59] Dana Nurlanova: Thank you so much, Olivia! 🙏
+[2026-12-06 18:04] Olivia Bennett: Anytime. Good luck next week!
+[2026-12-06 18:06] Dana Nurlanova: Thanks for the practice, Olivia! In my language we say "Рахмет" 😊
+[2026-12-06 18:10] Olivia Bennett: Anytime, Dana! Talk soon 👋
+
+=== Chat 27: Alikhan Serikov (Kazakh, learning English)  <->  Chloe Adams (English, learning Italian)  [English] ===
+[2026-12-07 14:55] Alikhan Serikov: Do you play any instrument, Chloe?
+[2026-12-07 14:59] Chloe Adams: I play guitar, badly 😄 Do you?
+[2026-12-07 15:02] Alikhan Serikov: I play piano from childhood.
+[2026-12-07 15:05] Chloe Adams: "Since childhood" — nice! Do you have a favourite composer?
+[2026-12-07 15:06] Alikhan Serikov: Chopin, I think. His music is very calm.
+[2026-12-07 15:11] Chloe Adams: Beautiful choice. Could you recommend a piece for me to listen to?
+[2026-12-07 15:15] Alikhan Serikov: Try Nocturne in E flat, it is my favourite.
+[2026-12-07 15:17] Chloe Adams: Adding it to my playlist right now 🎶
+[2026-12-07 15:19] Alikhan Serikov: I hope you like it!
+[2026-12-07 15:21] Chloe Adams: I'm sure I will.
+[2026-12-07 15:25] Alikhan Serikov: Thanks for the practice, Chloe! In my language we say "Рахмет" 😊
+[2026-12-07 15:29] Chloe Adams: Anytime, Alikhan! Talk soon 👋
+
+=== Chat 28: Madina Abdrakhmanova (Kazakh, learning English)  <->  Grace Hall (English, learning Italian)  [English] ===
+[2026-12-01 16:58] Madina Abdrakhmanova: Hello Grace! Nice to meet you. My name is Madina. I am learning English since one year.
+[2026-12-01 17:00] Grace Hall: Hi Madina! Great to meet you 😊 Small tip: we say "I've been learning English for a year." Your English is already really good!
+[2026-12-01 17:04] Madina Abdrakhmanova: Thank you! "I have been learning English for one year." Right?
+[2026-12-01 17:09] Grace Hall: Perfect! What made you start learning?
+[2026-12-01 17:10] Madina Abdrakhmanova: I want to travel and I want a job in international company.
+[2026-12-01 17:13] Grace Hall: Nice goals! Just a tiny fix: "an international company". Where would you like to travel first?
+[2026-12-01 17:13] Madina Abdrakhmanova: Maybe London. And you, what do you do?
+[2026-12-01 17:17] Grace Hall: I work in a bookshop and I'm studying in my free time too. We can help each other 😄
+[2026-12-01 17:22] Madina Abdrakhmanova: Yes, that is great idea!
+[2026-12-01 17:24] Grace Hall: "That's a great idea!" — you're nearly there. Talk tomorrow?
+[2026-12-01 17:25] Madina Abdrakhmanova: Yes, see you tomorrow!
+[2026-12-01 17:26] Madina Abdrakhmanova: Thanks for the practice, Grace! In my language we say "Рахмет" 😊
+[2026-12-01 17:33] Grace Hall: Anytime, Madina! Talk soon 👋
+
+=== Chat 29: Timur Kassymov (Kazakh, learning English)  <->  Jack Thompson (English, learning Japanese)  [English] ===
+[2026-12-03 03:25] Jack Thompson: Hey Timur, how was your weekend?
+[2026-12-03 03:27] Timur Kassymov: Hi Jack! It was good. On Saturday I go to the mountains with my friends.
+[2026-12-03 03:31] Jack Thompson: Sounds amazing! Quick note: "I went to the mountains" — "go" is irregular: go, went, gone.
+[2026-12-03 03:33] Timur Kassymov: Ah, I went to the mountains. We were walking five hours!
+[2026-12-03 03:37] Jack Thompson: Five hours, wow! You could also say "we walked for five hours". Was the weather nice?
+[2026-12-03 03:41] Timur Kassymov: Yes, sunny but very cold in the top.
+[2026-12-03 03:45] Jack Thompson: "At the top" 🙂 Did you take photos?
+[2026-12-03 03:50] Timur Kassymov: Of course! I will send you one later.
+[2026-12-03 03:55] Jack Thompson: Please do! I'd love to see it.
+[2026-12-03 03:59] Timur Kassymov: Thanks for the practice, Jack! In my language we say "Рахмет" 😊
+[2026-12-03 04:00] Jack Thompson: Anytime, Timur! Talk soon 👋
+
+=== Chat 30: Aigerim Sadykova (Kazakh, learning English)  <->  Olivia Bennett (English, learning Japanese)  [English] ===
+[2026-11-26 13:50] Aigerim Sadykova: Olivia, can you recommend me a film in English for practice?
+[2026-11-26 13:50] Olivia Bennett: Sure! Try watching something with English subtitles first. Do you like comedies or thrillers?
+[2026-11-26 13:55] Aigerim Sadykova: I like comedy. But I don't understand when they speak fast.
+[2026-11-26 13:58] Olivia Bennett: That's normal! Pause and repeat lines out loud — it's called shadowing, and it really helps.
+[2026-11-26 13:59] Aigerim Sadykova: Shadowing, I will try. Which series is good?
+[2026-11-26 14:03] Olivia Bennett: "Friends" is a classic for learners, the language is everyday and clear.
+[2026-11-26 14:04] Aigerim Sadykova: Thanks! Tonight I watch first episode.
+[2026-11-26 14:06] Olivia Bennett: "I'll watch the first episode tonight." Let me know how it goes!
+[2026-11-26 14:14] Aigerim Sadykova: Thanks for the practice, Olivia! In my language we say "Рахмет" 😊
+[2026-11-26 14:17] Olivia Bennett: Anytime, Aigerim! Talk soon 👋
+
+=== Chat 31: Yerlan Zhumabekov (Kazakh, learning Japanese)  <->  Haruka Tanaka (Japanese, learning English)  [Japanese] ===
+[2026-12-04 12:50] Yerlan Zhumabekov: こんにちは！今日は日本語のテストがありました。
+[2026-12-04 12:53] Haruka Tanaka: お疲れさまでした！どうでしたか？
+[2026-12-04 12:58] Yerlan Zhumabekov: ちょっとむずかしかったです。でも、たのしかったです。
+[2026-12-04 12:59] Haruka Tanaka: 結果が出たら教えてくださいね。
+[2026-12-04 13:02] Yerlan Zhumabekov: はい、そうします。ありがとうございます、Harukaさん。
+[2026-12-04 13:07] Haruka Tanaka: どういたしまして！またいつでも話しましょう。
+[2026-12-04 13:14] Yerlan Zhumabekov: Thanks for the practice, Haruka! In my language we say "Рахмет" 😊
+[2026-12-04 13:20] Haruka Tanaka: Anytime, Yerlan! Talk soon 👋
+
+=== Chat 32: Zarina Omarova (Kazakh, learning Japanese)  <->  Ren Kobayashi (Japanese, learning English)  [Japanese] ===
+[2026-12-02 00:07] Zarina Omarova: はじめまして、Zarinaです。日本語を勉強しています。
+[2026-12-02 00:08] Ren Kobayashi: はじめまして！Renです。よろしくお願いします😊
+[2026-12-02 00:13] Zarina Omarova: よろしくお願いします。わたしは大学生です。
+[2026-12-02 00:14] Ren Kobayashi: そうなんですね！何を勉強していますか？
+[2026-12-02 00:18] Zarina Omarova: コンピューターを勉強しています。Renさんは？
+[2026-12-02 00:23] Ren Kobayashi: 私は会社員です。IT関係の仕事をしています。
+[2026-12-02 00:28] Zarina Omarova: すごいですね！日本語はむずかしいですが、おもしろいです。
+[2026-12-02 00:33] Ren Kobayashi: とても上手ですよ！「難しいですが、面白いです」と漢字で書くこともできます。
+[2026-12-02 00:34] Zarina Omarova: ありがとうございます。漢字をもっと勉強します。
+[2026-12-02 00:39] Ren Kobayashi: 頑張ってください！応援しています。
+[2026-12-02 00:42] Zarina Omarova: Thanks for the practice, Ren! In my language we say "Рахмет" 😊
+[2026-12-02 00:44] Ren Kobayashi: Anytime, Zarina! Talk soon 👋
+
+=== Chat 33: Bekzat Tulegenov (Kazakh, learning Japanese)  <->  Kenji Yamamoto (Japanese, learning English)  [Japanese] ===
+[2026-12-04 17:32] Kenji Yamamoto: 週末は何をしましたか？
+[2026-12-04 17:36] Bekzat Tulegenov: 土曜日に友だちと映画を見ます。
+[2026-12-04 17:41] Kenji Yamamoto: いいですね！ちょっとだけ直しますね。過去のことは「見ました」と言います。
+[2026-12-04 17:45] Bekzat Tulegenov: あ、見ました！映画はおもしろかったです。
+[2026-12-04 17:46] Kenji Yamamoto: 完璧です！どんな映画でしたか？
+[2026-12-04 17:47] Bekzat Tulegenov: アニメの映画です。とてもきれいでした。
+[2026-12-04 17:52] Kenji Yamamoto: 日本のアニメですか？
+[2026-12-04 17:55] Bekzat Tulegenov: はい、そうです。日本のアニメがだいすきです。
+[2026-12-04 17:56] Kenji Yamamoto: うれしいです😊 おすすめを教えましょうか？
+[2026-12-04 17:57] Bekzat Tulegenov: はい、おねがいします！
+[2026-12-04 18:01] Bekzat Tulegenov: Thanks for the practice, Kenji! In my language we say "Рахмет" 😊
+[2026-12-04 18:05] Kenji Yamamoto: Anytime, Bekzat! Talk soon 👋
+
+=== Chat 34: Aliya Mukhametova (Kazakh, learning Italian)  <->  Davide Ricci (Italian, learning Japanese)  [Italian] ===
+[2026-12-13 10:40] Aliya Mukhametova: Buongiorno Davide! Oggi ho un esame di italiano.
+[2026-12-13 10:43] Davide Ricci: In bocca al lupo!
+[2026-12-13 10:48] Aliya Mukhametova: Crepi! Ho letto che si risponde così.
+[2026-12-13 10:53] Davide Ricci: Esatto, bravissimo! Vedrai che andrà benissimo.
+[2026-12-13 10:57] Aliya Mukhametova: Ti racconto tutto stasera.
+[2026-12-13 10:58] Davide Ricci: Aspetto notizie! Ciao ciao 👋
+[2026-12-13 11:01] Aliya Mukhametova: Thanks for the practice, Davide! In my language we say "Рахмет" 😊   (unread)
+[2026-12-13 11:09] Davide Ricci: Anytime, Aliya! Talk soon 👋   (unread)
+
+=== Chat 35: Dias Karimov (Kazakh, learning Italian)  <->  Matteo Greco (Italian, learning English)  [Italian] ===
+[2026-11-20 14:50] Dias Karimov: Ciao Matteo! Mi chiamo Dias. Studio italiano da sei mesi.
+[2026-11-20 14:53] Matteo Greco: Ciao Dias! Piacere di conoscerti 😊 Il tuo italiano è già molto buono!
+[2026-11-20 14:58] Dias Karimov: Grazie! Ma faccio ancora tanti errori.
+[2026-11-20 15:02] Matteo Greco: Sbagliando si impara! Perché hai deciso di studiare l'italiano?
+[2026-11-20 15:03] Dias Karimov: Perché amo l'Italia e vorrei visitare Roma.
+[2026-11-20 15:07] Matteo Greco: Bellissima idea! Ti consiglio anche Firenze e Bologna.
+[2026-11-20 15:11] Dias Karimov: Grazie per il consiglio. Tu sei di Roma?
+[2026-11-20 15:16] Matteo Greco: No, io sono di Milano, ma Roma è una città magnifica.
+[2026-11-20 15:21] Dias Karimov: Allora un giorno vengo a trovarti!
+[2026-11-20 15:26] Matteo Greco: Volentieri! Ti faccio assaggiare il risotto 🍚
+[2026-11-20 15:34] Dias Karimov: Thanks for the practice, Matteo! In my language we say "Рахмет" 😊
+[2026-11-20 15:42] Matteo Greco: Anytime, Dias! Talk soon 👋
+
+=== Chat 36: Asel Ibragimova (Kazakh, learning English)  <->  Sophie Turner (English, learning Japanese)  [English] ===
+[2026-12-04 03:48] Asel Ibragimova: Yesterday I tried to cook pasta, but it was too salty 😅
+[2026-12-04 03:50] Sophie Turner: Haha, it happens to everyone! Did you taste it while cooking?
+[2026-12-04 03:55] Asel Ibragimova: No, I forgot. Next time I will taste before.
+[2026-12-04 03:57] Sophie Turner: "I'll taste it first" or "before serving". Good plan!
+[2026-12-04 03:58] Asel Ibragimova: What is your favourite food?
+[2026-12-04 04:02] Sophie Turner: Probably homemade pizza. And you?
+[2026-12-04 04:04] Asel Ibragimova: I love plov. It's traditional dish from my country.
+[2026-12-04 04:06] Sophie Turner: Oh nice, I'd love to try it. "A traditional dish" — don't forget the little "a" 😉
+[2026-12-04 04:08] Asel Ibragimova: Maybe I teach you to cook it one day!
+[2026-12-04 04:11] Sophie Turner: Deal! "Maybe I'll teach you" — it would be great.
+[2026-12-04 04:18] Asel Ibragimova: Thanks for the practice, Sophie! In my language we say "Рахмет" 😊
+[2026-12-04 04:26] Sophie Turner: Anytime, Asel! Talk soon 👋
+
+=== Chat 37: Nurlan Bekov (Kazakh, learning Japanese)  <->  Takumi Watanabe (Japanese, learning Italian)  [Japanese] ===
+[2026-12-12 16:10] Nurlan Bekov: Takumiさん、日本の食べ物で何がいちばん有名ですか？
+[2026-12-12 16:10] Takumi Watanabe: やっぱり寿司とラーメンだと思います。Nurlanさんは食べたことがありますか？
+[2026-12-12 16:12] Nurlan Bekov: すしはあります。ラーメンはまだです。
+[2026-12-12 16:14] Takumi Watanabe: ぜひ食べてみてください。味噌ラーメンがおすすめですよ。
+[2026-12-12 16:20] Nurlan Bekov: みそラーメン、メモします！
+[2026-12-12 16:25] Takumi Watanabe: 「味噌」の漢字、覚えていますか？
+[2026-12-12 16:26] Nurlan Bekov: いいえ、まだです。むずかしいですか？
+[2026-12-12 16:27] Takumi Watanabe: 少し難しいですが、毎日書けば大丈夫です。
+[2026-12-12 16:28] Nurlan Bekov: がんばります！
+[2026-12-12 16:36] Nurlan Bekov: Thanks for the practice, Takumi! In my language we say "Рахмет" 😊   (unread)
+[2026-12-12 16:44] Takumi Watanabe: Anytime, Nurlan! Talk soon 👋   (unread)
+
+=== Chat 38: Takumi Watanabe (Japanese, learning Italian)  <->  Nikita Orlov (Russian, learning Japanese)  [Japanese] ===
+[2026-11-22 12:24] Nikita Orlov: おはようございます！
+[2026-11-22 12:26] Takumi Watanabe: おはようございます！今日は早いですね。
+[2026-11-22 12:28] Nikita Orlov: はい、毎朝六時に起きます。そして、コーヒーを飲みます。
+[2026-11-22 12:32] Takumi Watanabe: 素晴らしいです！「六時に起きます」はとても自然ですよ。
+[2026-11-22 12:35] Nikita Orlov: 仕事の前に、30分日本語を勉強します。
+[2026-11-22 12:37] Takumi Watanabe: すごい！毎日続けるのが大事ですよ。
+[2026-11-22 12:38] Nikita Orlov: ありがとうございます。きょうもがんばります。
+[2026-11-22 12:43] Takumi Watanabe: 私もがんばります！
+[2026-11-22 12:51] Nikita Orlov: Thanks for the practice, Takumi! In my language we say "Спасибо" 😊
+[2026-11-22 12:55] Takumi Watanabe: Anytime, Nikita! Talk soon 👋
+
+=== Chat 39: Haruka Tanaka (Japanese, learning English)  <->  Martina Costa (Italian, learning Japanese)  [Japanese] ===
+[2026-12-05 17:47] Martina Costa: Harukaさんの趣味は何ですか？
+[2026-12-05 17:50] Haruka Tanaka: 私の趣味は写真と散歩です。Martinaさんは？
+[2026-12-05 17:54] Martina Costa: わたしのしゅみは音楽をききます。
+[2026-12-05 18:00] Haruka Tanaka: 「音楽を聞くことです」と言うと、もっと自然ですよ。
+[2026-12-05 18:03] Martina Costa: 音楽を聞くことです。ありがとうございます！
+[2026-12-05 18:08] Haruka Tanaka: どんな音楽が好きですか？
+[2026-12-05 18:10] Martina Costa: ロックとジャズが好きです。
+[2026-12-05 18:13] Haruka Tanaka: いいですね！私もジャズが好きです。
+[2026-12-05 18:17] Martina Costa: こんど、おすすめのバンドをおしえてください。
+[2026-12-05 18:19] Haruka Tanaka: もちろん！
+[2026-12-05 18:21] Martina Costa: Thanks for the practice, Haruka! In my language we say "Grazie" 😊
+[2026-12-05 18:26] Haruka Tanaka: Anytime, Martina! Talk soon 👋
+
+=== Chat 40: Jack Thompson (English, learning Japanese)  <->  Ren Kobayashi (Japanese, learning English)  [Japanese + English] ===
+[2026-12-03 03:25] Jack Thompson: こんにちは！今日は日本語のテストがありました。
+[2026-12-03 03:26] Ren Kobayashi: お疲れさまでした！どうでしたか？
+[2026-12-03 03:30] Jack Thompson: ちょっとむずかしかったです。でも、たのしかったです。
+[2026-12-03 03:33] Ren Kobayashi: 結果が出たら教えてくださいね。
+[2026-12-03 03:37] Jack Thompson: はい、そうします。ありがとうございます、Renさん。
+[2026-12-03 03:40] Ren Kobayashi: どういたしまして！またいつでも話しましょう。
+[2026-12-03 03:41] Ren Kobayashi: Shall we switch to English now? Now it's my turn to practise 😄
+[2026-12-03 03:43] Jack Thompson: Of course, let's do it!
+[2026-12-03 03:45] Ren Kobayashi: Jack, I have an English exam next week and I am nervous.
+[2026-12-03 03:46] Jack Thompson: Don't worry, you'll do fine! What part worries you most?
+[2026-12-03 03:49] Ren Kobayashi: Speaking. I forget words when I speak.
+[2026-12-03 03:54] Jack Thompson: Totally normal. When that happens, explain it another way: "the thing you use to…" People do it all the time.
+[2026-12-03 03:57] Ren Kobayashi: This is good trick! Can we practice speaking now?
+[2026-12-03 03:58] Jack Thompson: Of course. Describe your morning routine in 3-4 sentences.
+[2026-12-03 04:02] Ren Kobayashi: I wake up at seven. I drink coffee and I read news. Then I go to university by bus. I am arrive at nine.
+[2026-12-03 04:05] Jack Thompson: Very clear! Only one fix: "I arrive at nine" — no "am". Great job!
+[2026-12-03 04:06] Ren Kobayashi: Thank you so much, Jack! 🙏
+[2026-12-03 04:08] Jack Thompson: Anytime. Good luck next week!
+
+=== Chat 41: Liam O'Connor (English, learning Japanese)  <->  Asel Ibragimova (Kazakh, learning English)  [English] ===
+[2026-11-25 00:34] Asel Ibragimova: Do you play any instrument, Liam?
+[2026-11-25 00:35] Liam O'Connor: I play guitar, badly 😄 Do you?
+[2026-11-25 00:40] Asel Ibragimova: I play piano from childhood.
+[2026-11-25 00:41] Liam O'Connor: "Since childhood" — nice! Do you have a favourite composer?
+[2026-11-25 00:44] Asel Ibragimova: Chopin, I think. His music is very calm.
+[2026-11-25 00:45] Liam O'Connor: Beautiful choice. Could you recommend a piece for me to listen to?
+[2026-11-25 00:50] Asel Ibragimova: Try Nocturne in E flat, it is my favourite.
+[2026-11-25 00:55] Liam O'Connor: Adding it to my playlist right now 🎶
+[2026-11-25 00:57] Asel Ibragimova: I hope you like it!
+[2026-11-25 01:00] Liam O'Connor: I'm sure I will.
+[2026-11-25 01:08] Asel Ibragimova: Thanks for the practice, Liam! In my language we say "Рахмет" 😊
+[2026-11-25 01:16] Liam O'Connor: Anytime, Asel! Talk soon 👋
+
+=== Chat 42: Chloe Adams (English, learning Italian)  <->  Federico Gallo (Italian, learning Japanese)  [Italian] ===
+[2026-12-07 14:05] Chloe Adams: Ieri ho andato al cinema con un amico.
+[2026-12-07 14:06] Federico Gallo: Che bello! Piccola correzione: "Ieri sono andato al cinema". Con "andare" si usa "essere", non "avere".
+[2026-12-07 14:08] Chloe Adams: Ah, capito! Ieri sono andato al cinema.
+[2026-12-07 14:10] Federico Gallo: Perfetto! Che film avete visto?
+[2026-12-07 14:15] Chloe Adams: Un film italiano, ma non ho capito tutto.
+[2026-12-07 14:16] Federico Gallo: Succede, non preoccuparti. Con i sottotitoli aiuta molto!
+[2026-12-07 14:20] Chloe Adams: Sì, la prossima volta uso i sottotitoli.
+[2026-12-07 14:25] Federico Gallo: Ottima idea 👍
+[2026-12-07 14:28] Chloe Adams: Thanks for the practice, Federico! 😊
+[2026-12-07 14:36] Federico Gallo: Anytime, Chloe! Talk soon 👋
+
+=== Chat 43: Harry Mitchell (English, learning Italian)  <->  Davide Ricci (Italian, learning Japanese)  [Italian] ===
+[2026-12-12 12:14] Harry Mitchell: Qual è il tuo piatto preferito, Davide?
+[2026-12-12 12:15] Davide Ricci: Sicuramente la lasagna della nonna! E il tuo?
+[2026-12-12 12:16] Harry Mitchell: Mi piace molto la pizza margherita.
+[2026-12-12 12:19] Davide Ricci: Classica e sempre buona! Sai che in Italia non si mette l'ananas? 😂
+[2026-12-12 12:20] Harry Mitchell: Lo so, lo so! Non lo faccio mai.
+[2026-12-12 12:23] Davide Ricci: Bravo! Un'altra regola: il cappuccino si beve solo la mattina.
+[2026-12-12 12:28] Harry Mitchell: Davvero? Io lo bevo anche dopo cena!
+[2026-12-12 12:30] Davide Ricci: Allora al bar ti guarderebbero male 😄
+[2026-12-12 12:31] Harry Mitchell: Ahah, imparo qualcosa di nuovo ogni giorno!
+[2026-12-12 12:35] Harry Mitchell: Thanks for the practice, Davide! 😊
+[2026-12-12 12:38] Davide Ricci: Anytime, Harry! Talk soon 👋   (unread)
+
+=== Chat 44: Daniel Reed (English, learning Japanese)  <->  Nanami Kimura (Japanese, learning Italian)  [Japanese] ===
+[2026-11-25 23:27] Daniel Reed: はじめまして、Danielです。日本語を勉強しています。
+[2026-11-25 23:31] Nanami Kimura: はじめまして！Nanamiです。よろしくお願いします😊
+[2026-11-25 23:35] Daniel Reed: よろしくお願いします。わたしは大学生です。
+[2026-11-25 23:39] Nanami Kimura: そうなんですね！何を勉強していますか？
+[2026-11-25 23:43] Daniel Reed: コンピューターを勉強しています。Nanamiさんは？
+[2026-11-25 23:44] Nanami Kimura: 私は会社員です。IT関係の仕事をしています。
+[2026-11-25 23:46] Daniel Reed: すごいですね！日本語はむずかしいですが、おもしろいです。
+[2026-11-25 23:48] Nanami Kimura: とても上手ですよ！「難しいですが、面白いです」と漢字で書くこともできます。
+[2026-11-25 23:50] Daniel Reed: ありがとうございます。漢字をもっと勉強します。
+[2026-11-25 23:51] Nanami Kimura: 頑張ってください！応援しています。
+[2026-11-25 23:55] Daniel Reed: Thanks for the practice, Nanami! 😊
+[2026-11-25 23:58] Nanami Kimura: Anytime, Daniel! Talk soon 👋
+
+=== Chat 45: Elena Marino (Italian, learning Japanese)  <->  Sergey Popov (Russian, learning Italian)  [Italian] ===
+[2026-12-12 11:45] Elena Marino: Che programmi hai per il weekend, Sergey?
+[2026-12-12 11:46] Sergey Popov: Sabato vado al mercato e domenica studio italiano.
+[2026-12-12 11:51] Elena Marino: Molto bene! Al mercato puoi anche parlare con i venditori, è un ottimo esercizio.
+[2026-12-12 11:51] Sergey Popov: Hai ragione! Ma ho un po' di paura di sbagliare.
+[2026-12-12 11:52] Elena Marino: Nessun problema, gli italiani apprezzano chi prova a parlare la loro lingua.
+[2026-12-12 11:55] Sergey Popov: Grazie, mi dai coraggio!
+[2026-12-12 11:58] Elena Marino: Poi raccontami com'è andata!
+[2026-12-12 12:02] Sergey Popov: Certo, ti scrivo domenica sera.
+[2026-12-12 12:08] Sergey Popov: Thanks for the practice, Elena! In my language we say "Спасибо" 😊
+[2026-12-12 12:14] Elena Marino: Anytime, Sergey! Talk soon 👋
+
+=== Chat 46: Aoi Nakamura (Japanese, learning English)  <->  Nikita Orlov (Russian, learning Japanese)  [Japanese] ===
+[2026-11-27 10:13] Aoi Nakamura: 週末は何をしましたか？
+[2026-11-27 10:18] Nikita Orlov: 土曜日に友だちと映画を見ます。
+[2026-11-27 10:21] Aoi Nakamura: いいですね！ちょっとだけ直しますね。過去のことは「見ました」と言います。
+[2026-11-27 10:23] Nikita Orlov: あ、見ました！映画はおもしろかったです。
+[2026-11-27 10:25] Aoi Nakamura: 完璧です！どんな映画でしたか？
+[2026-11-27 10:27] Nikita Orlov: アニメの映画です。とてもきれいでした。
+[2026-11-27 10:30] Aoi Nakamura: 日本のアニメですか？
+[2026-11-27 10:34] Nikita Orlov: はい、そうです。日本のアニメがだいすきです。
+[2026-11-27 10:35] Aoi Nakamura: うれしいです😊 おすすめを教えましょうか？
+[2026-11-27 10:40] Nikita Orlov: はい、おねがいします！
+[2026-11-27 10:46] Nikita Orlov: Thanks for the practice, Aoi! In my language we say "Спасибо" 😊
+[2026-11-27 10:50] Aoi Nakamura: Anytime, Nikita! Talk soon 👋
+
+=== Chat 47: Isla Cooper (English, learning Italian)  <->  Aigerim Sadykova (Kazakh, learning English)  [English] ===
+[2026-12-08 12:24] Aigerim Sadykova: Hello Isla! Nice to meet you. My name is Aigerim. I am learning English since one year.
+[2026-12-08 12:28] Isla Cooper: Hi Aigerim! Great to meet you 😊 Small tip: we say "I've been learning English for a year." Your English is already really good!
+[2026-12-08 12:32] Aigerim Sadykova: Thank you! "I have been learning English for one year." Right?
+[2026-12-08 12:34] Isla Cooper: Perfect! What made you start learning?
+[2026-12-08 12:37] Aigerim Sadykova: I want to travel and I want a job in international company.
+[2026-12-08 12:38] Isla Cooper: Nice goals! Just a tiny fix: "an international company". Where would you like to travel first?
+[2026-12-08 12:40] Aigerim Sadykova: Maybe London. And you, what do you do?
+[2026-12-08 12:45] Isla Cooper: I work in a bookshop and I'm studying in my free time too. We can help each other 😄
+[2026-12-08 12:49] Aigerim Sadykova: Yes, that is great idea!
+[2026-12-08 12:49] Isla Cooper: "That's a great idea!" — you're nearly there. Talk tomorrow?
+[2026-12-08 12:53] Aigerim Sadykova: Yes, see you tomorrow!
+[2026-12-08 13:01] Aigerim Sadykova: Thanks for the practice, Isla! In my language we say "Рахмет" 😊
+[2026-12-08 13:02] Isla Cooper: Anytime, Aigerim! Talk soon 👋
+
+=== Chat 48: Matteo Greco (Italian, learning English)  <->  Ksenia Zaitseva (Russian, learning Italian)  [Italian] ===
+[2026-12-12 14:04] Ksenia Zaitseva: Che musica ti piace, Matteo?
+[2026-12-12 14:06] Matteo Greco: Mi piace il pop italiano, ma anche un po' di rock. E a te?
+[2026-12-12 14:10] Ksenia Zaitseva: A me piace la musica classica. Suono il pianoforte.
+[2026-12-12 14:13] Matteo Greco: Che bello! Da quanto tempo suoni?
+[2026-12-12 14:17] Ksenia Zaitseva: Suono da dieci anni.
+[2026-12-12 14:21] Matteo Greco: Complimenti! "Suono il pianoforte da dieci anni": usi già benissimo il presente con "da".
+[2026-12-12 14:25] Ksenia Zaitseva: Grazie mille, sei gentile!
+[2026-12-12 14:29] Matteo Greco: Figurati, è la verità 😊
+[2026-12-12 14:36] Ksenia Zaitseva: Thanks for the practice, Matteo! In my language we say "Спасибо" 😊   (unread)
+[2026-12-12 14:37] Matteo Greco: Anytime, Ksenia! Talk soon 👋   (unread)

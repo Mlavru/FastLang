@@ -1,0 +1,17 @@
+{
+  "name": "fastlang-server",
+  "version": "6.0.0",
+  "description": "FastLang site with login, AI tutor, partner chat, progress path, chests and shop (JSON file or MongoDB)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed:demo": "node scripts/seed_demo.js",
+    "seed:demo:remove": "node scripts/seed_demo.js --remove"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "mongodb": "^6.8.0"
+  }
+}
