@@ -128,7 +128,8 @@
 .fl_msg{max-width:86%;margin-bottom:10px;padding:10px 14px;border-radius:16px;font-size:14px;line-height:1.55;word-wrap:break-word;color:#232323}
 .fl_msg p{margin:0 0 4px}.fl_msg p:last-child{margin:0}.fl_msg p.li{padding-left:14px;position:relative}.fl_msg p.li:before{content:"\2022";position:absolute;left:2px}
 .fl_msg.bot{background:#fff;border-bottom-left-radius:4px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
-.fl_msg.user{background:var(--fl-a);color:#fff;margin-left:auto;border-bottom-right-radius:4px}
+.fl_msg.user{display:block;width:fit-content;height:auto;text-align:left;cursor:auto;vertical-align:baseline;background:var(--fl-a);color:#fff;margin-left:auto;border-bottom-right-radius:4px;overflow-wrap:anywhere}
+@media (max-width:991px){.fl_msg.user{display:block}}
 .fl_msg.err{background:#fdecea;color:#b3261e}
 .fl_msg.typing{display:inline-flex;gap:5px;padding:14px 16px}
 .fl_msg.typing i{width:7px;height:7px;border-radius:50%;background:#aaa;animation:fl_dot 1s infinite}
