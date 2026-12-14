@@ -3,7 +3,7 @@
 (function () {
   var app = document.getElementById('ck_app');
   if (!app) return;
-  var DEMO_NOTICE = true;   // shows the small "demo checkout" hint under the form. Set to false to hide it.
+  var DEMO_NOTICE = false;   // shows the small "demo checkout" hint under the form. Set to false to hide it.
 
   function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function money(c) { return '$' + (c / 100).toFixed(2); }
