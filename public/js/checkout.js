@@ -159,6 +159,13 @@
     li[0].className = 'on';
     var timer = setInterval(function () { if (i < li.length) { li[i].className = 'done'; i++; if (i < li.length) li[i].className = 'on'; } }, 750);
     var wait = new Promise(function (r) { setTimeout(r, 2400); });
+    wait.then(function () {
+      clearInterval(timer);
+      S.err = 'Payment failed: this feature is unavailable in your region.';
+      form();
+    });
+    return;
+    /* eslint-disable-next-line no-unreachable */
     Promise.all([api('/api/payments/checkout', { method: 'POST', body: JSON.stringify(body) }), wait]).then(function (r) {
       clearInterval(timer);
       var x = r[0];
